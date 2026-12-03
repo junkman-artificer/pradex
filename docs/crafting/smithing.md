@@ -45,8 +45,8 @@ Ore comes from vein, deposit and cluster cards. Many adventure decks also have a
 
 | Item | Item lvl | Skill | Req. lvl | Attribute | Ingredients |
 |---|---|---|---|---|---|
-| Copper Gauntlets<br><span class="pdx-slot">Gloves</span> | 7 | 1 | 7~ | 6 to 8 Strength | 2 Copper Ingot |
-| Copper Greaves<br><span class="pdx-slot">Boots</span> | 7 | 1 | 7~ | 6 to 8 Strength | 2 Copper Ingot |
+| Copper Gauntlets<br><span class="pdx-slot">Gloves</span> | 7 | 1 | 7~ | 6 to 8 <span class="pdx-a pdx-a--str" title="Strength">STR</span> | 2 Copper Ingot |
+| Copper Greaves<br><span class="pdx-slot">Boots</span> | 7 | 1 | 7~ | 6 to 8 <span class="pdx-a pdx-a--str" title="Strength">STR</span> | 2 Copper Ingot |
 | Copper Short Sword :lucide-scroll:{ title="Unconfirmed: Eastern Gate" }<br><span class="pdx-slot">Sword</span> | 3 | 2 | 3~ | 2 to 3 <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> | 2 Copper Ingot |
 | Copper Shiv :lucide-scroll:{ title="Unconfirmed: Eastern Gate" }<br><span class="pdx-slot">Dagger</span> | 1 | 2 | 1~ | 1 <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> | 2 Copper Ingot |
 | Copper Hatchet :lucide-scroll:{ title="Unconfirmed: Eastern Gate" }<br><span class="pdx-slot">Axe</span> | 5 | 4 | 5~ | 4 to 5 <span class="pdx-a pdx-a--str" title="Strength">STR</span> | 2 Copper Ingot |
