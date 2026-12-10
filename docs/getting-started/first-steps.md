@@ -54,4 +54,4 @@ Rest at the **Riverbend Tavern** to recover health and mana between runs, and st
     - **Spending every last coin.** Resting gets more expensive as you go, so keep a buffer.
     - **Deleting a Seasonal character on a whim.** It can lock you out of Seasonal for 30 days.
 
-[:lucide-arrow-right: Next: Classes](../classes/index.md)
+[:lucide-arrow-right: Next: Quests](../quests/index.md)

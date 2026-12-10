@@ -7,7 +7,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 ## Sweetwater
 
 ??? note "Honeyglow Bear (Level 4): Boots, Cape, Pants"
-    **Found in:** Whispering Caves, Travel to Westfield, Windmill Hills, Return to Sweetwater and Journey to Sweetwater. Level 5 gear.
+    **Found in:** Whispering Caves, Travel to Westfield, Windmill Hills, Return to Sweetwater, and Journey to Sweetwater. Level 5 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Treads of the Honeyglow</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">6</b></span><span class="pdx-chip">Health <b class="c-hp">8</b></span><span class="pdx-chip">Strength <b class="c-str">1</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">4</b></span></div></div>
 
@@ -40,7 +40,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowfang Dagger</span><span class="pdx-item__slot">Dagger</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">7-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">3.10</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">2.9s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">1</b></span><span class="pdx-chip">Poison Spell Power <b class="c-sp">1</b></span><span class="pdx-chip">Poison Duration <b class="c-oth">1</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">8</b></span></div></div>
 
 ??? note "The Watchman (Level 11): Helmet, Boots, Ring"
-    **Found in:** Thieves' Hideout, The Underbelly, Rust Quarter, Old City Catacombs, The Bone Gallery and Return to Eastern Gate. Level 11 gear.
+    **Found in:** Thieves' Hideout, The Underbelly, Rust Quarter, Old City Catacombs, The Bone Gallery, and Return to Eastern Gate. Level 11 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Helm of the Fallen Watchman</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">22</b></span><span class="pdx-chip">Health <b class="c-hp">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
 
@@ -60,7 +60,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 ## The Burrows
 
 ??? note "The Butcher of the Burrows (Level 13): Chest, Cape, Great Sword"
-    **Found in:** Travel to the Burrows, The Burrows, Sunken Crypts, The Drowned Tombs and Relic's Rest. Level 11 gear.
+    **Found in:** Travel to the Burrows, The Burrows, Sunken Crypts, The Drowned Tombs, and Relic's Rest. Level 11 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">The Butcher&#x27;s Leather Apron</span><span class="pdx-item__slot">Chest</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">40</b></span><span class="pdx-chip">Health <b class="c-hp">18</b></span><span class="pdx-chip">Strength <b class="c-str">6</b></span><span class="pdx-chip">Health Regen <b class="c-hp">4</b></span><span class="pdx-chip">Reduce All Damage <b class="c-oth">2%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
 
@@ -80,7 +80,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 ## Gloomhaven
 
 ??? note "Worldroot Treant (Level 16): Helmet, Chest, Orb"
-    **Found in:** Gloomwood Den, The Fogbound Hollow, The Dark Canopy, Goblin Barricades, Goblin Warrens, Trapmaster's Tunnels, Thornheart Chamber and Return to Gloomhaven. Level 16 gear.
+    **Found in:** Gloomwood Den, The Fogbound Hollow, The Dark Canopy, Goblin Barricades, Goblin Warrens, Trapmaster's Tunnels, Thornheart Chamber, and Return to Gloomhaven. Level 16 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Crown of the Worldroot</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">27</b></span><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Dexterity <b class="c-dex">3</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Barrier <b class="c-bar">14</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">24</b></span><span class="pdx-chip">Intellect <b class="c-int">24</b></span></div></div>
 
@@ -109,7 +109,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Briarstone Crown</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">40</b></span><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Dexterity <b class="c-dex">3</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip pdx-chip--none">None</span></div></div>
 
 ??? note "Nocturnis (Level 19): Gloves, Pants, Dagger"
-    **Found in:** Travel to Briarstone Quarry, Briarstone Thicket, Briarstone Jail, Briarstone Keep, The Guard Tower, The Throne Room and The Beast's Lair. Level 18 gear.
+    **Found in:** Travel to Briarstone Quarry, Briarstone Thicket, Briarstone Jail, Briarstone Keep, The Guard Tower, The Throne Room, and The Beast's Lair. Level 18 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowpaw Gloves</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">15</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">33</b></span></div></div>
 
@@ -129,7 +129,7 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 ## Stormwatch
 
 ??? note "Sylthara, the Faerie Queen (Level 22): Pants, Boots, Ring"
-    **Found in:** Mystic Hollow, Enchanted Grove and The Spirit Pool. Level 22 gear.
+    **Found in:** Mystic Hollow, Enchanted Grove, and The Spirit Pool. Level 22 gear.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Breeches of the Sylvan Grace</span><span class="pdx-item__slot">Pants</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">50</b></span><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Barrier <b class="c-bar">32</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">44</b></span><span class="pdx-chip">Intellect <b class="c-int">44</b></span></div></div>
 
@@ -137,10 +137,10 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Band of Eternal Bloom</span><span class="pdx-item__slot">Ring</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">3</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">9</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip pdx-chip--none">None</span></div></div>
 
-Stormcaller Drake, Icehowl and Zephyra, the last bosses you meet while leveling, are on [Endgame Uniques](endgame.md), since their gear stays strong even in T5 waystones.
+Stormcaller Drake, Icehowl, and Zephyra, the last bosses you meet while leveling, are on [Endgame Uniques](endgame.md), since their gear stays strong even in T5 waystones.
 
 ## No loot listed
 
-Two more Unique Monsters show up while leveling, but the official site lists no loot for them: **Silverhorn Stag** (Level 6) in Travel to Westfield, Windmill Hills, Return to Sweetwater and Journey to Sweetwater, and **Old Briar Lord** (Level 17) in The Beast's Lair.
+Two more Unique Monsters show up while leveling, but the official site lists no loot for them: **Silverhorn Stag** (Level 6) in Travel to Westfield, Windmill Hills, Return to Sweetwater, and Journey to Sweetwater, and **Old Briar Lord** (Level 17) in The Beast's Lair.
 
 [:lucide-arrow-right: Next: Endgame Uniques](endgame.md)

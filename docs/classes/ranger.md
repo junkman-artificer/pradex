@@ -1,12 +1,12 @@
 # Ranger { data-no="07" data-kind="Class" }
 
-<p class="pdx-types"><span class="pdx-type pdx-type--marksman">Marksman</span><span class="pdx-tag">Subscriber only, current season only</span></p>
+<p class="pdx-types"><span class="pdx-type pdx-type--marksman">Marksman</span><span class="pdx-tag">Subscriber only</span></p>
 
 [:lucide-bow-arrow: Official Ranger page](https://www.pradotraveler.com/classes/RNG){ .md-button .md-button--primary target="_blank" }
 
 !!! info "At a glance"
     - **Role:** Marksman
-    - **Access:** Subscriber only, current season only
+    - **Access:** Subscriber only
     - **Weapons:** Quiver, Sword, Axe, Mace, Spear, Bow
     - **Playstyle:** Strikes from a distance and carries an arrow for every situation. Deals more damage the longer it goes untouched.
 
@@ -16,7 +16,7 @@ The Ranger has an arrow for every situation. **Penetrating Shot** ignores half t
 
 The trade-off is that Focus Fire rewards staying untouched, since taking damage cuts your Focus in half. A Ranger who gets hit a lot loses a big part of their damage.
 
-If you like picking the right tool for each fight and dealing damage from a safe distance, the Ranger is a great pick, though it's only available to subscribers, and only in the current season.
+If you like picking the right tool for each fight and dealing damage from a safe distance, the Ranger is a great pick, though it's only available to subscribers.
 
 ??? abstract "All Ranger abilities"
     | Level | Name | Type | What it does |
@@ -74,7 +74,7 @@ The big picture for building a Ranger, most important first:
 2. **A strong bow.** Most of your shots deal a percentage of weapon damage, so your bow drives almost everything you do.
 3. **Evasion and Armor.** Every hit you take cuts your Focus in half, so not getting hit is a damage stat for you.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -82,7 +82,7 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 
 - **Grab Penetrating Shot at level 2.** It ignores half the target's armor, which makes it a strong opener against tough enemies.
 - **Upgrade your bow in steps.** Buy your first one in Sweetwater, then a stronger one from the Ranger guild hall in Eastern Gate to imbue. After that, the Gloomwood Longbow from the treasure box at the end of Thornheart Chamber (Gloomhaven) can easily carry you to the endgame.
-- **Run Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate).** The Master of Shadows armor has Evasion, Hit and Crit on every piece, which helps you hold onto your Focus.
+- **Run Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate).** The Master of Shadows armor has Evasion, Hit, and Crit on every piece, which helps you hold onto your Focus.
 - **Need a spellbook?** See [Ranger Spellbooks](../spellbooks/ranger.md) for where to buy or farm every one.
 
 ## Uniques to watch for
@@ -92,7 +92,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Master of Shadows: Boots, Helmet, Pants"
     **Found in:** Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate). Level 8 to 9 gear.
 
-    **Why:** Evasion, Hit and Crit on every piece, early on.
+    **Why:** Evasion, Hit, and Crit on every piece, early on.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowweave Boots</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">8</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">2%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">2%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">10</b></span></div></div>
 
@@ -110,21 +110,21 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Goblin Treasure Box: Bow"
     **Found in:** The treasure box for finishing Thornheart Chamber (Gloomhaven). Every item in it is level 16.
 
-    **Why:** A bow with Dexterity, Hit, Crit and Double Strike.
+    **Why:** A bow with Dexterity, Hit, Crit, and Double Strike.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Gloomwood Longbow</span><span class="pdx-item__slot">Bow</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">30-36</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">7.67</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.3s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">5</b></span><span class="pdx-chip">Weapon Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Double Strike <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">27</b></span></div></div>
 
 ??? note "Nocturnis: Gloves"
     **Found in:** Most decks in Briarstone Quarry. Level 18 gear.
 
-    **Why:** Dexterity, Hit and Crit.
+    **Why:** Dexterity, Hit, and Crit.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowpaw Gloves</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">15</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">33</b></span></div></div>
 
 ??? note "Stormcaller Drake: Gloves, Helmet, Chest"
     **Found in:** Most Stormwatch travel decks, plus Howling Gorge. Level 23 gear.
 
-    **Why:** Weapon Speed, Hit, Crit and Evasion on all three pieces.
+    **Why:** Weapon Speed, Hit, Crit, and Evasion on all three pieces.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Lightning Striker Gauntlets</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">5%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
 
@@ -163,4 +163,4 @@ A subclass can never go above level 12, so everything the Ranger unlocks after t
     | 12 | Quick Shot II | Active | Loose a swift arrow at a random enemy, dealing 100% weapon damage. |
     | 12 | Focus Fire | Trait | Every weapon attack grants 1 Focus (max 10). Each Focus increases your damage by 3%. Taking damage removes half of your Focus. |
 
-[:lucide-arrow-right: Next: Spellbooks](../spellbooks/index.md)
+[:lucide-arrow-right: Next: Monk](monk.md)

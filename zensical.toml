@@ -19,6 +19,18 @@ nav = [
   ] },
   { "Character Creation" = "character-creation/index.md" },
   { "First Steps" = "getting-started/first-steps.md" },
+  { "Quests" = [
+    "quests/index.md",
+    { "Sweetwater" = [
+      "quests/sweetwater/index.md",
+      { "Marvin" = "quests/sweetwater/marvin.md" },
+      { "Bram" = "quests/sweetwater/bram.md" },
+      { "Hilda" = "quests/sweetwater/hilda.md" },
+      { "Pell" = "quests/sweetwater/pell.md" },
+      { "Toby" = "quests/sweetwater/toby.md" },
+      { "Edith" = "quests/sweetwater/edith.md" },
+    ] },
+  ] },
   { "Classes" = [
     "classes/index.md",
     { "Warrior" = "classes/warrior.md" },
@@ -28,6 +40,7 @@ nav = [
     { "Bard" = "classes/bard.md" },
     { "Blood Knight" = "classes/blood-knight.md" },
     { "Ranger" = "classes/ranger.md" },
+    { "Monk" = "classes/monk.md" },
   ] },
   { "Spellbooks" = [
     "spellbooks/index.md",
@@ -64,6 +77,7 @@ nav = [
     { "Smithing" = "crafting/smithing.md" },
     { "Tailoring" = "crafting/tailoring.md" },
     { "Leatherworking" = "crafting/leatherworking.md" },
+    { "Woodworking" = "crafting/woodworking.md" },
     { "Alchemy" = "crafting/alchemy.md" },
     { "Cooking" = "crafting/cooking.md" },
   ] },

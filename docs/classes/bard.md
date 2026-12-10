@@ -66,7 +66,7 @@ The big picture for building a Bard, most important first:
 2. **Ability Cooldown and Performance.** With enough of both, you can keep a song and the Haste or Slow that comes with it running nonstop.
 3. **Dexterity and Intellect.** **Performer** gives +1 Performance for every 8 of each, so keep them balanced rather than stacking one.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -92,7 +92,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Goblin Treasure Box: Bow"
     **Found in:** The treasure box for finishing Thornheart Chamber (Gloomhaven). Every item in it is level 16.
 
-    **Why:** A back line bow with Dexterity, Hit, Crit and Double Strike.
+    **Why:** A back line bow with Dexterity, Hit, Crit, and Double Strike.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Gloomwood Longbow</span><span class="pdx-item__slot">Bow</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">30-36</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">7.67</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.3s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">5</b></span><span class="pdx-chip">Weapon Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Double Strike <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">27</b></span></div></div>
 
@@ -108,17 +108,17 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Zephyra, Queen of the Skies: Boots"
     **Found in:** Icetooth Peaks (Icetooth Base Camp). Level 24 gear.
 
-    **Why:** Dexterity, Intellect, both regens and Evasion on one pair of boots.
+    **Why:** Dexterity, Intellect, both regens, and Evasion on one pair of boots.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Zephyra&#x27;s Skywalkers</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">28</b></span><span class="pdx-chip">Health <b class="c-hp">14</b></span><span class="pdx-chip">Mana <b class="c-mana">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">8</b></span><span class="pdx-chip">Intellect <b class="c-int">5</b></span><span class="pdx-chip">Evasion <b class="c-oth">8%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">5%</b></span><span class="pdx-chip">Health Regen <b class="c-hp">3</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span><span class="pdx-chip">Intellect <b class="c-int">52</b></span></div></div>
 
 ## In a party
 
-A Bard is at their best in a party, since nearly everything they do is for someone else. Their songs can speed up the whole party's weapons or abilities, cut the damage your allies take, heal them over time, sharpen their Hit, Crit and Evasion, or Slow and weaken the entire enemy side. **Harmony** adds Mana Regen for everyone on top of that. Every song is strong in the right party, so read through them and pick the ones that fit your group. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
+A Bard is at their best in a party, since nearly everything they do is for someone else. Their songs can speed up the whole party's weapons or abilities, cut the damage your allies take, heal them over time, sharpen their Hit, Crit, and Evasion, or Slow and weaken the entire enemy side. **Harmony** adds Mana Regen for everyone on top of that. Every song is strong in the right party, so read through them and pick the ones that fit your group. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
 ## Best subclasses
 
-**Magician** is the standout, for **Manafont**: more Mana Regen means more songs. Most Bards fill their ability slots with two or three songs, so any other subclass is mainly about stats and passives. **Priest** brings Intellect and free Health Regen from **Mercy**. **Thief** brings Dexterity and a little poison, plus Dual Wield, though that matters less once you're running an Instrument, since Instruments are the only gear with Performance outside a few endgame Uniques. **Ranger** brings Dexterity and **Focus Fire**, which may pair well with **Dancer's Bagatelle**'s Evasion.
+**Magician** is the standout, for **Manafont**: More Mana Regen means more songs. Most Bards fill their ability slots with two or three songs, so any other subclass is mainly about stats and passives. **Priest** brings Intellect and free Health Regen from **Mercy**. **Thief** brings Dexterity and a little poison, plus Dual Wield, though that matters less once you're running an Instrument, since Instruments are the only gear with Performance outside a few endgame Uniques. **Ranger** brings Dexterity and **Focus Fire**, which may pair well with **Dancer's Bagatelle**'s Evasion.
 
 ## As a subclass
 

@@ -6,7 +6,7 @@ Affix
 :   A bonus stat on an item, either a Prefix or a Suffix. See [Stats](../gearing-up/stats.md).
 
 Arena
-:   Ranked 3v3 player vs. player mode, unlocked at level 7. Ends Lone Wolf status. See [Arena](../arena/index.md).
+:   Ranked 3v3 player vs. player mode, unlocked at level 7. Not available to Lone Wolves. See [Arena](../arena/index.md).
 
 Attribute required
 :   How much of an attribute (Strength, Dexterity, or Intellect) you need to equip an item.
@@ -69,7 +69,7 @@ Legacy
 :   The server that runs one season behind Seasonal. See [Character Creation](../character-creation/index.md#seasonal-or-legacy).
 
 Lone Wolf
-:   An optional challenge status, lost when you interact with other players. See [Character Creation](../character-creation/index.md#lone-wolf-optional).
+:   An optional, permanent challenge status that blocks partying, trading, the Trading Post, and the Arena. See [Character Creation](../character-creation/index.md#lone-wolf-optional).
 
 Looking for Party
 :   A setting in the Friends menu that lets anyone invite you to a party. See [Parties](../parties/index.md#forming-a-party).
@@ -120,7 +120,7 @@ Suffix
 :   One of the two affix types. See [Stats](../gearing-up/stats.md).
 
 Trading Post
-:   Where players buy and sell with each other. Ends Lone Wolf status. See [Economy](../economy/index.md#trading-post).
+:   Where players buy and sell with each other. Not available to Lone Wolves. See [Economy](../economy/index.md#trading-post).
 
 Unconfirmed
 :   A best guess that hasn't been tested yet. Marked with an orange <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> tag. Anything without a tag comes from the game or the official site.

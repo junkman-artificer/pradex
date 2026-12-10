@@ -1,15 +1,15 @@
-# Arena :lucide-triangle-alert:{ .lone-wolf-warn title="Ends Lone Wolf status" }
+# Arena :lucide-triangle-alert:{ .lone-wolf-warn title="Not available to Lone Wolves" }
 
 The Arena is Prado's ranked player vs. player mode. Teams of three duke it out for rating, titles, and, in the top league, Marks of Valor. It unlocks at **level 7**.
 
 !!! warning "Lone Wolf players"
-    Entering the Arena ends your [Lone Wolf](../character-creation/index.md#lone-wolf-optional) status.
+    [Lone Wolves](../character-creation/index.md#lone-wolf-optional) can't enter the Arena.
 
 ## How matches work
 
 - **Matches are instant.** There's no queue. When you enter a match, you're paired with a **ghost**: a snapshot of another team, saved right after that team's last match. Your own team is saved the same way and becomes a ghost for other players to fight.
 - **Fights are automatic,** using the same rules as everywhere else. See [Combat](../combat/index.md) for formations, targeting, and fatigue.
-- **Draws:** fatigue keeps building until someone falls, so draws almost never happen. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> If both teams do go down at once, it counts as a loss.
+- **Draws:** Fatigue keeps building until someone falls, so draws almost never happen. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> If both teams do go down at once, it counts as a loss.
 
 Arena teams still use the 2x2 [formation](../combat/index.md#formations) grid. With three players, one slot is left empty, either in the front line or the back line.
 
@@ -29,8 +29,8 @@ You can be on up to **two Arena teams** at a time, and one team can compete in m
 
 The Halls of Valor tracks two kinds of rating:
 
-- **Your personal rating:** one per league, shown at the top with your rank and your highest rating this season.
-- **Your team's rating:** each team has its own matchmaking rating, so your two teams can sit at very different ratings.
+- **Your personal rating:** One per league, shown at the top with your rank and your highest rating this season.
+- **Your team's rating:** Each team has its own matchmaking rating, so your two teams can sit at very different ratings.
 
 ### Your PvP build
 
@@ -88,7 +88,7 @@ Bigger rating gains come from **upset wins**, beating a team you were expected t
 
 ## Arena Uniques
 
-Valor's Armory in the Halls of Valor sells <span class="rarity rarity--unique">Unique</span> armor, jewelry and weapons for Marks of Valor, unlocked by your Arena rank. See [Arena Uniques](../gearing-up/uniques/arena.md) for every item and its stats.
+Valor's Armory in the Halls of Valor sells <span class="rarity rarity--unique">Unique</span> armor, jewelry, and weapons for Marks of Valor, unlocked by your Arena rank. See [Arena Uniques](../gearing-up/uniques/arena.md) for every item and its stats.
 
 ## Field notes
 

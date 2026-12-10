@@ -27,8 +27,8 @@ You'll pick up a lot of runes, and most aren't worth keeping. A quick way to sor
 **It depends**
 
 - **2 Monster cards:** usually a sell, unless its Item Drop Rate or Item Rarity Fortune is Tier IV or V. Those are worth keeping for a Monster hunting deck.
-- **Mana Cost or Regen Reduction Omens:** some players can't stand them, and others don't mind. Decide based on how your party handles mana, and test it in the [Mana Calculator](../tools/mana-calculator.md) first.
-- **Attack Speed Omens:** these get dangerous when they stack. <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Stack too many in the Heist at Smuggler's Wharf, and an enemy can become impossible to kill.
+- **Mana Cost or Regen Reduction Omens:** Some players can't stand them, and others don't mind. Decide based on how your party handles mana, and test it in the [Mana Calculator](../tools/mana-calculator.md) first.
+- **Attack Speed Omens:** These get dangerous when they stack. <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Stack too many in the Heist at Smuggler's Wharf, and an enemy can become impossible to kill.
 
 ## Planning a run
 
@@ -43,7 +43,7 @@ You get the full value of the buffs and more out of every Treasure deck, all whi
 
 ## Field notes
 
-- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> A rune's first word usually names one of its Fortunes, which makes Treasure and Shrine runes quick to spot. Look for **Fortune** and **Hallowed** (Wild cards become Treasures or Shrines), **Abundant**, **Gleaming** and **Opulent** (Treasure boosts), and **Sacred** (Shrine boost). It isn't always reliable, and Omen names don't follow any pattern, so check the actual modifiers before you keep or sell a rune.
+- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> A rune's first word usually names one of its Fortunes, which makes Treasure and Shrine runes quick to spot. Look for **Fortune** and **Hallowed** (Wild cards become Treasures or Shrines), **Abundant**, **Gleaming**, and **Opulent** (Treasure boosts), and **Sacred** (Shrine boost). It isn't always reliable, and Omen names don't follow any pattern, so check the actual modifiers before you keep or sell a rune.
 - <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Shrine buffs that change a deck, like turning Wild cards into Treasures or bringing more monsters of a certain rarity, seem to apply only for the player who starts the waystone or clicks **Venture Deeper**. It hasn't been properly tested, but many experienced players believe it. It costs nothing to decide as a group who starts each deck and level, so the player with the right buffs is the one clicking.
 
 [:lucide-arrow-right: Next: Regions](regions/index.md)

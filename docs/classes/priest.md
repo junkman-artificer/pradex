@@ -70,7 +70,7 @@ The big picture for building a Priest, most important first:
 2. **Holy Spell Power.** It boosts both your healing and your holy damage, so it pays off whatever you're casting.
 3. **Intellect.** **Mercy** turns every 10 Intellect into Health Regen for the whole party, so it helps everyone, not just you.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -78,7 +78,7 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 
 - **Lean on damage until level 9.** Single-target heals don't go very far, even in a party, so early on **Penance** usually does more good. Healing really comes online with **Holy Nova** at 9 and **Prayer of Healing** at 11.
 - **Get the Silver Dagger in Westfield.** It comes from The Miller's Vault, and it's the first guaranteed piece of Mana Regen gear.
-- **Then aim for the Catacomb Staff.** It comes from the Skeleton's Chest at the end of Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate), and it has Intellect, Mana Regen and Holy Spell Power all in one.
+- **Then aim for the Catacomb Staff.** It comes from the Skeleton's Chest at the end of Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate), and it has Intellect, Mana Regen, and Holy Spell Power all in one.
 - **Use a wand or staff for weapon damage.** Wands and staves deal magical damage, which scales with Intellect, while most other weapons scale with Strength.
 - **Need a spellbook?** See [Priest Spellbooks](../spellbooks/priest.md) for where to buy or farm every one.
 
@@ -89,14 +89,14 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Skeleton's Chest: Staff"
     **Found in:** The treasure box for finishing The Bone Gallery (Eastern Gate). Every item in it is level 9.
 
-    **Why:** Holy Spell Power, Intellect and Mana Regen all in one early weapon.
+    **Why:** Holy Spell Power, Intellect, and Mana Regen all in one early weapon.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Catacomb Staff</span><span class="pdx-item__slot">Staff</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">10-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">2.76</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">3.8s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
 
 ??? note "Calypthia, the Guardian Nereid: Helmet, Chest, Necklace"
     **Found in:** Relic's Rest, at the end of the Sunken Crypts :lucide-move-right: The Drowned Tombs :lucide-move-right: Relic's Rest triple-decker (The Burrows). Level 11 gear.
 
-    **Why:** Intellect, Mana Regen and Barrier on every piece. The Seal is the real prize: jewelry is already hard to find, and Mana Regen gear is rare before the endgame, so it really stands out. Outside of a lucky Smithing craft, it's likely the only one you'll see while leveling, and pretty much everyone wears it all the way from 11 to 25.
+    **Why:** Intellect, Mana Regen, and Barrier on every piece. The Seal is the real prize: jewelry is already hard to find, and Mana Regen gear is rare before the endgame, so it really stands out. Outside of a lucky Smithing craft, it's likely the only one you'll see while leveling, and pretty much everyone wears it all the way from 11 to 25.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Nereid&#x27;s Crown</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">18</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Barrier <b class="c-bar">12</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">14</b></span></div></div>
 

@@ -84,7 +84,7 @@ The big picture for building a Thief, most important first:
 2. **The stat your build runs on.** Poison Spell Power for a poison build, or Crit and Hit for a crit build. Dexterity helps both.
 3. **Mana Regen, until you have Extraction.** The **Extraction** spellbook turns your poison stacks into mana, so it's worth farming for or buying from the Trading Post. Once you have it, Mana Regen matters a lot less.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -93,7 +93,7 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 - **Grab Deadly Poison at level 2.** It's the core of the poison build, and every hit while it's up adds another stack.
 - **Get a second weapon ready for level 4.** **Dual Wield** unlocks then, so pick up a second one-hander beforehand and equip it right away.
 - **Hunt for Extraction.** It unlocks at level 9, and Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) is the place to farm the spellbook. You can also buy it from the Trading Post. Once you have it, your mana problems mostly go away.
-- **Run Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate).** The Master of Shadows set from The Underbelly has Evasion, Hit and Crit on every armor piece, plus a poison dagger.
+- **Run Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate).** The Master of Shadows set from The Underbelly has Evasion, Hit, and Crit on every armor piece, plus a poison dagger.
 - **Need a spellbook?** See [Thief Spellbooks](../spellbooks/thief.md) for where to buy or farm every one.
 
 ## Uniques to watch for
@@ -103,7 +103,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Master of Shadows: Boots, Helmet, Pants, Dagger"
     **Found in:** Thieves' Hideout :lucide-move-right: The Underbelly (Eastern Gate). Level 8 to 9 gear.
 
-    **Why:** Evasion, Hit and Crit on every armor piece, plus a poison dagger. A great early set for a Thief.
+    **Why:** Evasion, Hit, and Crit on every armor piece, plus a poison dagger. A great early set for a Thief.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowweave Boots</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">8</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">2%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">2%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">10</b></span></div></div>
 
@@ -123,7 +123,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Nocturnis: Dagger, Gloves"
     **Found in:** Most decks in Briarstone Quarry. Level 18 gear.
 
-    **Why:** Gloomfang adds 10% Weapon Speed and Poison Spell Power, and the gloves bring Dexterity, Hit and Crit.
+    **Why:** Gloomfang adds 10% Weapon Speed and Poison Spell Power, and the gloves bring Dexterity, Hit, and Crit.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Gloomfang</span><span class="pdx-item__slot">Dagger</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">20-25</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">8.33</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">2.7s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">2</b></span><span class="pdx-chip">Dexterity <b class="c-dex">5</b></span><span class="pdx-chip">Intellect <b class="c-int">2</b></span><span class="pdx-chip">Poison Spell Power <b class="c-sp">2</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">10%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">33</b></span></div></div>
 
@@ -132,7 +132,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Stormcaller Drake: Gloves, Helmet, Chest"
     **Found in:** Most Stormwatch travel decks, plus Howling Gorge. Level 23 gear.
 
-    **Why:** Weapon Speed, Hit, Crit and Evasion on all three pieces.
+    **Why:** Weapon Speed, Hit, Crit, and Evasion on all three pieces.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Lightning Striker Gauntlets</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">5%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
 
@@ -142,7 +142,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 ## In a party
 
-In a party, the Thief's job is damage, plain and simple. Most Thieves fill every ability slot with their own damage and let **Focus Target** lock onto one enemy at a time, taking the biggest threats out of the fight fast. If your party ever needs a little control, **Marked for Death**, **Flash Bomb** and **Kidney Punch** are there, but they're the exception rather than the rule. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
+In a party, the Thief's job is damage, plain and simple. Most Thieves fill every ability slot with their own damage and let **Focus Target** lock onto one enemy at a time, taking the biggest threats out of the fight fast. If your party ever needs a little control, **Marked for Death**, **Flash Bomb**, and **Kidney Punch** are there, but they're the exception rather than the rule. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
 ## Best subclasses
 

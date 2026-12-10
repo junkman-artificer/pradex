@@ -4,11 +4,11 @@ What each status effect does, how to apply it, and how to protect yourself from 
 
 Each status lists:
 
-- **Type:** the colored pill under its name.
-- **At a glance:** how long it lasts, whether it stacks, and whether a Shield can make you immune.
-- **Apply it:** stats, consumables, and abilities that cause it.
-- **Empower it:** things that make the status hit harder or last longer.
-- **Works well with:** things that take advantage of a target that has it.
+- **Type:** The colored pill under its name.
+- **At a glance:** How long it lasts, whether it stacks, and whether a Shield can make you immune.
+- **Apply it:** Stats, consumables, and abilities that cause it.
+- **Empower it:** Things that make the status hit harder or last longer.
+- **Works well with:** Things that take advantage of a target that has it.
 
 Abilities are listed by name. Higher ranks of the same ability are stronger or last longer. See each [class page](../classes/index.md) for exact numbers.
 

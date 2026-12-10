@@ -83,7 +83,7 @@ The big picture for building a Warrior, most important first:
 2. **Mana Regen.** No mana, no abilities. Rage takes some of the pressure off, but you'll still want enough regen to keep your abilities going through a whole deck.
 3. **Strength and Armor.** These mostly take care of themselves, since Strength armor tends to roll Strength anyway. Every 10 Strength also gives +1 Health Regen through **Iron Will**.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -120,7 +120,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "The Butcher of the Burrows: Great Sword, Chest"
     **Found in:** Most decks in The Burrows, plus Travel to the Burrows. Level 11 gear.
 
-    **Why:** The Cleaver is a big Strength Great Sword for damage, and the Apron adds Health, Health Regen and Reduce All Damage whichever way you build.
+    **Why:** The Cleaver is a big Strength Great Sword for damage, and the Apron adds Health, Health Regen, and Reduce All Damage whichever way you build.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">The Butcher&#x27;s Cleaver</span><span class="pdx-item__slot">Great Sword</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">19-22</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">4.56</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.5s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">6</b></span><span class="pdx-chip">Health Regen <b class="c-hp">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
 
@@ -141,7 +141,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Rune-etched Warhammer</span><span class="pdx-item__slot">Club</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">37-42</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">8.98</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.4s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">8</b></span><span class="pdx-chip">Health Regen <b class="c-hp">5</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">30</b></span></div></div>
 
 ??? note "Icehowl, the Elder Giant: Great Axe"
-    **Found in:** Frostbite Ridge, Phantom's Perch and Ascend to Icetooth Base Camp (Stormwatch), plus Icetooth Peaks (Icetooth Base Camp). Level 21 to 24 gear.
+    **Found in:** Frostbite Ridge, Phantom's Perch, and Ascend to Icetooth Base Camp (Stormwatch), plus Icetooth Peaks (Icetooth Base Camp). Level 21 to 24 gear.
 
     **Why:** +12 Strength and 15% Cleave, so your hits spill over onto a second target.
 

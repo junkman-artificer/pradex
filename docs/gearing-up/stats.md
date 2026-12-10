@@ -100,7 +100,7 @@ Hitting more often, harder, and faster.
 | Performance | Each point adds 0.2 seconds to song-based Haste and Slow effects. |
 
 !!! info "Where Spell Power and Performance come from"
-    - **Spell Power** can be rolled as a Prefix on Staves, Wands, Orbs and Relics, plus some Intellect one-handed weapons. Staves, Orbs and Relics roll the highest tiers. See [Where the best rolls live](../enchanting/strategy.md#where-the-best-rolls-live) for which items roll each element, or check the [enchanting calculator](https://www.pradotraveler.com/enchantments). Every 8 Intellect also adds 1 Spell Power.
+    - **Spell Power** can be rolled as a Prefix on Staves, Wands, Orbs and Relics, plus some Intellect one-handed weapons. Staves, Orbs, and Relics roll the highest tiers. See [Where the best rolls live](../enchanting/strategy.md#where-the-best-rolls-live) for which items roll each element, or check the [enchanting calculator](https://www.pradotraveler.com/enchantments). Every 8 Intellect also adds 1 Spell Power.
     - **Performance** only comes from three places: the Bard's level 8 **Performer** trait (every 8 Dexterity and 8 Intellect gives 1 Performance), a Prefix on an **Instrument**, or a few key Unique items from waystones.
 
 **Suffixes**

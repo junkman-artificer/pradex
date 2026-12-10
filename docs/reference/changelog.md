@@ -2,9 +2,21 @@
 
 A log of what's been added to the guide.
 
+## December 9, 2026
+
+- **[Quests](../quests/index.md)**: four more Sweetwater quests from Toby, Edith, and Pell, plus a new page for Edith. Sweetwater is now fully mapped.
+- **[Lone Wolf](../character-creation/index.md#lone-wolf-optional)**: now permanent. It no longer drops off when you play with others; instead it blocks parties, the Arena, the Trading Post, and trading outright.
+
+## December 8, 2026
+
+- **[Monk](../classes/monk.md)**: a page for the new Season 10 class, with every ability and what it unlocks as a subclass.
+- **[Ranger](../classes/ranger.md)**: no longer limited to the current season. It's still subscriber only.
+- **[Woodworking](../crafting/woodworking.md)**: a page for the new Season 10 profession, with every recipe from Birch to Heartwood.
+- **[Quests](../quests/index.md)**: a new section for the quests added in Season 10, grouped by region and then by who gives them. It starts with the 13 Sweetwater quests found so far, from Marvin's campfire to Toby's apothecary.
+
 ## November 23, 2026
 
-- **[Rune Combinations](../waystones/runes.md#the-big-3)**: Meadowland Wilds, Outer Wards and Gloomwood Depths now each have their own dropdown list, and the full list sits in a dropdown below them. Five combinations that follow no known recipe are now marked as cursed and left out, since one of them has made two different waystones.
+- **[Rune Combinations](../waystones/runes.md#the-big-3)**: Meadowland Wilds, Outer Wards, and Gloomwood Depths now each have their own dropdown list, and the full list sits in a dropdown below them. Five combinations that follow no known recipe are now marked as cursed and left out, since one of them has made two different waystones.
 
 ## November 20, 2026
 
@@ -26,7 +38,7 @@ A log of what's been added to the guide.
 - **[Rune Combinations](../waystones/runes.md)**: all 84 three-rune combinations and the waystone each one makes.
 - **[Needs Proof](needs-proof.md)**: every best guess on the site in one list, so you can help confirm them.
 - **[Spellbooks](../spellbooks/index.md)**: a new section with where to buy or farm every ability's spellbook, for all seven classes.
-- **[Uniques](../gearing-up/uniques/leveling.md)**: every Unique Monster and its loot in one place, split into Leveling, Endgame and Arena.
+- **[Uniques](../gearing-up/uniques/leveling.md)**: every Unique Monster and its loot in one place, split into Leveling, Endgame, and Arena.
 - **[Waystone regions](../waystones/regions/index.md)**: each region now has an overview, which gear drops there, the monsters to watch out for, and what to farm for.
 - **[Maximizing Waystones](../waystones/maximizing.md)**: written up, from sorting your runes to planning a group run.
 - **[Building a Team](../parties/building-a-team.md)**: what a good party covers, plus a few combos worth knowing.
@@ -40,7 +52,7 @@ A log of what's been added to the guide.
 
 ## November 15, 2026
 
-- **[Classes](../classes/index.md)**: full pages for all seven classes, with playstyles, starter notes and how each one helps a party.
+- **[Classes](../classes/index.md)**: full pages for all seven classes, with playstyles, starter notes, and how each one helps a party.
 
 ## November 13, 2026
 
@@ -49,16 +61,16 @@ A log of what's been added to the guide.
 
 ## November 12, 2026
 
-- **[Arena](../arena/index.md)**: tips, Valor's Armory and the Arena Uniques.
+- **[Arena](../arena/index.md)**: tips, Valor's Armory, and the Arena Uniques.
 - **[Gearing Up](../gearing-up/index.md)**: Stats and Where to Get Gear completed, plus preferred gear drops for each region.
 - **[Crafting](../crafting/index.md)**: base material recipes, and where to find each Tailoring and Leatherworking recipe.
 
 ## November 11, 2026
 
 - **[Parties](../parties/index.md)**: split into Party Size and Drops, Building a Team, and more.
-- **[Combat](../combat/index.md)**: Fatigue, positive effects and Ability Haste.
+- **[Combat](../combat/index.md)**: Fatigue, positive effects, and Ability Haste.
 - **[New look](../index.md)**: the Pokedex banner and dark theme.
 
 ## November 10, 2026
 
-- **Launch:** [Character Creation](../character-creation/index.md), [Gearing Up](../gearing-up/index.md), [Crafting](../crafting/index.md), [Enchanting](../enchanting/index.md), [Economy](../economy/index.md), [Parties](../parties/index.md) and [Core Concepts](../getting-started/core-concepts.md).
+- **Launch:** [Character Creation](../character-creation/index.md), [Gearing Up](../gearing-up/index.md), [Crafting](../crafting/index.md), [Enchanting](../enchanting/index.md), [Economy](../economy/index.md), [Parties](../parties/index.md), and [Core Concepts](../getting-started/core-concepts.md).

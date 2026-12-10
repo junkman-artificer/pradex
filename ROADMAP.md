@@ -10,11 +10,13 @@ These are standing rules from Ezraek. Follow them before anything else.
 2. **One question at a time.**
 3. **No em dashes anywhere, and no dashes at all in site text.**
 4. **Keep things similar.** Reuse the existing formats and wording before inventing new ones.
-5. **Hand written sections belong to Ezraek.** Proofread, fact check and suggest. Draft only when asked ("spitball").
+5. **Hand written sections belong to Ezraek.** Proofread, fact check, and suggest. Draft only when asked ("spitball").
 6. **Never present a farming spot as the best one without checking with Ezraek.** There is no public loot table.
 7. **Ezraek commits manually.** Give the PowerShell commands, never run git. Put them on one pasteable line: `git add -A; git commit -m "..."; git push`.
 8. **Always re-read a file from disk right before editing it,** keep its line endings (most Markdown here is CRLF, the CSS and JS are LF), and verify the write afterward.
-9. **Check every visual change at 360, 390 and 1280 px wide.** No sideways page scrolling on phones.
+9. **Check every visual change at 360, 390, and 1280 px wide.** No sideways page scrolling on phones.
+10. **Use the Oxford comma in lists:** "this, that, and these." Applied across the whole site on 2026-12-08. Official ability text in the ability tables stays exactly as the game writes it.
+11. **Capitalize the first word after a bold label,** like "**Where:** The Riverbend Tavern" or "**Draws:** Fatigue keeps building." Applied across the whole site on 2026-12-08.
 
 ## The design language
 
@@ -111,7 +113,7 @@ Nothing right now.
 
 ### On hold until Season 10
 
-Dylan (the developer) acknowledged Pradex on 2026-11-20 and asked us to wait for the Season 10 release before making too many changes, since significant parts of the game are changing. Until S10 drops, keep edits small (fixes and confirmed facts) and use the time to plan the sections below. Once it lands, recheck every page against the new season before adding anything new.
+Dylan (the developer) acknowledged Pradex on 2026-11-20 and asked us to wait for the Season 10 release before making too many changes, since significant parts of the game are changing. Until S10 drops, keep edits small (fixes and confirmed facts) and use the time to plan the sections below. Once it lands, recheck every page against the new season before adding anything new. Season 10 dropped by 2026-12-08 and added quests, so the recheck of older pages is still to do.
 
 ### 2. Extend the dex pattern to the pages that are already entries
 
@@ -173,6 +175,10 @@ Then check the page at phone width in the browser's device toolbar. Before handi
 ## Tools
 
 `docs/tools/` is for things that run on Pradex itself, starting with the Mana Calculator (`tools/mana-calculator.md`, logic in `docs/javascripts/mana-calc.js`, ability data in `docs/javascripts/pdx-abilities.js`, generated from `data/abilities.tsv`). Outside sites and community tools stay in Reference > Resources, so the two lists never overlap. Every new tool gets a card on the Tools page.
+
+## Quests
+
+`docs/quests/` holds the Season 10 quests, grouped by region and then by the person who gives them: `quests/index.md` (how quests work), `quests/<region>/index.md` (who's who, quest order, places to know) and one page per NPC with each quest in order. Pebble Beach counts as Sweetwater (Ezraek's call, 2026-12-08). The Sweetwater page has a "Quest list" grouped by person (no fixed order, by Ezraek's call 2026-12-08). Once a region is fully mapped, look for overlaps and add a short "Route tips" box (example: grab Toby's Frogs in the Pond before heading up the creek to Pell, since you fight frogs on the way). Source: Ezraek's screenshots in OneDrive `Pictures/Pradex_Quest_Log/Upload N` (read only, never copied into the project). Upload 1 covered Marvin, Bram, Hilda, Pell and Toby. Upload 2 (2026-12-09) finished Frogs in the Pond and Soup for Edith, added Toby's A Balm for the Road and Water from a Living Spring, Edith's Tending the Graves, and Pell's A Letter Home, and opened a Westfield region (Bess, Silas, and Mrs. Berry at The Hayloft, who had no quest yet). Westfield is hidden until it's complete (Ezraek, 2026-12-09): its pages live in `drafts/quests/westfield/` outside `docs/`, so they don't build. To publish, move the folder back to `docs/quests/westfield/`, re-add its nav block (Westfield index, Bess, Silas) after Sweetwater in `zensical.toml`, the Westfield card on `quests/index.md`, Edith's Next link to Westfield, and the Bess link in Pell's A Letter Home. Still open: Toby's Water for Sabine (needs level 6), Bess's Beetles in the Wheat, and Silas's Foxes at the Racks, marked "Still being mapped". Sweetwater is fully mapped for questing as of 2026-12-09 (only Water for Sabine is left, and it sends you two regions away). Meadowbloom needs a sickle (free Copper Sickle from Pell's Errand, or 90 copper from Toby); that note lives on Toby's and Edith's pages. A Route tips box was tried and removed (2026-12-09, Ezraek felt the tips weren't worth it); only add one for a route that really saves time. Pell's A Letter Home unlocks after Soup for Edith is turned in (checked with the developer). Season 10 changed Alchemy (the lab shows 73 recipes, with new ones like Meadowshire Balm, Brookmint Tea, and Chub Oil), so the Alchemy page needs a full recheck. Still open: Soup for Edith (Edith's cottage across the river by the old graveyard) and Frogs in the Pond (frog locations), both marked "Still being mapped". Manual of Closed Fist is the Monk's (new Season 10 class, /classes/MNK); the Monk has a class page (2026-12-08) but no Spellbooks page or Mana Calculator data yet. Rewards on the potions (Nimbleweed Tonic +4 DEX at Lv 3) differ from the Alchemy page (+3 Dexterity), so Alchemy may need a Season 10 check. Map coordinates are written as `<span class="pdx-loc">Area · x, y</span>`, a green pill with a pin (Ezraek picked it over plain text on 2026-12-08, since plain green reads like a link).
 
 ## All abilities dropdowns
 

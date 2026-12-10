@@ -25,7 +25,7 @@ Click a question to see the answer.
 ??? question "What does a subscription get me, and is it pay to win?"
     Subscribers get:
 
-    - The **Bard**, **Blood Knight**, and the current season's **Ranger**
+    - The **Bard**, **Blood Knight**, and **Ranger**, plus the current season's **Monk**
     - Double inventory and stash space (**200** instead of 100)
     - **2 extra attunements** on every item when enchanting
     - Season-exclusive cosmetics

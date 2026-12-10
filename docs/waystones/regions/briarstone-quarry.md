@@ -16,7 +16,7 @@ Just one waystone deck here, Nightsong Bloom, and it's a gathering deck, which m
 Briarstone Quarry shares Gloomhaven's preference for **Dexterity-based** gear. It's not a guarantee, and some Strength and Intellect gear still drops here, but most of what you find will be Dexterity-based.
 
 - **Wands** only drop in Gloomhaven and Briarstone Quarry.
-- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> **Clubs**, **Orbs**, **Relics** and **Quivers** only drop in those two regions too.
+- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> **Clubs**, **Orbs**, **Relics**, and **Quivers** only drop in those two regions too.
 - <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Hybrid armor and quivers here are usually <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>. Hybrid swords are <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span>, and hybrid maces are <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>.
 
 ## Things to watch out for

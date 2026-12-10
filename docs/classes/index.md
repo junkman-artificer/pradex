@@ -59,9 +59,18 @@ Every class has a fixed stat path, so what really sets you apart is your gear, y
     ---
 
     Marksman. Ranged physical damage.<br>
-    *Subscriber only, current season.*
+    *Subscriber only.*
 
     [:lucide-arrow-right: View class](ranger.md)
+
+-   :lucide-hand-fist:{ .lg .middle } __Monk__
+
+    ---
+
+    Brawler. Builds Chi to strike and shield.<br>
+    *Subscriber only, current season.*
+
+    [:lucide-arrow-right: View class](monk.md)
 
 </div>
 

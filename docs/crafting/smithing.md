@@ -8,7 +8,7 @@ Every Smithing recipe also uses **1 Fire Crystal**, so it's left out of the tabl
 
 <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> **Required level** is marked with ~. It's usually the item level or one higher.
 
-**Attribute required** is shown as a range, because the exact requirement varies from one crafted item to the next. Armor uses STR, while weapons follow their type: DEX for swords, daggers and bows, INT for staffs, and STR for the rest. Jewelry has no requirement at all.
+**Attribute required** is shown as a range, because the exact requirement varies from one crafted item to the next. Armor uses STR, while weapons follow their type: DEX for swords, daggers, and bows, INT for staffs, and STR for the rest. Jewelry has no requirement at all.
 
 Recipes marked :lucide-scroll: aren't learned automatically. You have to find their plans first. Hover over or tap the icon to see where they might drop. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> These locations are based on where each metal is first found.
 
@@ -18,7 +18,7 @@ Silver, Gold, and Mithril Ingots are used for rings and necklaces.
 
 <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> There are no public loot tables for Prado Traveler, so these picks come from player experience. See [Crafting](index.md#gathering-materials) for what the :lucide-store: and :lucide-orbit: icons mean.
 
-Ore comes from vein, deposit and cluster cards. Many adventure decks also have a vein or two.
+Ore comes from vein, deposit, and cluster cards. Many adventure decks also have a vein or two.
 
 <div class="pdx-compact" markdown>
 

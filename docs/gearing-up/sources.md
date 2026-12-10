@@ -6,8 +6,8 @@ There are six ways to get gear. Most players use all of them at different points
 
 Town stores sell randomly generated, enchanted gear that's level-appropriate for the region.
 
-- **Eastern Gate:** each class has its own shop, and each shop offers 3 pieces of gear.
-- **Other towns:** every class's gear is mixed into one stock, so you never know what will be for sale, or whether there will be anything for the slot you're trying to upgrade.
+- **Eastern Gate:** Each class has its own shop, and each shop offers 3 pieces of gear.
+- **Other towns:** Every class's gear is mixed into one stock, so you never know what will be for sale, or whether there will be anything for the slot you're trying to upgrade.
 
 **When they're worth it:**
 
@@ -64,19 +64,19 @@ Crafted gear always comes out <span class="rarity rarity--uncommon">Uncommon</sp
 
 [:lucide-arrow-right: Full guide: Crafting](../crafting/index.md)
 
-## Arena :lucide-triangle-alert:{ .lone-wolf-warn title="Ends Lone Wolf status" }
+## Arena :lucide-triangle-alert:{ .lone-wolf-warn title="Not available to Lone Wolves" }
 
 Special <span class="rarity rarity--unique">Unique</span> items with fixed stats, bought with **Marks of Valor**. The armor and jewelry have no attribute requirements. Marks only come from Gladiator League matches.
 
 [:lucide-arrow-right: Full guide: Arena](../arena/index.md)
 
-## Trading Post :lucide-triangle-alert:{ .lone-wolf-warn title="Ends Lone Wolf status" }
+## Trading Post :lucide-triangle-alert:{ .lone-wolf-warn title="Not available to Lone Wolves" }
 
 Buy gear from other players. It unlocks once you reach **Eastern Gate**. Weapons and armor each get their own listing at a set price, and you can filter by item level, stat requirements, enchantments, sockets, and more.
 
 [:lucide-arrow-right: Full guide: Trading Post](../economy/index.md#trading-post)
 
 !!! warning "Lone Wolf players"
-    Using the Arena or the Trading Post ends your [Lone Wolf](../character-creation/index.md#lone-wolf-optional) status.
+    [Lone Wolves](../character-creation/index.md#lone-wolf-optional) can't use the Arena or the Trading Post.
 
 [:lucide-arrow-right: Next: Leveling Uniques](uniques/leveling.md)

@@ -39,21 +39,21 @@ Every enchantment has tiers, and the highest tiers only roll on certain pieces. 
 | Performance | None | None | 9: Instruments |
 | Poison Potency | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> bows | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> daggers | 2: Quivers, <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> gloves |
 | Poison Duration | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> bows | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> daggers | 2: Quivers, <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> boots |
-| Evasion | None | None | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> chests, pants and boots |
-| Barrier | None | 7: Wands | 9: <span class="pdx-a pdx-a--int" title="Intellect">INT</span> shields, chests and pants |
-| Barrier Regen | None | None | 9: <span class="pdx-a pdx-a--int" title="Intellect">INT</span> shields, chests and pants |
+| Evasion | None | None | 9: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> chests, pants, and boots |
+| Barrier | None | 7: Wands | 9: <span class="pdx-a pdx-a--int" title="Intellect">INT</span> shields, chests, and pants |
+| Barrier Regen | None | None | 9: <span class="pdx-a pdx-a--int" title="Intellect">INT</span> shields, chests, and pants |
 | Armor and Magic Resistance | None | None | 9: Shields, <span class="pdx-a pdx-a--str" title="Strength">STR</span> chests and pants |
-| Damage Taken Reduced | None | None | 9: <span class="pdx-a pdx-a--str" title="Strength">STR</span> shields, chests and pants |
+| Damage Taken Reduced | None | None | 9: <span class="pdx-a pdx-a--str" title="Strength">STR</span> shields, chests, and pants |
 | Weapon Damage | None | None | 9: <span class="pdx-a pdx-a--str" title="Strength">STR</span>, <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> or <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> gloves |
 | Max Mana as Weapon Damage, Max Health as Spell Damage | None | None | 9: <span class="pdx-a pdx-a--int" title="Intellect">INT</span>, <span class="pdx-a pdx-a--int" title="Intellect">INT</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> or <span class="pdx-a pdx-a--int" title="Intellect">INT</span>/<span class="pdx-a pdx-a--str" title="Strength">STR</span> helmets |
-| All Cooldowns % Faster | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> staffs, spears and clubs | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> gloves |
+| All Cooldowns % Faster | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> staffs, spears, and clubs | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> | 8: <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> gloves |
 | Double and Triple Strike | 8: Bows | None | None |
 | Max Health or Mana as Barrier | 8: Staffs | None | None |
 | Status immunities | None | None | 5: <span class="pdx-a pdx-a--str" title="Strength">STR</span> shields |
 
 </div>
 
-Each column shows the best tier that type of piece can roll, and which pieces reach it. **Gear** covers armor, off-hands and jewelry. <span class="pdx-a pdx-a--str" title="Strength">STR</span>, <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> and <span class="pdx-a pdx-a--int" title="Intellect">INT</span> are the item's stat type, and a pair like <span class="pdx-a pdx-a--int" title="Intellect">INT</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> means a hybrid. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> Staffs seem to be the only two-handers that come in pure Intellect, apart from the occasional Epic Great Sword.
+Each column shows the best tier that type of piece can roll, and which pieces reach it. **Gear** covers armor, off-hands, and jewelry. <span class="pdx-a pdx-a--str" title="Strength">STR</span>, <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> and <span class="pdx-a pdx-a--int" title="Intellect">INT</span> are the item's stat type, and a pair like <span class="pdx-a pdx-a--int" title="Intellect">INT</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> means a hybrid. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> Staffs seem to be the only two-handers that come in pure Intellect, apart from the occasional Epic Great Sword.
 
 The one-handed column is for dual wielders. Two one-handers can beat a single two-hander: a pair of Intellect wands with tier 7 and tier 6 Frost Spell Power will outdo one tier 9 staff.
 

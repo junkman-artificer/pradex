@@ -35,7 +35,7 @@ Every hide drops from monsters, so look for decks with lots of monster cards and
 
 - **Old Mill Pasture** is worth running for Soft Hide too. You get flax in the same run, and leatherworkers need thread from Tailoring.
 - **Scavenger's Hide:** The Burrows is best if you only want to level the craft. Otherwise, run the Sunken Crypts :lucide-move-right: The Drowned Tombs :lucide-move-right: Relic's Rest triple-decker. Its final boss drops Unique gear, and for most classes that's their first gear with Mana Regen.
-- **Icetooth Peaks** covers Frost Hide, Dragon Hide and the occasional Kashrynni Wool in one run, and it has two powerful Unique monsters.
+- **Icetooth Peaks** covers Frost Hide, Dragon Hide, and the occasional Kashrynni Wool in one run, and it has two powerful Unique monsters.
 
 ## Light Leather
 
@@ -158,4 +158,4 @@ Every hide drops from monsters, so look for decks with lots of monster cards and
 
 </div>
 
-[:lucide-arrow-right: Next: Alchemy](alchemy.md)
+[:lucide-arrow-right: Next: Woodworking](woodworking.md)

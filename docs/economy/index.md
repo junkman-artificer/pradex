@@ -20,7 +20,7 @@ Prado uses a simple base-100 system:
 !!! warning "Don't go broke"
     Resting gets more expensive as you go. Run out of money and you're healing with items, or not at all, so always keep a little buffer.
 
-## Trading Post :lucide-triangle-alert:{ .lone-wolf-warn title="Ends Lone Wolf status" }
+## Trading Post :lucide-triangle-alert:{ .lone-wolf-warn title="Not available to Lone Wolves" }
 
 The Trading Post lets players buy and sell with each other. It unlocks once you reach **Eastern Gate**, and there are more Trading Posts in **Gloomhaven** and **Stormwatch**.
 
@@ -30,10 +30,10 @@ Almost everything can be traded: weapons, armor, spellbooks, crafting recipes, p
 
 Crystals, ore, cloth, leather, food, spellbooks, and anything else that stacks are traded in bulk through buy and sell orders.
 
-- **Buy now:** take the lowest existing sell order.
-- **Sell now:** fill the highest existing buy order.
-- **Place a buy order:** set your price and put up a gold deposit.
-- **Place a sell order:** list your items at the price you choose.
+- **Buy now:** Take the lowest existing sell order.
+- **Sell now:** Fill the highest existing buy order.
+- **Place a buy order:** Set your price and put up a gold deposit.
+- **Place a sell order:** List your items at the price you choose.
 
 ### Non-stackable items
 
@@ -56,6 +56,6 @@ The seller always pays the fee.
 Items and gold from the Trading Post are delivered to your **Mailbox**. Gold from a sale always shows up **two hours** after the sale. That gives the developers time to catch anything suspicious, so don't panic if it's not there right away.
 
 !!! warning "Lone Wolf players"
-    Using the Trading Post ends your [Lone Wolf](../character-creation/index.md#lone-wolf-optional) status.
+    [Lone Wolves](../character-creation/index.md#lone-wolf-optional) can't use the Trading Post.
 
 [:lucide-arrow-right: Next: Arena](../arena/index.md)

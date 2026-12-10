@@ -1,16 +1,17 @@
 # Crafting
 
-There are five crafting professions. Three make gear, and two make consumables.
+There are six crafting professions. Four make gear and tools, and two make consumables.
 
 ## Crystals
 
-Every recipe uses at least one crystal. Gear professions always use the same one:
+Every recipe except Woodworking's Firewood uses at least one crystal. Gear professions always use the same one:
 
 | Profession | Crystal |
 |---|---|
 | Smithing | Fire Crystal |
 | Tailoring | Wind Crystal |
 | Leatherworking | Earth Crystal |
+| Woodworking | Wind Crystal |
 | Alchemy | Varies by recipe |
 | Cooking | Varies by recipe |
 
@@ -82,6 +83,14 @@ Crafting earns profession experience, and leveling up unlocks more advanced reci
     Leather armor, capes, and quivers.
 
     [:lucide-arrow-right: View recipes](leatherworking.md)
+
+-   :lucide-axe:{ .lg .middle } __Woodworking__
+
+    ---
+
+    Bows, wands, and gathering tools.
+
+    [:lucide-arrow-right: View recipes](woodworking.md)
 
 -   :lucide-flask-conical:{ .lg .middle } __Alchemy__
 

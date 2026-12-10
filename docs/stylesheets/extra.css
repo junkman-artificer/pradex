@@ -274,10 +274,14 @@
   .md-typeset .pdx-recipes td:first-child br { display: none; }
   .md-typeset .pdx-recipes td:last-child { grid-column: 1 / -1; white-space: normal; }
   /* Gear tables */
-  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain) td:nth-child(2)::before { content: "Item lvl "; opacity: 0.6; }
-  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain) td:nth-child(3)::before { content: "Skill "; opacity: 0.6; }
-  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain) td:nth-child(4)::before { content: "Req. lvl "; opacity: 0.6; }
-  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain) td:nth-child(5)::before { content: "Attribute "; opacity: 0.6; }
+  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain):not(.pdx-recipes--wood) td:nth-child(2)::before { content: "Item lvl "; opacity: 0.6; }
+  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain):not(.pdx-recipes--wood) td:nth-child(3)::before { content: "Skill "; opacity: 0.6; }
+  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain):not(.pdx-recipes--wood) td:nth-child(4)::before { content: "Req. lvl "; opacity: 0.6; }
+  .md-typeset .pdx-recipes:not(.pdx-recipes--effect):not(.pdx-recipes--plain):not(.pdx-recipes--wood) td:nth-child(5)::before { content: "Attribute "; opacity: 0.6; }
+  /* Woodworking tables */
+  .md-typeset .pdx-recipes--wood td:nth-child(2)::before { content: "Skill "; opacity: 0.6; }
+  .md-typeset .pdx-recipes--wood td:nth-child(3):not(:empty)::before { content: "Item lvl "; opacity: 0.6; }
+  .md-typeset .pdx-recipes--wood td:nth-child(4)::before { content: "XP "; opacity: 0.6; }
   /* Alchemy and Cooking tables */
   .md-typeset .pdx-recipes--effect td:nth-child(2)::before, .md-typeset .pdx-recipes--plain td:nth-child(2)::before { content: "Skill "; opacity: 0.6; }
   .md-typeset .pdx-recipes--effect td:nth-child(3)::before, .md-typeset .pdx-recipes--plain td:nth-child(3)::before { content: "Req. lvl "; opacity: 0.6; }
@@ -418,6 +422,7 @@
 .md-typeset .pdx-type--support    { --pdx-type: #f48fb1; }
 .md-typeset .pdx-type--juggernaut { --pdx-type: #ef6b63; }
 .md-typeset .pdx-type--marksman   { --pdx-type: #7ee0d8; }
+.md-typeset .pdx-type--brawler    { --pdx-type: #8fa8ff; }
 /* Attribute colours, matching the stat chips on item cards */
 .md-typeset .pdx-type--str { --pdx-type: #ef5350; }
 .md-typeset .pdx-type--dex { --pdx-type: #5cbf60; }
@@ -826,4 +831,15 @@
   .md-footer-meta .pdx-support { margin-left: auto; }
   /* The sidebar is always on screen here, so the Previous/Next bar isn't needed. Phones keep it. */
   .md-footer .md-footer__inner { display: none !important; }
+}
+
+/* Map coordinates: a small pill with a pin, so locations stand out from links */
+.md-typeset .pdx-loc {
+  display: inline-block; white-space: nowrap; padding: 0 0.45em; border-radius: 0.35rem;
+  border: 0.05rem solid rgba(126, 224, 143, 0.35); background: rgba(126, 224, 143, 0.08);
+  color: var(--pdx-screen); font-family: var(--pdx-readout); font-size: 0.9em; letter-spacing: 0.03em; line-height: 1.55;
+}
+.md-typeset .pdx-loc::before {
+  content: ""; display: inline-block; width: 0.85em; height: 0.85em; margin-right: 0.3em; vertical-align: -0.1em;
+  background: currentColor; -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>') center/contain no-repeat; mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.79a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>') center/contain no-repeat;
 }

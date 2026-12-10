@@ -8,7 +8,7 @@ Every character attacks on a timer set by their weapon **Speed**, the time betwe
 
 A fight ends when one side is defeated. If **both** sides go down at the same time, it's a **draw**:
 
-- **Adventure decks:** a draw counts as a defeat, and your party returns to town.
+- **Adventure decks:** A draw counts as a defeat, and your party returns to town.
 - **[Arena](../arena/index.md):** a draw counts as a loss. <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span>
 
 ### Fatigue
@@ -28,7 +28,7 @@ Your party fights in a **2x2 grid**: two front line slots and two back line slot
 ### Front line
 
 - **Enemy melee attacks can only target your front line.** Melee attackers have to break through before they can reach anyone behind.
-- **Stepping up:** when a front line character falls, the ally behind them steps forward and counts as front line from then on, with no melee penalty.
+- **Stepping up:** When a front line character falls, the ally behind them steps forward and counts as front line from then on, with no melee penalty.
 
 ### Back line
 
@@ -37,8 +37,8 @@ Your party fights in a **2x2 grid**: two front line slots and two back line slot
 
 ### Who goes where
 
-- **Put your melee fighters up front.** Warriors, Blood Knights and dual-wielding Thieves do their damage up close, and the back line cuts melee damage by 35%. Blood Knights are melee only, so they belong up front every time.
-- **Put your ranged attackers and casters in back.** Rangers, Magicians and Priests lose nothing back there, and it keeps the fragile ones out of reach of enemy melee.
+- **Put your melee fighters up front.** Warriors, Blood Knights, and dual-wielding Thieves do their damage up close, and the back line cuts melee damage by 35%. Blood Knights are melee only, so they belong up front every time.
+- **Put your ranged attackers and casters in back.** Rangers, Magicians, and Priests lose nothing back there, and it keeps the fragile ones out of reach of enemy melee.
 - **Two and two is the natural fit.** With two melee and two ranged, everyone lands where they're strongest.
 - **Too many melee? Grab a bow.** If three of you fight up close, whoever ends up in back takes the 35% hit. Warriors and Thieves can switch to a bow and lose nothing. Bards can too, but they give up their instrument, their biggest source of Performance.
 - **Think about who steps up.** When a front liner falls, the ally behind them takes their place, so put your sturdier back liner behind the front liner most likely to drop first.
@@ -130,8 +130,8 @@ Barrier shows up most often on Intellect-based armor.
 
 Freeze and Stun have two extra rules so they can't lock someone down forever:
 
-- **Diminishing returns:** each Freeze or Stun puts a counter on the target for **7 seconds**. Every counter **halves** the length of the next Freeze or Stun.
-- **No stacking:** two Freezes or Stuns at the same time don't add together. The target is only frozen or stunned as long as the longest one.
+- **Diminishing returns:** Each Freeze or Stun puts a counter on the target for **7 seconds**. Every counter **halves** the length of the next Freeze or Stun.
+- **No stacking:** Two Freezes or Stuns at the same time don't add together. The target is only frozen or stunned as long as the longest one.
 
 See [Status Effects](status-effects.md) for everything else about statuses.
 

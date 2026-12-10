@@ -9,7 +9,7 @@
 
 ## Overview
 
-Sweetwater's waystones take you back to where it all started, now at level 25. It's the home of Intellect gear and the only place staves and bows drop, so casters and archers tend to spend a lot of time here. Meadowland Wilds is the easiest of its three decks to craft, since any two River, Flower or Song runes will do.
+Sweetwater's waystones take you back to where it all started, now at level 25. It's the home of Intellect gear and the only place staves and bows drop, so casters and archers tend to spend a lot of time here. Meadowland Wilds is the easiest of its three decks to craft, since any two River, Flower, or Song runes will do.
 
 ## Preferred gear drops
 
@@ -17,7 +17,7 @@ Sweetwater leans toward **Intellect-based** gear. It's not a guarantee, and some
 
 - **Staves** and **Bows** only drop in Sweetwater.
 - <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> **Axes** only drop here too.
-- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Hybrid gear here is usually <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>: armor, shields and axes. Hybrid swords can be <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> or <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>.
+- <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Hybrid gear here is usually <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>: armor, shields, and axes. Hybrid swords can be <span class="pdx-a pdx-a--str" title="Strength">STR</span>/<span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> or <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span>/<span class="pdx-a pdx-a--int" title="Intellect">INT</span>.
 
 ## Things to watch out for
 
@@ -37,10 +37,10 @@ Sweetwater leans toward **Intellect-based** gear. It's not a guarantee, and some
 
 **Meadowland Wilds and Canals of Sweetwater**
 
-- **A caster weapon that keeps you topped up.** <span class="pdx-u">Wickerbeast&#x27;s Gnarled Staff</span> brings 24 Intellect, Frost, Fire and Arcane Spell Power, and Lifesteal and Manasteal on every spell hit. Holy casters who'd rather carry a sword get the same idea from the <span class="pdx-u">Sweetwater Blessed Sword</span>.
-- **Defense for a caster.** <span class="pdx-u">Cape of First Bloom</span> stacks Barrier, Evasion, Magic Resistance and 8% Reduce All Damage.
+- **A caster weapon that keeps you topped up.** <span class="pdx-u">Wickerbeast&#x27;s Gnarled Staff</span> brings 24 Intellect, Frost, Fire, and Arcane Spell Power, and Lifesteal and Manasteal on every spell hit. Holy casters who'd rather carry a sword get the same idea from the <span class="pdx-u">Sweetwater Blessed Sword</span>.
+- **Defense for a caster.** <span class="pdx-u">Cape of First Bloom</span> stacks Barrier, Evasion, Magic Resistance, and 8% Reduce All Damage.
 - **Regen jewelry anyone can wear.** <span class="pdx-u">Ring of Sweetwater&#x27;s Blessing</span> and <span class="pdx-u">Amulet of Corrupted Growth</span> both give 10 Health Regen and 10 Mana Regen, with no attribute requirement.
-- **More damage for a Dexterity build.** <span class="pdx-u">Wickerbeast&#x27;s Grasp</span> adds Bonus Weapon, Physical and Magic Damage on top of 14 Dexterity.
+- **More damage for a Dexterity build.** <span class="pdx-u">Wickerbeast&#x27;s Grasp</span> adds Bonus Weapon, Physical, and Magic Damage on top of 14 Dexterity.
 
 **Festival of Petals**
 

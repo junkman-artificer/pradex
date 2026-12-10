@@ -1,9 +1,9 @@
-# Parties :lucide-triangle-alert:{ .lone-wolf-warn title="Ends Lone Wolf status" }
+# Parties :lucide-triangle-alert:{ .lone-wolf-warn title="Not available to Lone Wolves" }
 
 Grouping up makes some content easier and some rewards better.
 
 !!! warning "Lone Wolf players"
-    Joining a party ends your [Lone Wolf](../character-creation/index.md#lone-wolf-optional) status.
+    [Lone Wolves](../character-creation/index.md#lone-wolf-optional) can't join parties.
 
 ## Forming a party
 

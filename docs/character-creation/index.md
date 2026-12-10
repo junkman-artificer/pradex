@@ -26,7 +26,8 @@ Don't overthink it: you can switch classes any time you're in town, and each cla
 | [Priest](../classes/priest.md) | you like keeping your party alive with heals and support | Everyone |
 | [Bard](../classes/bard.md) | you like boosting allies and weakening enemies with songs | Subscribers |
 | [Blood Knight](../classes/blood-knight.md) | you like trading your own health for power, then winning it back | Subscribers |
-| [Ranger](../classes/ranger.md) | you like picking enemies off from the back line with a bow | Subscribers, current season only |
+| [Ranger](../classes/ranger.md) | you like picking enemies off from the back line with a bow | Subscribers |
+| [Monk](../classes/monk.md) | you want to brawl up front, building Chi to strike and shield yourself | Subscribers, current season only |
 
 </div>
 
@@ -52,14 +53,14 @@ There's no cross-server play, and to join someone's party you also need to be in
 
 During creation, there's a checkbox to start as a **Lone Wolf**. It's a challenge mode with no gameplay benefit at all. The only reward is a spot on the Solo Leaderboard, so it's purely for bragging rights.
 
-You lose Lone Wolf status as soon as you interact with other players. That includes:
+Lone Wolf is permanent. The game won't let a Lone Wolf do anything that involves other players, so there's no way to lose it by accident. That means no:
 
 - Parties
 - [The Arena](../arena/index.md)
 - The Trading Post
 - Trading
 
-Here's the thing: there's no downside to checking it. If you change your mind, just play with others and the status quietly drops off, no penalty. You can't turn it on later, though, so if you're on the fence, check it and keep your options open.
+Since you can't turn it on later or off again, only check it if you're sure you want to play that character completely solo.
 
 ## Once you start: VITA
 

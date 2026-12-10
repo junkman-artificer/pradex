@@ -25,8 +25,8 @@ Subscribers get 2 extra attunements on every item.
 
 An **attunement** is one roll when enchanting. You can spend it in one of two ways:
 
-- **Reroll the affix:** get three new random options, each with its own affix, tier, and value, and pick one to replace the current affix.
-- **Reroll the value:** keep the affix and its tier, and roll for a new value within that tier's range. For example, if your affix's tier has a 9 to 12% range, you can reroll it in hopes of hitting 12%.
+- **Reroll the affix:** Get three new random options, each with its own affix, tier, and value, and pick one to replace the current affix.
+- **Reroll the value:** Keep the affix and its tier, and roll for a new value within that tier's range. For example, if your affix's tier has a 9 to 12% range, you can reroll it in hopes of hitting 12%.
 
 There's no way to reroll just the tier. A higher tier only comes from getting lucky on a full affix reroll.
 

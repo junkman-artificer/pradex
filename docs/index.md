@@ -6,9 +6,9 @@
 Your field guide to Prado. Everything from making your first character to mastering the waystones, all in one place.
 
 <ul class="pdx-hero__stats" markdown="0">
-<li><b>7</b><a href="classes/">Classes</a></li>
-<li><b>86</b><a href="spellbooks/">Spells</a></li>
-<li><b>5</b><a href="crafting/">Professions</a></li>
+<li><b>8</b><a href="classes/">Classes</a></li>
+<li><b>99</b><a href="spellbooks/">Spells</a></li>
+<li><b>6</b><a href="crafting/">Professions</a></li>
 </ul>
 </div>
 
@@ -38,11 +38,19 @@ Your field guide to Prado. Everything from making your first character to master
 
     [:lucide-arrow-right: Play](getting-started/first-steps.md)
 
+-   :lucide-scroll-text:{ .lg .middle } __Quests__
+
+    ---
+
+    Who needs a hand, where to go, and what you'll get for it.
+
+    [:lucide-arrow-right: Lend a hand](quests/index.md)
+
 -   :lucide-playing-cards-fan:{ .lg .middle } __Classes__
 
     ---
 
-    Priorities, tips and uniques for every class.
+    Priorities, tips, and uniques for every class.
 
     [:lucide-arrow-right: Choose](classes/index.md)
 

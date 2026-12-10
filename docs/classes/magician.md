@@ -8,11 +8,11 @@
     - **Role:** Caster
     - **Access:** Everyone
     - **Weapons:** Orb, Dagger, Sword, Mace, Spear, Staff, Wand
-    - **Playstyle:** Commands fire, frost, lightning and arcane magic, usually from the back. Keeps the whole party's mana flowing.
+    - **Playstyle:** Commands fire, frost, lightning, and arcane magic, usually from the back. Keeps the whole party's mana flowing.
 
 ## Overview
 
-The Magician is the party's spellcaster and its battery. Their spells draw on fire, frost, lightning and arcane magic, dealing damage over time or all at once, and they're a powerful source of crowd control: **Blizzard** alone has a chance to freeze every enemy at once. **Firebrand Weapon** and **Icebrand Weapon** pass that power to the front line, and they really shine on allies with fast weapons that land lots of hits. On top of that, **Arcane Infusion** keeps the whole party's mana topped off like nothing else in the game, and the Magician is the only class that eventually gets a fourth ability slot.
+The Magician is the party's spellcaster and its battery. Their spells draw on fire, frost, lightning, and arcane magic, dealing damage over time or all at once, and they're a powerful source of crowd control: **Blizzard** alone has a chance to freeze every enemy at once. **Firebrand Weapon** and **Icebrand Weapon** pass that power to the front line, and they really shine on allies with fast weapons that land lots of hits. On top of that, **Arcane Infusion** keeps the whole party's mana topped off like nothing else in the game, and the Magician is the only class that eventually gets a fourth ability slot.
 
 The trade-off is that Magicians are fragile. Most of their power comes from Intellect rather than Armor or Health, so they usually cast from the back, though some builds hold the front line just fine.
 
@@ -71,7 +71,7 @@ The big picture for building a Magician, most important first:
 2. **Spell Power that matches your build.** If you're casting fire spells, Fire Spell Power is worth far more than Intellect, and the same goes for frost and the other schools. Intellect still helps, though, since **Manafont** turns every 10 Intellect into +1 Mana Regen.
 3. **Barrier and Health.** You're fragile, so a little extra padding keeps you casting when something gets through to the back line.
 
-These are a starting point. As you head into the endgame, stats like Hit, attack speed and Ability Cooldown start to matter more, depending on where you take your build.
+These are a starting point. As you head into the endgame, stats like Hit, attack speed, and Ability Cooldown start to matter more, depending on where you take your build.
 
 For specific gear, see [Gearing Up](../gearing-up/index.md).
 
@@ -90,7 +90,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Calypthia, the Guardian Nereid: Helmet, Chest, Necklace"
     **Found in:** Relic's Rest, at the end of the Sunken Crypts :lucide-move-right: The Drowned Tombs :lucide-move-right: Relic's Rest triple-decker (The Burrows). Level 11 gear.
 
-    **Why:** Intellect, Mana Regen and Barrier on every piece. The Seal is the real prize: jewelry is already hard to find, and Mana Regen gear is rare before the endgame, so it really stands out. Outside of a lucky Smithing craft, it's likely the only one you'll see while leveling, and pretty much everyone wears it all the way from 11 to 25.
+    **Why:** Intellect, Mana Regen, and Barrier on every piece. The Seal is the real prize: jewelry is already hard to find, and Mana Regen gear is rare before the endgame, so it really stands out. Outside of a lucky Smithing craft, it's likely the only one you'll see while leveling, and pretty much everyone wears it all the way from 11 to 25.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Nereid&#x27;s Crown</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">18</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Barrier <b class="c-bar">12</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">14</b></span></div></div>
 

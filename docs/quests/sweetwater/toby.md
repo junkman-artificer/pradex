@@ -1,0 +1,68 @@
+# Toby { data-no="05" data-kind="NPC" }
+
+<p class="pdx-types"><span class="pdx-tag">Meadowshire</span><span class="pdx-tag">3 quests</span></p>
+
+Toby is Sweetwater's apothecary. He brews his own potions, and teaches a remedy or two to anyone headed out on the road. His shop sits inside the Sunflower Market, with an Alchemy Lab right next door.
+
+!!! info "At a glance"
+    - **Where:** The Sunflower Apothecary, <span class="pdx-loc">Meadowshire · 48, 34</span>. Buy, Sell, and Use Laboratory.
+    - **Quests:** 3 so far, one after another, plus a fourth that unlocks at level 6
+    - **Total rewards:** 250 EXP, a potion of your choice, and 1 silver
+
+## Frogs in the Pond
+
+Toby has a potion for a strapping young adventurer like you, but the one he's working on needs frog legs, and he's all out.
+
+- **Items to turn in:** Frog Legs × 3
+- **Where:** The river frogs at the pond east of his stall.
+- **Rewards:** 75 EXP, and **choose one of**:
+
+<div class="pdx-compact" markdown>
+
+| Potion | Level | Effect |
+|---|---|---|
+| Sage's Incense | 3 | +4 <span class="pdx-a pdx-a--int" title="Intellect">INT</span>, restores 15 mana |
+| Nimbleweed Tonic | 3 | +4 <span class="pdx-a pdx-a--dex" title="Dexterity">DEX</span> and +2% weapon hit chance |
+| Ironblood Potion | 5 | +3 <span class="pdx-a pdx-a--str" title="Strength">STR</span>, restores 15 health |
+
+</div>
+
+Only one potion can be active at a time. Toby brewed all three himself.
+
+## A Balm for the Road
+
+Toby teaches Meadowshire Balm to every adventurer who comes through. It's simple to make, and handy on the road.
+
+- **Objectives:**
+    1. Gather Meadowbloom outside Sweetwater. **0 / 3**
+    2. Brew a Meadowshire Balm at Toby's bench.
+- **Where:** Meadowbloom grows in the wildflower meadows outside the village. Pick the flowers in full bloom. Out west they call it wayflower.
+- **How:** Tap Toby's shop, or the **Alchemy Lab** right next to it, and press **Use Laboratory**. Meadowshire Balm takes 2 Meadowbloom and 1 Earth Crystal, and restores 24 health.
+- **Rewards:** 75 EXP.
+
+!!! tip "Bring a sickle"
+    You need a sickle to pick meadowbloom. Hilda gives you a Copper Sickle in [Pell's Errand](hilda.md#pells-errand), or Toby sells one for 90 copper. He also keeps a few Earth Crystals for sale.
+
+## Water from a Living Spring
+
+A friend of Toby's keeps an apothecary in the capital, and she needs water from a living spring for a special order. There's one in the hills east of the village, and the Whispering Caves lead up to it.
+
+- **Objective:** Take water from the Living Spring.
+- **Items to turn in:** Flask of Living Water × 1
+- **Where:** The **Living Spring**, at <span class="pdx-loc">Meadowshire · 69, 36</span>. Tap it and press **Take**.
+- **Rewards:** 100 EXP and 1 silver.
+
+### Getting to the spring
+
+1. Enter the Whispering Caves at the cave mouth, <span class="pdx-loc">Meadowshire · 62, 41</span>, where you found [Pell](pell.md).
+2. Head through the caves to the far exit at <span class="pdx-loc">Whispering Caves · 50, 34</span>.
+3. You come out in the hills above Meadowshire. Follow the stream east to the spring.
+
+!!! warning "River Golems"
+    River Golems (Level 3) guard the spring and don't take kindly to visitors. Expect a few fights on the way in.
+
+## Water for Sabine
+
+Toby's next quest, **Water for Sabine**, unlocks at **level 6**. We haven't reached it yet.
+
+[:lucide-arrow-right: Next: Edith](edith.md)

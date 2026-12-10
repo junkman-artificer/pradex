@@ -54,7 +54,7 @@ Roll a whole new affix for a slot. You're offered **three random choices** from 
 
 </div>
 
-The table is worked out from that rule, which fits every cost tested so far in Magic, Spirit and Astral. Mystic hasn't been tested yet.
+The table is worked out from that rule, which fits every cost tested so far in Magic, Spirit, and Astral. Mystic hasn't been tested yet.
 
 ### Reroll a value
 
