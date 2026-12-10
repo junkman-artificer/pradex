@@ -20,6 +20,7 @@ Everything marked <span class="pdx-status pdx-status--unconfirmed" title="A best
 | Piercing Shot's second target, Decoy's counterattack, and Mighty Strikes' splash don't trigger Weapon Manasteal | [Mana Calculator](../tools/mana-calculator.md#how-it-counts) | Mana before and after each one with Weapon Manasteal on gear |
 | Where the Smithing weapon recipes are found | [Smithing](../crafting/smithing.md) | The deck or vendor where you got the recipe |
 | Great Axes come with % Weapon Crit Rate on their damage roll, like Swords and Daggers do | [Stats](../gearing-up/stats.md#damage-prefix-bonuses) | A Great Axe showing Crit Rate as part of its damage |
+| Deleting your account and making a new one locks you out of Seasonal for 30 days | [Character Creation](../character-creation/index.md#seasonal-or-legacy) | The lockout message after remaking an account |
 | Staffs are the only pure Intellect two-handers, apart from the odd Epic Great Sword | [Enchanting Strategy](../enchanting/strategy.md#where-the-best-rolls-live) | Any other two-hander rolling pure Intellect |
 
 </div>

@@ -47,7 +47,9 @@ You can start on the current season or on Legacy.
 There's no cross-server play, and to join someone's party you also need to be in the same area as them. Check where your friends are playing before you pick!
 
 !!! danger "Don't delete a Seasonal character to remake it"
-    Deleting your Seasonal character can lock you out of Seasonal for **30 days**. If you're unhappy with a character, sleep on it before you hit delete.
+    Deleting your Seasonal character throws away the last two days of walking your VITA is built from, so a new character starts with less. If you're unhappy with a character, sleep on it before you hit delete.
+
+    <span class="pdx-status pdx-status--unconfirmed" title="A best guess that hasn't been tested yet.">Unconfirmed</span> Deleting your whole account and making a new one can lock you out of Seasonal for **30 days**.
 
 ## Lone Wolf (optional)
 

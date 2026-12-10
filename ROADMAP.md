@@ -113,7 +113,7 @@ Nothing right now.
 
 ### On hold until Season 10
 
-Dylan (the developer) acknowledged Pradex on 2026-11-20 and asked us to wait for the Season 10 release before making too many changes, since significant parts of the game are changing. Until S10 drops, keep edits small (fixes and confirmed facts) and use the time to plan the sections below. Once it lands, recheck every page against the new season before adding anything new. Season 10 dropped by 2026-12-08 and added quests, so the recheck of older pages is still to do.
+Dylan (the developer) acknowledged Pradex on 2026-11-20 and asked us to wait for the Season 10 release before making too many changes, since significant parts of the game are changing. Until S10 drops, keep edits small (fixes and confirmed facts) and use the time to plan the sections below. Once it lands, recheck every page against the new season before adding anything new. Season 10 dropped by 2026-12-08 and added quests, so the recheck of older pages is still to do. As of 2026-12-09 the Season 10 rebuild of the world only goes up to just before Gloomhaven, so later regions may still change. Known recheck items: the Tailoring page says Highland Fleece only drops in the Shepherd's Steppes double-decker, but Season 10 has no double-deckers; the Economy page says the Trading Post unlocks at Eastern Gate, but Sweetwater now has one. To do: a Sweetwater Market entry (the long row of stalls in Meadowshire, with skillbooks for sale, the first Trading Post, and more). Ezraek is getting screenshots.
 
 ### 2. Extend the dex pattern to the pages that are already entries
 

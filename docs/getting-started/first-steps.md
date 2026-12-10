@@ -4,7 +4,7 @@ Character made? You'll start in Sweetwater. Here's how a first session usually g
 
 ## 1. Open your starting packs
 
-Check your inventory for packs that can be opened. There should be one with some health and mana recovery food. Be sure to open the pack from your friend code too (unless you skipped it) and equip your **Ring of Friendship**.
+Check your inventory for packs that can be opened. There should be one with some health and mana recovery food. Be sure to open the pack from your friend code too (unless you skipped it) and equip your **Ring of Friendship** for a small boost of 1 Health Regen.
 
 ## 2. Aim for 5,000 steps a day
 
@@ -12,46 +12,49 @@ Your first 5,000 steps each day earn the most VITA, plus 200 bonus experience. M
 
 [:lucide-arrow-right: How VITA works](core-concepts.md#vita)
 
-## 3. Get your first ability
+## 3. Help Marvin on Pebble Beach
 
-**Pebble Beach** is the level 1 adventure deck, so start there. Crooked Creek will open up, but I recommend running the **Forage at Lake Serentis** gathering deck to make sure you reach level 2 and pick up some materials you can sell in town.
+Your first quests start at Marvin's campfire on **Pebble Beach**. Look for the **!** over his head. His five quests walk you through the basics: pull his axe out of the driftwood, chop birch, catch a couple of fish, then split firewood and cook supper over his campfire.
+
+When supper's done, you get to pick your **first weapon**: a **Rusty Sword** or a **Wooden Bow**.
+
+!!! tip "Take the bow if you can"
+    If your class can use a bow, take the Wooden Bow. It starts with noticeably higher damage per second than the Rusty Sword.
+
+Marvin's last quest sends you west to Sweetwater with a message for Hilda.
+
+[:lucide-arrow-right: Marvin's quests](../quests/sweetwater/marvin.md)
+
+## 4. Stop at Bram's watchtower
+
+On the road west, Bram takes one look at your clothes and sends you down into his watchtower cellar for his old party's trunk. Expect a fight or two down there. Bring it back for a set of **Simple Cotton** clothes and your pick of **class Manuals**. Choose the one for your class, since that's your **first ability**. Then climb to the top of the tower for one more quest and a look at the whole road ahead.
+
+To learn and equip your ability:
+
+1. Find the Manual in the **Consumables** tab of your Inventory and click **Consume Item**.
+2. Go to **Profile**, then **Traits & Abilities** at the bottom, and click an empty ability slot.
+3. Click the ability you want and click **Equip** to add it to your active abilities.
+
+Now you can spend your mana (or health, for a Blood Knight) on powerful attacks that make monsters much easier to take down. Warriors get **Rage**, which powers up each consecutive swing and costs nothing to keep active.
+
+[:lucide-arrow-right: Bram's quests](../quests/sweetwater/bram.md)
+
+## 5. Reach Hilda and set your Hearth
+
+Follow the road to the **Riverbend Tavern** and give Hilda Marvin's message. While you're there, tap the tavern and press **Set as Hearth**. That makes the Riverbend Tavern your party's home base and respawn point.
+
+The tavern is also the first place you can **Sell**, which brings up one important rule.
 
 !!! warning "Never vendor your crystals"
     Every crafting recipe needs at least one crystal, and you'll go through a lot of them. Don't sell them to vendors. If you have extra of one kind, sell it to players on the [Trading Post](../economy/index.md#trading-post), then buy the ones you need from shops, which are usually cheaper.
 
-The goal is to get your first ability as soon as possible. Abilities are learned from spellbooks, which you can find as random monster drops or buy from the **Skillbooks** tab in certain stores, like the **Sunflower Market** in Sweetwater. Click a spellbook and check its class tag to make sure it's for your class.
+That's your first steps done. You've got a weapon, some clothes, your first ability, and a place to come home to. Hilda has plenty more work for you from here.
 
-To learn and equip it:
-
-1. Find the spellbook in the **Consumables** tab of your Inventory and click **Consume Item**.
-2. Go to **Profile**, then **Traits & Abilities** at the bottom, and click an empty ability slot.
-3. Click the ability you want and click **Equip** to add it to your active abilities.
-
-Now you can spend your mana (or health, for a Blood Knight) on powerful attacks that make monsters much easier to take down. Warriors have a unique option here: **Rage** powers up each consecutive swing and costs nothing to keep active, all the time.
-
-Keep an eye out for the Honeyglow Bear in Whispering Caves, since its Uniques are a nice early boost.
-
-## 4. Get geared
-
-It's important to fill all your gear slots as fast as possible, with your weapon as the top priority. Pay attention to monster drops and equip things as they drop, or fill any empty slots with gear from the store.
-
-If you've been lucky enough to find some Wind Crystals, seriously consider Tailoring some armor to get started. Crafted gear always starts as Uncommon with both affix slots filled, so it's much stronger than the Common gear in the store.
-
-[:lucide-arrow-right: Gearing Up](../gearing-up/index.md)
-
-## 5. Rest and restock in town
-
-Rest at the **Riverbend Tavern** to recover health and mana between runs, and stock up on food at the **Sunflower Market**. Keep in mind that leveling up instantly refills your health and mana, so if you're close to your next level, push through instead of resting and save yourself some coins.
-
-[:lucide-arrow-right: Economy](../economy/index.md)
-
-## 6. Head to Westfield at level 5
-
-**Travel to Westfield** takes you to the next town, with farmland decks and the Old Mill dungeon. Be warned, though: Westfield has no Alchemy station, so brew any potions you'll need before you head out.
+[:lucide-arrow-right: Hilda's quests](../quests/sweetwater/hilda.md)
 
 !!! warning "Common early mistakes"
-    - **Leaving your ability on all the time.** Early on, your mana can't keep up with it. Try using it for the first fight of a deck, then turning it off until you've recovered, so you don't run out of gas halfway through. This gets important once you reach double-deckers like Old Mill Dungeon into The Miller's Vault, which ends with a powerful Unique Monster "boss" fight. The [Mana Calculator](../tools/mana-calculator.md) shows how many fights your mana lasts with it on.
+    - **Leaving your ability on all the time.** Early on, your mana can't keep up with it. Try using it for the first fight of a deck, then turning it off until you've recovered, so you don't run out of gas halfway through. This gets important in caves and buildings with more than one floor, where the fights keep coming and there's nowhere to rest until you're back out. The [Mana Calculator](../tools/mana-calculator.md) shows how many fights your mana lasts with it on.
     - **Spending every last coin.** Resting gets more expensive as you go, so keep a buffer.
-    - **Deleting a Seasonal character on a whim.** It can lock you out of Seasonal for 30 days.
+    - **Deleting a Seasonal character on a whim.** You lose the last two days of walking that your VITA is built from.
 
 [:lucide-arrow-right: Next: Quests](../quests/index.md)
