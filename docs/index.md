@@ -12,6 +12,9 @@ Your field guide to Prado. Everything from making your first character to master
 </ul>
 </div>
 
+!!! warning "Season 10 changed a lot"
+    Season 10 brought some massive changes to Prado, and Pradex is straddling the line between Season 9 and Season 10 while we play through the new content and learn how it all works. Pages like [Quests](quests/index.md) and [First Steps](getting-started/first-steps.md) are up to date, but others still describe Season 9 and will be updated as we go. If something here doesn't match what you see in game, trust the game, and let Ezraek know.
+
 <div class="grid cards" markdown>
 
 -   :lucide-rocket:{ .lg .middle } __Getting Started__

@@ -53,7 +53,7 @@ That's your first steps done. You've got a weapon, some clothes, your first abil
 [:lucide-arrow-right: Hilda's quests](../quests/sweetwater/hilda.md)
 
 !!! warning "Common early mistakes"
-    - **Leaving your ability on all the time.** Early on, your mana can't keep up with it. Try using it for the first fight of a deck, then turning it off until you've recovered, so you don't run out of gas halfway through. This gets important in caves and buildings with more than one floor, where the fights keep coming and there's nowhere to rest until you're back out. The [Mana Calculator](../tools/mana-calculator.md) shows how many fights your mana lasts with it on.
+    - **Leaving your ability on all the time.** Early on, your mana can't keep up with it. Try saving it for the tougher fights and turning it off while you recover, so you don't run out of gas halfway through. This gets important in caves and buildings with more than one floor, where the fights keep coming and there's nowhere to rest until you're back out. The [Mana Calculator](../tools/mana-calculator.md) shows how long your mana lasts with it on.
     - **Spending every last coin.** Resting gets more expensive as you go, so keep a buffer.
     - **Deleting a Seasonal character on a whim.** You lose the last two days of walking that your VITA is built from.
 
