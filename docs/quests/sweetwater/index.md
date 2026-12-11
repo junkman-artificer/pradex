@@ -1,6 +1,6 @@
 # Sweetwater Quests { data-no="01" data-kind="Region" }
 
-<p class="pdx-types"><span class="pdx-tag">6 townsfolk</span><span class="pdx-tag">17 quests</span></p>
+<p class="pdx-types"><span class="pdx-tag">6 townsfolk</span><span class="pdx-tag">18 quests</span></p>
 
 Your first quests start on **Pebble Beach**, at Marvin's campfire, and follow the road west into **Meadowshire**, the farmland around the Riverbend Tavern.
 
@@ -46,7 +46,7 @@ Your first quests start on **Pebble Beach**, at Marvin's campfire, and follow th
 
     Sweetwater's apothecary, at the Sunflower Apothecary in the market.
 
-    [:lucide-arrow-right: 3 quests](toby.md)
+    [:lucide-arrow-right: 4 quests](toby.md)
 
 -   :lucide-flower-2:{ .lg .middle } __Edith__
 
@@ -78,10 +78,11 @@ Each person's quests are listed in the order they unlock. Watch the **Turn in to
 | Hilda | [Soup for Edith](hilda.md#soup-for-edith) | **Edith** |
 | Pell | [Earthcaps in the Dark](pell.md#earthcaps-in-the-dark) | **Hilda** |
 | Pell | [Pell's Pouch](pell.md#pells-pouch) | Pell |
-| Pell | [A Letter Home](pell.md#a-letter-home) | **Bess**, in Westfield |
+| Pell | [A Letter Home](pell.md#a-letter-home) | **[Bess](../westfield/bess.md)**, in Westfield |
 | Toby | [Frogs in the Pond](toby.md#frogs-in-the-pond) | Toby |
 | Toby | [A Balm for the Road](toby.md#a-balm-for-the-road) | Toby |
 | Toby | [Water from a Living Spring](toby.md#water-from-a-living-spring) | Toby |
+| Toby | [Water for Sabine](toby.md#water-for-sabine) | **Sabine**, in the Old City |
 | Edith | [Tending the Graves](edith.md#tending-the-graves) | Edith |
 
 </div>

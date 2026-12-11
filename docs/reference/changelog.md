@@ -2,6 +2,12 @@
 
 A log of what's been added to the guide.
 
+## December 11, 2026
+
+- **[Westfield](../quests/westfield/index.md)**: a new quest region with Bess, Silas, and Jem, 7 quests in all, from beetles in the wheat to what's grinding under the old mill. Bess's page shows the road there from Sweetwater in pictures.
+- **[Toby](../quests/sweetwater/toby.md#water-for-sabine)**: Water for Sabine, his level 6 quest, is now on his page.
+- **[Quests](../quests/sweetwater/index.md)**: every Sweetwater quest now has a Screenshots dropdown, and each person's page has a Getting there dropdown that shows where to find them. Tap a picture to see it full screen.
+
 ## December 9, 2026
 
 - **[Quests](../quests/index.md)**: four more Sweetwater quests from Toby, Edith, and Pell, plus a new page for Edith. Sweetwater is now fully mapped.

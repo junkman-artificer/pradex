@@ -16,6 +16,9 @@ Your first 5,000 steps each day earn the most VITA, plus 200 bonus experience. M
 
 Your first quests start at Marvin's campfire on **Pebble Beach**. Look for the **!** over his head. His five quests walk you through the basics: pull his axe out of the driftwood, chop birch, catch a couple of fish, then split firewood and cook supper over his campfire.
 
+!!! tip "Chop extra birch for firewood"
+    While you're chopping birch for Marvin, chop a few extra logs. At his workbench, each Birch Log splits into 1 **Firewood**, with no crystal needed. Firewood lights the campfires you'll find around the map, and a lit campfire lets you **Rest** outside the inns. Carrying a few saves you from wasting steps walking back and forth to an inn every time you need to rest.
+
 When supper's done, you get to pick your **first weapon**: a **Rusty Sword** or a **Wooden Bow**.
 
 !!! tip "Take the bow if you can"

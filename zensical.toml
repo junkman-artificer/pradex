@@ -30,6 +30,12 @@ nav = [
       { "Toby" = "quests/sweetwater/toby.md" },
       { "Edith" = "quests/sweetwater/edith.md" },
     ] },
+    { "Westfield" = [
+      "quests/westfield/index.md",
+      { "Bess" = "quests/westfield/bess.md" },
+      { "Silas" = "quests/westfield/silas.md" },
+      { "Jem" = "quests/westfield/jem.md" },
+    ] },
   ] },
   { "Classes" = [
     "classes/index.md",

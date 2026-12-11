@@ -14,6 +14,14 @@ Quests are grouped by region, and then by the person who gives them, so you can 
 
     [:lucide-arrow-right: Sweetwater quests](sweetwater/index.md)
 
+-   :lucide-wheat:{ .lg .middle } __Westfield__
+
+    ---
+
+    Farm country across the river. Three farmers around the hamlet of Flaxton, and an old mill with a secret.
+
+    [:lucide-arrow-right: Westfield quests](westfield/index.md)
+
 </div>
 
 ## How quests work

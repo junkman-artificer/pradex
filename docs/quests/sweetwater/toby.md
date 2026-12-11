@@ -6,8 +6,16 @@ Toby is Sweetwater's apothecary. He brews his own potions, and teaches a remedy 
 
 !!! info "At a glance"
     - **Where:** The Sunflower Apothecary, <span class="pdx-loc">Meadowshire · 48, 34</span>. Buy, Sell, and Use Laboratory.
-    - **Quests:** 3 so far, one after another, plus a fourth that unlocks at level 6
-    - **Total rewards:** 250 EXP, a potion of your choice, and 1 silver
+    - **Quests:** 4, one after another. The fourth unlocks at level 6
+    - **Total rewards:** 350 EXP, a potion of your choice, and 1 silver
+
+??? example "Getting there, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![From the Riverbend Tavern, follow the road north and up the hill to the Sunflower Apothecary](../../assets/screens/sweetwater/toby/getting-there-1.webp){ loading=lazy }
+    ![The Sunflower Apothecary, Meadowshire · 48, 34](../../assets/screens/sweetwater/toby/getting-there-2.webp){ loading=lazy }
+
+    </div>
 
 ## Frogs in the Pond
 
@@ -29,6 +37,14 @@ Toby has a potion for a strapping young adventurer like you, but the one he's wo
 
 Only one potion can be active at a time. Toby brewed all three himself.
 
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/toby/frogs-in-the-pond-1.webp){ loading=lazy }
+    ![Turn in, and choose a potion](../../assets/screens/sweetwater/toby/frogs-in-the-pond-2.webp){ loading=lazy }
+
+    </div>
+
 ## A Balm for the Road
 
 Toby teaches Meadowshire Balm to every adventurer who comes through. It's simple to make, and handy on the road.
@@ -42,6 +58,16 @@ Toby teaches Meadowshire Balm to every adventurer who comes through. It's simple
 
 !!! tip "Bring a sickle"
     You need a sickle to pick meadowbloom. Hilda gives you a Copper Sickle in [Pell's Errand](hilda.md#pells-errand), or Toby sells one for 90 copper. He also keeps a few Earth Crystals for sale.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/toby/a-balm-for-the-road-1.webp){ loading=lazy }
+    ![The Alchemy Lab next to Toby's stall](../../assets/screens/sweetwater/toby/a-balm-for-the-road-2.webp){ loading=lazy }
+    ![Brew the Meadowshire Balm](../../assets/screens/sweetwater/toby/a-balm-for-the-road-3.webp){ loading=lazy }
+    ![Turn in to Toby](../../assets/screens/sweetwater/toby/a-balm-for-the-road-4.webp){ loading=lazy }
+
+    </div>
 
 ## Water from a Living Spring
 
@@ -61,8 +87,37 @@ A friend of Toby's keeps an apothecary in the capital, and she needs water from 
 !!! warning "River Golems"
     River Golems (Level 3) guard the spring and don't take kindly to visitors. Expect a few fights on the way in.
 
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/toby/water-from-a-living-spring-1.webp){ loading=lazy }
+    ![The cave mouth, Meadowshire · 62, 41](../../assets/screens/sweetwater/toby/water-from-a-living-spring-2.webp){ loading=lazy }
+    ![The far exit, Whispering Caves · 50, 34](../../assets/screens/sweetwater/toby/water-from-a-living-spring-3.webp){ loading=lazy }
+    ![The Living Spring, Meadowshire · 69, 36](../../assets/screens/sweetwater/toby/water-from-a-living-spring-4.webp){ loading=lazy }
+    ![Tap the spring and press Take](../../assets/screens/sweetwater/toby/water-from-a-living-spring-5.webp){ loading=lazy }
+    ![Turn in to Toby](../../assets/screens/sweetwater/toby/water-from-a-living-spring-6.webp){ loading=lazy }
+
+    </div>
+
 ## Water for Sabine
 
-Toby's next quest, **Water for Sabine**, unlocks at **level 6**. We haven't reached it yet.
+Toby has packed some water for his friend Sabine, who keeps an apothecary in the Old City, but he can't leave the shop that long. If you're headed that way, he'd like you to carry it.
+
+- **Unlocks:** At **level 6**.
+- **You'll receive:** **Parcel for Sabine** to deliver.
+- **Turn in to:** Sabine, at her apothecary in the Old City.
+- **Rewards:** 100 EXP.
+
+!!! note "Still being mapped"
+    The Old City is a long way past Westfield, and we haven't reached Sabine yet. Where to find her will be added once we do.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+        ![Water for Sabine needs level 6](../../assets/screens/sweetwater/toby/water-for-sabine-1.webp){ loading=lazy }
+    ![Toby, once you reach level 6](../../assets/screens/sweetwater/toby/water-for-sabine-2.webp){ loading=lazy }
+    ![The quest card](../../assets/screens/sweetwater/toby/water-for-sabine-3.webp){ loading=lazy }
+
+    </div>
 
 [:lucide-arrow-right: Next: Edith](edith.md)

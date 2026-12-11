@@ -9,6 +9,16 @@ Silas tans hides on his racks by the river, and keeps to himself.
     - **Quests:** 2, one after another
     - **Total rewards:** 250 EXP and a Copper Skinning Knife
 
+??? example "Getting there, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![From the Riverbend Tavern, cross the bridge to the market, then follow the road west and south to Silas, Westfield · 38, 57](../../assets/screens/westfield/silas/getting-there-1.webp){ loading=lazy }
+    ![From The Hayloft there are two ways: north over the bridge and take the road around, or south to the Stepping Stones](../../assets/screens/westfield/silas/getting-there-2.webp){ loading=lazy }
+    ![Either cross the Stepping Stones or come down the road around, and you reach Silas](../../assets/screens/westfield/silas/getting-there-3.webp){ loading=lazy }
+    ![Silas's stilt house, Westfield · 38, 57](../../assets/screens/westfield/silas/getting-there-4.webp){ loading=lazy }
+
+    </div>
+
 ## Foxes at the Racks
 
 Silas dries hare meat on racks out the back, and the foxes have found it. They come up from the fields at night and pull it down, and he can't sit up every night watching for them.
@@ -18,6 +28,14 @@ Silas dries hare meat on racks out the back, and the foxes have found it. They c
 - **Rewards:** 150 EXP and a **Copper Skinning Knife**.
 
 The knife is his spare. From now on, when you bring down a fox or a hare, you can take the hide before you move on.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/westfield/silas/foxes-at-the-racks-1.webp){ loading=lazy }
+    ![Turn in for the Copper Skinning Knife](../../assets/screens/westfield/silas/foxes-at-the-racks-2.webp){ loading=lazy }
+
+    </div>
 
 ## The Tanner's Trade
 
@@ -33,5 +51,16 @@ Hares and foxes both give a soft hide, the leather farmers want for gloves and b
 
 !!! tip "Bring an Earth Crystal"
     You can't tan without an Earth Crystal. Toby sells them in Sweetwater, so grab one before you head out. Once the quest is done, Silas lets you use the racks whenever you like.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/westfield/silas/the-tanners-trade-1.webp){ loading=lazy }
+    ![Show Silas your hides](../../assets/screens/westfield/silas/the-tanners-trade-2.webp){ loading=lazy }
+    ![The Tanning Rack, Westfield · 41, 59](../../assets/screens/westfield/silas/the-tanners-trade-3.webp){ loading=lazy }
+    ![Craft Light Leather](../../assets/screens/westfield/silas/the-tanners-trade-4.webp){ loading=lazy }
+    ![Turn in to Silas](../../assets/screens/westfield/silas/the-tanners-trade-5.webp){ loading=lazy }
+
+    </div>
 
 [:lucide-arrow-right: Next: Jem](jem.md)

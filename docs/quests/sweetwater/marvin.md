@@ -18,6 +18,15 @@ Marvin left his axe stuck in some driftwood down the shore this morning, and wou
 - **Where:** The **Marvin's Axe** spot, a driftwood stump down on the beach. Tap it and press **Pull**.
 - **Rewards:** 50 EXP and the **Copper Felling Axe**. He lets you keep it.
 
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![Marvin's first quest](../../assets/screens/sweetwater/marvin/a-new-friend-1.webp){ loading=lazy }
+    ![Marvin's axe, stuck in the driftwood on the shore](../../assets/screens/sweetwater/marvin/a-new-friend-2.webp){ loading=lazy }
+    ![Turn in to Marvin](../../assets/screens/sweetwater/marvin/a-new-friend-3.webp){ loading=lazy }
+
+    </div>
+
 ## Wood for the Kettle
 
 Now that you have an axe, Marvin wants logs for his kettle.
@@ -26,6 +35,14 @@ Now that you have an axe, Marvin wants logs for his kettle.
 - **Where:** The patch of young birch just north of the camp.
 - **Rewards:** 50 EXP and a **Birch Fishing Pole**, which he carves from fresh birch while you wait.
 
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/marvin/wood-for-the-kettle-1.webp){ loading=lazy }
+    ![Turn in to Marvin for the fishing pole](../../assets/screens/sweetwater/marvin/wood-for-the-kettle-2.webp){ loading=lazy }
+
+    </div>
+
 ## Teach a Friend to Fish
 
 Time to try out the new pole. The best spots are just off the shore, but the gulls have taken them over.
@@ -33,6 +50,14 @@ Time to try out the new pole. The best spots are just off the shore, but the gul
 - **Objective:** Catch fish at the Fishing Spots. **0 / 2**
 - **Where:** The fishing spots just off the shore.
 - **Rewards:** 50 EXP and **2 Fire Crystals**, for cooking supper.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/marvin/teach-a-friend-to-fish-1.webp){ loading=lazy }
+    ![Turn in to Marvin for the Fire Crystals](../../assets/screens/sweetwater/marvin/teach-a-friend-to-fish-2.webp){ loading=lazy }
+
+    </div>
 
 ## Supper on the Shore
 
@@ -50,6 +75,17 @@ Marvin shows you how to turn your catch into a meal.
 !!! tip "Hang on to that perch"
     Marvin says to keep the Roasted Perch in your pack and eat it after a few fights to get some health back. Cooking it also gives you Cooking XP.
 
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/marvin/supper-on-the-shore-1.webp){ loading=lazy }
+    ![The workbench beside Marvin's tent](../../assets/screens/sweetwater/marvin/supper-on-the-shore-2.webp){ loading=lazy }
+    ![Light the campfire with your Firewood](../../assets/screens/sweetwater/marvin/supper-on-the-shore-3.webp){ loading=lazy }
+    ![Cook at the lit campfire](../../assets/screens/sweetwater/marvin/supper-on-the-shore-4.webp){ loading=lazy }
+    ![Turn in, and choose the sword or the bow](../../assets/screens/sweetwater/marvin/supper-on-the-shore-5.webp){ loading=lazy }
+
+    </div>
+
 ## The Road West
 
 Marvin sends you west to Sweetwater with a message for Hilda: the perch are biting.
@@ -59,5 +95,13 @@ Marvin sends you west to Sweetwater with a message for Hilda: the perch are biti
 - **Rewards:** 50 EXP.
 
 You'll pass [Bram's watchtower](bram.md) on the way, so it's a good time to pick up his quests too.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![The quest card](../../assets/screens/sweetwater/marvin/the-road-west-1.webp){ loading=lazy }
+    ![Turn in to Hilda at the Riverbend Tavern](../../assets/screens/sweetwater/marvin/the-road-west-2.webp){ loading=lazy }
+
+    </div>
 
 [:lucide-arrow-right: Next: Bram](bram.md)
