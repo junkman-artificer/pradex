@@ -6,7 +6,7 @@ Bess is Pell's mother. She and her husband, Hal, grow wheat and flax on their fa
 
 !!! info "At a glance"
     - **Where:** Her farmhouse, <span class="pdx-loc">Westfield · 17, 42</span>
-    - **Quests:** 2 so far, one after another, plus turning in Pell's [A Letter Home](../sweetwater/pell.md#a-letter-home)
+    - **Quests:** 2, one after another, plus turning in Pell's [A Letter Home](../sweetwater/pell.md#a-letter-home)
     - **Total rewards:** 200 EXP and 150 copper
 
 ## A Letter Home
@@ -36,8 +36,5 @@ With the beetles gone, Bess and Hal can bring the harvest in, and she could use 
 
 !!! tip "Bring a sickle"
     Flaxen Rows need a sickle, just like meadowbloom back in Sweetwater. Hilda gives you a Copper Sickle in [Pell's Errand](../sweetwater/hilda.md#pells-errand), or Toby sells one for 90 copper.
-
-!!! note "Still being mapped"
-    Bess didn't have anything new after this one. If she asks for more later, it will be added here.
 
 [:lucide-arrow-right: Next: Silas](silas.md)

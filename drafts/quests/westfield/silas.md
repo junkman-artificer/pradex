@@ -6,7 +6,7 @@ Silas tans hides on his racks by the river, and keeps to himself.
 
 !!! info "At a glance"
     - **Where:** His stilt house by the river, <span class="pdx-loc">Westfield · 38, 57</span>
-    - **Quests:** 2 so far, one after another
+    - **Quests:** 2, one after another
     - **Total rewards:** 250 EXP and a Copper Skinning Knife
 
 ## Foxes at the Racks
@@ -33,8 +33,5 @@ Hares and foxes both give a soft hide, the leather farmers want for gloves and b
 
 !!! tip "Bring an Earth Crystal"
     You can't tan without an Earth Crystal. Toby sells them in Sweetwater, so grab one before you head out. Once the quest is done, Silas lets you use the racks whenever you like.
-
-!!! note "Still being mapped"
-    Silas didn't have anything new after this one. If he asks for more later, it will be added here.
 
 [:lucide-arrow-right: Next: Jem](jem.md)
