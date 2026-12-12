@@ -9,7 +9,7 @@
 
 ## Overview
 
-The dark forest. Gloomhaven leans toward Dexterity gear, which it shares with Briarstone Quarry. Gloomwood Depths is the easy craft, with any two Mud or Night runes, and holds both a Unique Treasure and Oren the Reclusive Giant. Goblin Shipyard has no Uniques.
+The dark forest. Gloomhaven leans toward Dexterity gear, which it shares with Briarstone Quarry. Gloomwood Depths is the easy craft, with 17 rune combinations that make it, and holds both a Unique Treasure and Oren the Reclusive Giant. Goblin Shipyard has no Uniques.
 
 ## Preferred gear drops
 
@@ -48,7 +48,7 @@ Gloomhaven leans toward **Dexterity-based** gear. It's not a guarantee, and some
 
 ### Gloomwood Depths
 
-**Recipe:** Any Mud or Night rune ×2, plus any rune<br>
+**Combinations:** 17, see [the full list](../runes.md#gloomwood-depths)<br>
 **Cards:** 4 Monster, 1 Event, 1 Rest, 1 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/133){ target="_blank" }
 
@@ -74,7 +74,7 @@ Gloomhaven leans toward **Dexterity-based** gear. It's not a guarantee, and some
 
 ### Goblin Shipyard
 
-**Recipe:** City Rune (Tier 1), Mud Rune (Tier 2), River Rune (Tier 1)<br>
+**Combination:** River + City + Mud<br>
 **Cards:** 4 Monster, 1 Event, 2 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/134){ target="_blank" }
 

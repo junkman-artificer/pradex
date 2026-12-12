@@ -9,7 +9,7 @@
 
 ## Overview
 
-Sweetwater's waystones take you back to where it all started, now at level 25. It's the home of Intellect gear and the only place staves and bows drop, so casters and archers tend to spend a lot of time here. Meadowland Wilds is the easiest of its three decks to craft, since any two River, Flower, or Song runes will do.
+Sweetwater's waystones take you back to where it all started, now at level 25. It's the home of Intellect gear and the only place staves and bows drop, so casters and archers tend to spend a lot of time here. Meadowland Wilds is the easiest of its three decks to craft, with 28 rune combinations that make it.
 
 ## Preferred gear drops
 
@@ -56,7 +56,7 @@ Sweetwater leans toward **Intellect-based** gear. It's not a guarantee, and some
 
 ### Meadowland Wilds
 
-**Recipe:** Any River, Flower, or Song rune ×2, plus any rune<br>
+**Combinations:** 28, see [the full list](../runes.md#meadowland-wilds)<br>
 **Cards:** 4 Monster, 1 Event, 1 Rest, 1 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/124){ target="_blank" }
 
@@ -84,7 +84,7 @@ Sweetwater leans toward **Intellect-based** gear. It's not a guarantee, and some
 
 ### Canals of Sweetwater
 
-**Recipe:** River Rune (Tier 1), City Rune (Tier 1), any rune<br>
+**Combinations:** River + River + City <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>River + Flower + City <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>River + Song + City <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>River + City + City <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>River + City + Night<br>
 **Cards:** 4 Monster, 2 Event, 1 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/125){ target="_blank" }
 
@@ -112,7 +112,7 @@ Sweetwater leans toward **Intellect-based** gear. It's not a guarantee, and some
 
 ### Festival of Petals
 
-**Recipe:** Flower Rune (Tier 1), City Rune (Tier 1), any rune<br>
+**Combinations:** Flower + Flower + City<br>Flower + Song + City <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>Flower + City + City<br>Flower + City + Mask<br>Flower + City + Mud <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>Flower + City + Night<br>
 **Cards:** 4 Monster, 1 Event, 2 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/126){ target="_blank" }
 

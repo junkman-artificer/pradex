@@ -9,7 +9,7 @@
 
 ## Overview
 
-The Old City at its worst. Eastern Gate has more waystone decks than any other region, four, and leans toward Strength gear, which it shares with The Burrows. Outer Wards is the easy one to craft, with any two City or Mask runes, but it has no Uniques. Each of the other three holds one.
+The Old City at its worst. Eastern Gate has more waystone decks than any other region, four, and leans toward Strength gear, which it shares with The Burrows. Outer Wards is the easy one to craft, with 13 rune combinations that make it, but it has no Uniques. Each of the other three holds one.
 
 ## Preferred gear drops
 
@@ -60,7 +60,7 @@ Eastern Gate leans toward **Strength-based** gear. It's not a guarantee, and som
 
 ### Outer Wards of the Old City
 
-**Recipe:** Any City or Mask rune ×2, plus any rune<br>
+**Combinations:** 13, see [the full list](../runes.md#outer-wards-of-the-old-city)<br>
 **Cards:** 4 Monster, 1 Event, 1 Rest, 1 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/127){ target="_blank" }
 
@@ -68,7 +68,7 @@ This deck has no Unique encounters.
 
 ### The Theater District
 
-**Recipe:** City Rune (Tier 1), Song Rune (Tier 2), Mask Rune (Tier 1)<br>
+**Combination:** Song + City + Mask <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>
 **Cards:** 4 Monster, 1 Rest, 2 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/128){ target="_blank" }
 
@@ -87,7 +87,7 @@ None in this deck.
 
 ### Heist at Smuggler's Wharf
 
-**Recipe:** River Rune (Tier 1), City Rune (Tier 1), Mask Rune (Tier 1)<br>
+**Combination:** River + City + Mask <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>
 **Cards:** 4 Monster, 1 Event, 2 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/136){ target="_blank" }
 
@@ -106,7 +106,7 @@ None in this deck.
 
 ### Mr. Ripley's Midnight Carnival
 
-**Recipe:** Song Rune (Tier 2), Mask Rune (Tier 1), Night Rune (Tier 3)<br>
+**Combination:** Song + Mask + Night<br>
 **Cards:** 4 Monster, 3 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/130){ target="_blank" }
 

@@ -41,7 +41,7 @@ Briarstone Quarry shares Gloomhaven's preference for **Dexterity-based** gear. I
 
 ### Nightsong Bloom
 
-**Recipe:** Flower Rune (Tier 1), Song Rune (Tier 2), Night Rune (Tier 3)<br>
+**Combination:** Flower + Song + Night <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>
 **Cards:** 4 Monster, 3 Event<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/135){ target="_blank" }
 

@@ -52,7 +52,7 @@ The Burrows shares Eastern Gate's preference for **Strength-based** gear. It's n
 
 ### The Filthworks
 
-**Recipe:** City Rune (Tier 1), Mud Rune (Tier 2), any rune<br>
+**Combinations:** Song + City + Mud<br>City + City + Mud<br>City + Mask + Mud<br>City + Mud + Mud <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span><br>
 **Cards:** 4 Monster, 1 Event, 1 Rest, 1 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/131){ target="_blank" }
 
@@ -71,7 +71,7 @@ None in this deck.
 
 ### The Pit of Hands
 
-**Recipe:** City Rune (Tier 1), Mud Rune (Tier 2), Night Rune (Tier 3)<br>
+**Combination:** City + Mud + Night<br>
 **Cards:** 4 Monster, 1 Event, 2 Wild<br>
 [:lucide-external-link: Official deck page](https://www.pradotraveler.com/decks/132){ target="_blank" }
 
