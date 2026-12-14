@@ -97,7 +97,7 @@ Hitting more often, harder, and faster.
 | Fire Spell Power | Fire spells deal that much extra damage. Every 4 points adds 1 Burn damage. |
 | Arcane Spell Power | Arcane spells deal that much extra damage. Every 4 points lowers mana costs by 1. |
 | Holy Spell Power | Holy spells deal that much extra damage. Every 2 points adds 1 to the health your healing spells restore. |
-| Performance | Each point adds 0.2 seconds to song-based Haste and Slow effects. |
+| Performance | Each point adds 3% to the Haste or Slow of every song you play. |
 
 !!! info "Where Spell Power and Performance come from"
     - **Spell Power** can be rolled as a Prefix on Staves, Wands, Orbs and Relics, plus some Intellect one-handed weapons. Staves, Orbs, and Relics roll the highest tiers. See [Where the best rolls live](../enchanting/strategy.md#where-the-best-rolls-live) for which items roll each element, or check the [enchanting calculator](https://www.pradotraveler.com/enchantments). Every 8 Intellect also adds 1 Spell Power.
@@ -130,16 +130,16 @@ Hitting more often, harder, and faster.
 | Add % Spell Damage Dealt to Barrier | Restores Barrier equal to a percentage of the spell damage you deal. Helps rebuild or bolster your Barrier mid-fight. |
 | Add % Crit Damage to Barrier | Restores Barrier equal to a percentage of your critical strike damage. Helps rebuild or bolster your Barrier mid-fight. |
 | Decrease Weapon Cooldown by | Shortens the time between weapon attacks. Lower is better. |
-| % Faster Weapon Cooldowns | Cuts the time between weapon attacks by that percentage. Shown as "Weapon Speed" on items. |
-| % Faster Ability Cooldown | Cuts the cooldowns of your active abilities by that percentage. Shown as "Ability Speed" on your character sheet. |
-| All Cooldowns % Faster | Cuts both ability cooldowns and the time between weapon attacks by that percentage. Shown as "All Speed" on your character sheet. |
+| % Weapon Haste | Speeds up your weapon attacks by that percentage. 30% means 30% more attacks in the same time. Called "% Faster Weapon Cooldowns" before Season 10. |
+| % Ability Haste | Speeds up your abilities by that percentage. Called "% Faster Ability Cooldown" before Season 10. |
+| % All Haste | Speeds up both weapon attacks and abilities. Called "All Cooldowns % Faster" before Season 10. |
 
-!!! info "Faster Cooldowns and Haste"
-    - **Faster Cooldowns** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> shortens the timer itself by its percentage. A 2.80 second weapon with 20% Faster Cooldowns swings every 2.24 seconds, and your character sheet shows the shorter time.
-    - **Haste** is a separate step. [Ability Haste](../combat/status-effects.md#ability-haste) and [Weapon Haste](../combat/status-effects.md#weapon-haste) make whatever timer is left count down twice as fast. With 20% Ability Speed, a 10 second cooldown becomes 8 seconds, and Ability Haste counts those 8 down in 4.
-    - **Off hands** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> swing 50% slower than their listed speed, after any speed bonus. A 4.20 second off hand shows 6.30 seconds, and a 3.30 second one with 20% speed shows 3.96.
+!!! info "Haste from gear"
+    - **Always on.** It adds to the same total, and the same 200% cap, as Haste from abilities and songs. 20% Weapon Haste from gear plus Soldier's Fanfare (30%) is 50% Weapon Haste. See [How Haste and Slow add up](../combat/status-effects.md#how-haste-and-slow-add-up).
+    - **It adds, it doesn't multiply.** Before Season 10 these affixes shortened the timer itself, so at high values they're a little weaker than they used to be.
+    - **Off hands** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> swing 50% slower than their listed speed. A 4.20 second off hand shows 6.30 seconds.
 
-### Damage prefix bonuses
+## Damage prefix bonuses
 
 The **Damage** prefix's extra bonus depends on the weapon:
 

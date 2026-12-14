@@ -3,7 +3,9 @@
 //   a fight lasts 40 seconds (fatigue), every ability starts on cooldown,
 //   an ability casts the moment it comes off cooldown, a cast you can't afford
 //   is skipped and its cooldown restarts, Mana Regen ticks every 5 seconds,
-//   mana carries over between fights, and haste doubles timers.
+//   mana carries over between fights. Haste is a percentage: 30% Haste makes
+//   a timer run 30% faster. Different sources add up to a 200% cap, and the
+//   same ability never adds to itself (Season 10 rules).
 (function () {
   "use strict";
 
@@ -11,7 +13,7 @@
     ["WAR", "Warrior"], ["MAG", "Magician"], ["THF", "Thief"], ["PST", "Priest"],
     ["BRD", "Bard"], ["BLO", "Blood Knight"], ["RNG", "Ranger"]
   ];
-  var FIGHT = 40, DT = 0.05, MAX_FIGHTS = 100;
+  var FIGHT = 40, DT = 0.05, MAX_FIGHTS = 100, GOOD = 15, HASTE_CAP = 200;
 
   function all() { return window.PDX_ABILITIES || []; }
   function ab(row) {
@@ -26,11 +28,13 @@
   // What an ability does to mana and timers, read from its text.
   function effects(a) {
     var t = a.text, e = {};
-    e.abilityHaste = num(/Ability Haste for ([\d.]+) second/, t) || num(/Ability and Weapon Haste for ([\d.]+) second/, t);
-    e.weaponHaste = num(/Weapon Haste for ([\d.]+) second/, t) || num(/Ability and Weapon Haste for ([\d.]+) second/, t);
+    // Haste: "30% Weapon Haste for 4 seconds". All Haste counts as both kinds.
+    var h = /(\d+)% (Ability|Weapon|All) Haste for ([\d.]+) second/.exec(t);
+    if (h) { e.haste = { pct: parseFloat(h[1]), kind: h[2], dur: parseFloat(h[3]) }; }
     e.isSong = /^(Sound|Play|Intone|Sing|Strike up|Weave|Compose|Perform) /.test(t);
-    e.selfOnly = /granting yourself/.test(t);
-    e.costCut = num(/reduces mana cost of allies' spells by ([\d.]+)/, t);
+    e.selfOnly = /granting yourself|gaining \d+%/.test(t);
+    e.costCut = num(/reduces the mana cost of allies' spells by ([\d.]+)/, t);
+    e.cutFor = num(/for ([\d.]+) seconds\.?$/, t) || 5;
     e.infusion = num(/giving ([\d.]+) mana regen per second for 3 seconds/, t);
     e.partyMana = num(/health and ([\d.]+) mana to all allies/, t);
     e.oneMana = num(/health and ([\d.]+) mana to an allied character/, t);
@@ -74,13 +78,12 @@
   // ---------- simulation ----------
   function simulate(cfg) {
     var casters = [];
-    function addCaster(list, who, perf, speed) {
-      // Gear speed shortens cooldowns, capped at a 90% cut so a typo can't zero them out.
-      var cut = 1 - Math.min(90, speed || 0) / 100;
-      list.forEach(function (a) { casters.push({ a: a, e: effects(a), who: who, perf: perf || 0, cd: a.cd * cut, t: a.cd * cut }); });
+    // Each caster keeps the Ability Haste from their own gear, which is always on.
+    function addCaster(list, who, perf, gear) {
+      list.forEach(function (a) { casters.push({ a: a, e: effects(a), who: who, perf: perf || 0, gear: gear || 0, cd: a.cd, t: a.cd }); });
     }
-    addCaster(cfg.mine, "me", cfg.myPerf, cfg.abilitySpeed);
-    cfg.mates.forEach(function (m, i) { addCaster(m.abilities, "mate" + i, m.perf, m.speed); });
+    addCaster(cfg.mine, "me", cfg.myPerf, cfg.abilityHaste);
+    cfg.mates.forEach(function (m, i) { addCaster(m.abilities, "mate" + i, m.perf, m.haste); });
 
     var regenMul = 1 - Math.min(100, cfg.regenRed) / 100;
     var regen = (cfg.regen + cfg.harmony) * regenMul;
@@ -90,19 +93,31 @@
 
     for (var f = 1; f <= MAX_FIGHTS; f++) {
       var start = mana, skipped = 0, cast = 0;
-      var aHaste = 0, wHaste = 0, cut = 0, cutLeft = 0, infRate = 0, infLeft = 0;
+      // Haste buffs on the party, one per ability: { pct, kind, left }. The same ability never adds to itself.
+      var buffs = {}, cut = 0, cutLeft = 0, infRate = 0, infLeft = 0;
+      var addBuff = function (key, pct, kind, dur) {
+        var b = buffs[key];
+        if (b && b.left > 0) { b.pct = Math.max(b.pct, pct); b.left = Math.max(b.left, dur); }
+        else buffs[key] = { pct: pct, kind: kind, left: dur };
+      };
+      var hasteOf = function (kind) {
+        var sum = 0;
+        for (var k in buffs) { var b = buffs[k]; if (b.left > 0 && (b.kind === kind || b.kind === "All")) sum += b.pct; }
+        return sum;
+      };
       var weapons = cfg.weapons.map(function (s) { return { speed: s, t: s }; });
       var tick = 5;
       casters.forEach(function (c) { c.t = c.cd; });
 
       for (var time = 0; time < FIGHT - 1e-9; time += DT) {
-        // Haste makes timers count down twice as fast. Gear speed already shortened the timers above.
-        var aMul = aHaste > 0 ? 2 : 1, wMul = wHaste > 0 ? 2 : 1; // the weapon speed you enter already includes All Speed
+        // 30% Haste makes a timer run 30% faster, up to the 200% cap. Gear Haste adds to the same total.
+        // The weapon speed you enter already includes your gear's Weapon and All Haste.
+        var aBuff = hasteOf("Ability"), wMul = 1 + Math.min(HASTE_CAP, hasteOf("Weapon")) / 100;
         // Abilities
         for (var i = 0; i < casters.length; i++) {
           var c = casters[i];
           if (!c.a.cd) continue;
-          c.t -= DT * aMul;
+          c.t -= DT * (1 + Math.min(HASTE_CAP, aBuff + c.gear) / 100);
           if (c.t > 1e-9) continue;
           c.t += c.cd;
           var e = c.e;
@@ -116,14 +131,12 @@
             mana += hits * cfg.spellSteal * steal * cfg.spellHit / 100;
             var wh = e.wHits === "all" ? cfg.enemies : e.wHits === "weapons" ? Math.max(1, cfg.weapons.length) : e.wCap ? Math.min(e.wHits, cfg.enemies) : e.wHits;
             mana += wh * cfg.weaponSteal * steal * cfg.hitChance / 100;
-            if (cfg.virtuoso && cfg.myPerf) aHaste += 0.1 * cfg.myPerf;
+            // Virtuoso: 3% All Haste per Performance for 3 seconds whenever the Bard spends mana.
+            if (cfg.virtuoso && cfg.myPerf && cost > 0) addBuff("Virtuoso", 3 * cfg.myPerf, "All", 3);
           }
-          // Effects that reach you, from your casts or a teammate's
-          var bonus = e.isSong ? 0.2 * c.perf : 0;
-          if (e.abilityHaste && (!e.selfOnly || c.who === "me")) aHaste += e.abilityHaste + bonus;
-          if (e.weaponHaste && (!e.selfOnly || c.who === "me") && !/Bloodrage/.test(c.a.name)) wHaste += e.weaponHaste + bonus;
-          if (/Bloodrage/.test(c.a.name) && c.who === "me") wHaste += e.weaponHaste;
-          if (e.costCut) { cut = e.costCut; cutLeft = 5; }
+          // Effects that reach you, from your casts or a teammate's. Each point of Performance adds 3% to a song's Haste.
+          if (e.haste && (!e.selfOnly || c.who === "me")) addBuff(family(c.a.name), e.haste.pct + (e.isSong ? 3 * c.perf : 0), e.haste.kind, e.haste.dur);
+          if (e.costCut) { cut = Math.max(cutLeft > 0 ? cut : 0, e.costCut); cutLeft = e.cutFor; }
           if (e.infusion) { infRate = e.infusion; infLeft = 3; }
           if (e.partyMana) mana += e.partyMana;
           if (e.oneMana) mana += e.oneMana / partySize;
@@ -140,7 +153,7 @@
         // Regen and timed effects
         if (infLeft > 0) { mana += infRate * regenMul * DT; infLeft -= DT; }
         if (time + DT >= tick - 1e-9) { mana += regen; tick += 5; }
-        aHaste = Math.max(0, aHaste - DT); wHaste = Math.max(0, wHaste - DT);
+        for (var bk in buffs) buffs[bk].left -= DT;
         cutLeft = Math.max(0, cutLeft - DT);
         if (mana > cfg.maxMana) mana = cfg.maxMana;
       }
@@ -200,8 +213,8 @@
       ]),
       el("div", { class: "pdx-calc__row" }, [
         field("Mana on Kill", "mc-onkill", 0, "Per enemy defeated"),
-        field("Ability Speed %", "mc-aspeed", 0, "Shortens ability cooldowns", { max: "90" }),
-        field("All Speed %", "mc-allspeed", 0, "Cooldowns and weapon speed", { max: "90" }),
+        field("Ability Haste %", "mc-aspeed", 0, "From your gear", { max: "200" }),
+        field("All Haste %", "mc-allspeed", 0, "From your gear", { max: "200" }),
         field("Spell hit chance %", "mc-shit", 90, "For Mana on Spell Hit", { max: "100" }, "mc-sgroup")
       ]),
       el("div", { class: "pdx-calc__row", id: "mc-wgroup", hidden: "hidden" }, [
@@ -244,7 +257,7 @@
           select("Subclass", "mc-msb" + i, [["", "None"]].concat(CLASSES), ""),
           select("Subclass level", "mc-msl" + i, levels(12), "12"),
           field("Performance", "mc-mp" + i, 0, "Bard main or subclass"),
-          field("Ability Speed %", "mc-mspd" + i, 0, "Ability plus All Speed", { max: "90" })
+          field("Ability Haste %", "mc-mspd" + i, 0, "Ability plus All Haste from gear", { max: "200" })
         ]),
         el("div", { class: "pdx-calc__abilities", id: "mc-ma" + i })
       ]));
@@ -422,7 +435,7 @@
         }).filter(Boolean);
         var perf = v(root, "mc-mp" + i);
         if (mbox.dataset.harmony) harmony += perf;
-        mateList.push({ perf: perf, speed: Math.min(90, v(root, "mc-mspd" + i)), abilities: picks.filter(function (a) { return a.cd > 0; }) });
+        mateList.push({ perf: perf, haste: Math.min(HASTE_CAP, v(root, "mc-mspd" + i)), abilities: picks.filter(function (a) { return a.cd > 0; }) });
       }
       var weapons = [v(root, "mc-w1"), v(root, "mc-w2")].filter(function (s) { return s > 0; });
       var cfg = {
@@ -430,7 +443,7 @@
         arcane: v(root, "mc-arcane"), myPerf: v(root, "mc-perf"), virtuoso: myCls === "BRD" && myLvl >= 16,
         onCast: v(root, "mc-oncast"), spellSteal: v(root, "mc-spellsteal"), weaponSteal: v(root, "mc-wsteal"),
         incSteal: v(root, "mc-incsteal"), spellHit: Math.min(100, v(root, "mc-shit")), onKill: v(root, "mc-onkill"), weapons: weapons, hitChance: Math.min(100, v(root, "mc-hit")),
-        abilitySpeed: Math.min(90, v(root, "mc-aspeed") + v(root, "mc-allspeed")),
+        abilityHaste: Math.min(HASTE_CAP, v(root, "mc-aspeed") + v(root, "mc-allspeed")),
         costInc: v(root, "mc-inc"), regenRed: v(root, "mc-red"), enemies: Math.max(1, v(root, "mc-enemies"))
       };
       render(simulate(cfg), cfg);
@@ -438,12 +451,15 @@
     function render(res, cfg) {
       out.innerHTML = "";
       if (!cfg.mine.length) { out.appendChild(el("p", { class: "pdx-calc__result", text: "Fill at least one spell slot to see your mana." })); return; }
-      var head;
-      if (res.fullPower === null) head = "You can keep every ability casting for " + MAX_FIGHTS + "+ cards in a row.";
-      else if (res.fullPower === 0) head = "You'll start skipping casts on your very first card.";
-      else head = "You can play " + res.fullPower + " card" + (res.fullPower === 1 ? "" : "s") + " at full power before you start skipping casts.";
+      var head, n = res.fullPower;
+      if (n === null) head = "You never run out of mana. Every ability keeps casting for " + MAX_FIGHTS + "+ fights in a row.";
+      else if (n === 0) head = "You run out of mana in your very first fight.";
+      else head = "You can get through " + n + " fight" + (n === 1 ? "" : "s") + " before you run out of mana and start skipping casts.";
       out.appendChild(el("p", { class: "pdx-calc__result", text: head }));
-      var t = el("table", {}, [el("thead", {}, [el("tr", {}, ["Card", "Start", "End", "Casts", "Skips"].map(function (h) { return el("th", { text: h }); }))])]);
+      var good = n === null || n >= GOOD;
+      out.appendChild(el("p", { class: "pdx-calc__verdict " + (good ? "is-good" : "is-short"),
+        text: good ? "A good build: it lasts at least " + GOOD + " fights." : "Short of a good build, which lasts at least " + GOOD + " fights. You need " + (GOOD - n) + " more." }));
+      var t = el("table", {}, [el("thead", {}, [el("tr", {}, ["Fight", "Start", "End", "Casts", "Skips"].map(function (h) { return el("th", { text: h }); }))])]);
       var tb = el("tbody");
       res.rows.slice(0, Math.max(5, (res.fullPower || 0) + 3)).slice(0, 15).forEach(function (r) {
         tb.appendChild(el("tr", r.skipped ? { class: "pdx-calc__skip" } : {}, [r.fight, Math.round(r.start), Math.round(r.end), r.cast, r.skipped].map(function (x) { return el("td", { text: String(x) }); })));

@@ -91,6 +91,7 @@ Higher ranks of Burn abilities apply higher ranks of Burn.
 - **Apply it:**
     - % Chance to Apply Burn (Suffix)
     - Fireball, Firebrand Weapon, Dragon's Breath (Magician)
+    - Ember Oil: 10% chance on weapon hits (weapon oil)
     - Explosive Shot (Ranger)
 - **Empower it:** Fire Spell Power: every 4 points adds 1 Burn damage
 
@@ -194,11 +195,11 @@ For example, a level 1 Poisoned Dagger applies 1 stack, so it deals 1 damage per
 
 - **Apply it:**
     - % Chance to Apply Poison (Suffix)
-    - Blight Weapon Oil: 33% chance on weapon hits
     - Deadly Poison, Poisoned Dagger, Strangling Gas (Thief)
     - Serpent Shot (Ranger)
 - **Empower it:**
     - Poison Potency (Prefix, mostly Daggers and Bows): each point adds 1 stack to your poisoning abilities
+    - Blight Oil: +1 Poison Potency (weapon oil)
     - Poison Duration (Prefix, mostly Daggers and Bows)
 - **Works well with:**
     - % Bonus Damage to Poisoned Targets (Suffix)
@@ -210,21 +211,20 @@ For example, a level 1 Poisoned Dagger applies 1 stack, so it deals 1 damage per
 <p class="pdx-types"><span class="pdx-type pdx-type--cc">Crowd control</span></p>
 
 !!! info "At a glance"
-    - **Duration:** 1 to 1.75 seconds, depending on the source
-    - **Stacks:** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Its duration adds up, but it never slows more than half speed.
+    - **Strength:** 30% to 60%, depending on the source
+    - **Duration:** 0.5 to 4 seconds, depending on the source
+    - **Stacks:** Different sources add together, up to 150%. The same ability never adds to itself, whoever cast it. See [How Haste and Slow add up](#how-haste-and-slow-add-up).
     - **Immunity:** None
 
-Makes the target's weapon and ability timers count down at **half speed**, so every attack and ability takes twice as long to come back. Slowed timers show a blue tint in combat replays. Reapplying Slow keeps it going longer, but never makes timers slower than half speed.
+Makes all of the target's cooldowns, weapon attacks and abilities, take longer by its percentage. With 60% Slow, a 5 second cooldown takes 8 seconds. 100% Slow is half speed, and the 150% cap is 0.4 times normal speed. Slowed timers show a blue tint in combat replays.
 
-??? example "How we measured it"
-    In a replay, two enemies' timers counted down at 1.0 second per second until a Bard's Requiem of Suffering landed. From then on, every timer on both enemies counted down at 0.5 seconds per second, for the rest of the fight.
-
-    The Slow was reapplied several times during that stretch, and the timers never got any slower than half speed. Repeated Slows seem to keep it going longer, not make it stronger.
+Haste works against it. A target with 60% Haste and 60% Slow acts at normal speed.
 
 - **Apply it:**
-    - Thunderclap (Warrior)
-    - Requiem of Suffering, Sorcerer's Lament (Bard)
-- **Empower it:** Performance: every point adds 0.2 seconds to song-based Slows (Bard)
+    - Thunderclap: 60% (Warrior)
+    - Requiem of Suffering, Sorcerer's Lament: 30% at rank I, up to 60% at the highest rank (Bard)
+    - Mud: 60%, lasting 0.5 seconds per stack (monsters)
+- **Empower it:** Performance: every point adds 3% to the Slow of every song (Bard)
 
 ## Stun
 
@@ -262,53 +262,66 @@ Not every status is bad. These are buffs that help you or your allies.
 !!! tip "Enemies can remove these"
     The Priest's **Purge** and **Mass Exorcism** remove positive effects from enemies, so don't be surprised when enemy casters strip yours too.
 
+### How Haste and Slow add up
+
+Every Haste and Slow has a percentage, and the ability card states it.
+
+- **Haste adds to your speed.** With 30% Weapon Haste, you make 30% more weapon attacks in the same amount of time. 100% Haste is double speed.
+- **Slow adds to your cooldowns.** With 60% Slow, every cooldown takes 60% longer. 100% Slow is half speed.
+- **They work against each other.** 60% Haste and 60% Slow together is normal speed.
+- **Weapon Haste** speeds up weapon attacks, **Ability Haste** speeds up abilities, and **All Haste** speeds up both.
+
+!!! info "The caps"
+    - **Haste:** 200% total, which is 3 times normal speed.
+    - **Slow:** 150% total, which is 0.4 times normal speed.
+
+How they stack:
+
+- **Different abilities add together.** A Blood Knight in Bloodrage (100% Weapon Haste) who also hears Soldier's Fanfare (30% Weapon Haste) has 130% Weapon Haste.
+- **The same ability never adds to itself,** whatever its rank and whoever cast it. Two Warriors landing Thunderclap on the same enemy slow it by 60%, not 120%.
+- **For songs, the higher rank replaces the lower one.** If one Bard plays Soldier's Fanfare and another plays Soldier's Fanfare II, the party gets Soldier's Fanfare II only: 16 weapon damage and 45% Weapon Haste.
+- **Different songs add together.** Soldier's Fanfare and Ode to Glory both give 30% Weapon Haste at rank I. Hearing both gives you the weapon damage from one, the damage reduction from the other, and 60% Weapon Haste. Slow songs add the same way.
+- **Haste from gear** is always on, and adds to the same total and the same cap. See [Stats](../gearing-up/stats.md#offense).
+
 ### Ability Haste
 
 <p class="pdx-types"><span class="pdx-type pdx-type--buff">Buff</span></p>
 
 !!! info "At a glance"
-    - **Duration:** 1 second from Bard songs, longer with Performance
-    - **Stacks:** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Its duration adds up, but it never speeds timers past double.
+    - **Strength:** 30% to 100%, depending on the source
+    - **Duration:** 2 to 5 seconds, depending on the source
+    - **Stacks:** Different sources add together, up to 200%. See [How Haste and Slow add up](#how-haste-and-slow-add-up).
     - **Removed by:** Purge, Mass Exorcism
 
-Makes ability timers count down at **double speed**, so abilities come back in half the time. It's the mirror of [Slow](#slow). It doesn't affect weapon timers.
-
-<span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Ability Speed and All Speed on gear work differently: they shorten the cooldown itself, and Haste then counts that shorter cooldown down twice as fast. With 20% Ability Speed, a 10 second cooldown becomes 8 seconds, and Haste counts those 8 down in 4.
+Speeds up ability timers by its percentage, so abilities come back sooner. 100% Ability Haste is double speed. It's the mirror of [Slow](#slow), and it doesn't affect weapon timers.
 
 - **Get it:**
-    - Wizard's Minuet, Moonlight Rhapsody, Meadowland Pastoral (Bard songs, whole party)
-    - Virtuoso: a short burst every time the Bard casts an ability (Bard trait)
-- **Empower it:** Performance: every point adds 0.2 seconds to song-based Haste (Bard)
-
-??? example "How we measured it"
-    In the same replay used for Slow, the party's ability timers counted down at 1.0 second per second until the Bard's songs landed. From then on, they counted down at 2.0 seconds per second for the rest of the fight, while weapon timers stayed at normal speed.
-
-    The songs reapplied Haste for about 15 seconds straight, and ability timers never went past double speed.
+    - Wizard's Minuet, Moonlight Rhapsody, Meadowland Pastoral: 30% at rank I, up to 60% at the highest rank, for as long as the song lasts (Bard songs, whole party)
+    - Virtuoso: 3% All Haste per Performance for 3 seconds, every time the Bard spends mana on an ability (Bard trait)
+    - Quick Draw: 100% All Haste for 2 to 5 seconds (Ranger, self only)
+    - % Ability Haste and % All Haste (Suffix, always on)
+- **Empower it:** Performance: every point adds 3% to the Haste of every song (Bard)
 
 ### Weapon Haste
 
 <p class="pdx-types"><span class="pdx-type pdx-type--buff">Buff</span></p>
 
 !!! info "At a glance"
-    - **Duration:** 1 to 5 seconds, depending on the source
-    - **Stacks:** <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Its duration adds up, but it never speeds timers past double, even from two different sources.
+    - **Strength:** 5% to 100%, depending on the source
+    - **Duration:** 1.5 to 5 seconds, depending on the source
+    - **Stacks:** Different sources add together, up to 200%. See [How Haste and Slow add up](#how-haste-and-slow-add-up).
     - **Removed by:** Purge, Mass Exorcism
 
-Makes weapon timers count down at **double speed**, so you attack twice as often. It's the weapon version of [Ability Haste](#ability-haste). It doesn't affect ability timers.
-
-<span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Weapon Speed and All Speed on gear shorten the time between attacks instead, and the speed on your stats already includes them. A 2.80 second weapon with 20% speed shows 2.24 seconds, and Haste counts that down at double speed.
+Speeds up weapon attacks by its percentage. With 30% Weapon Haste, you attack 30% more often, and 100% is double speed. It's the weapon version of [Ability Haste](#ability-haste), and it doesn't affect ability timers.
 
 - **Get it:**
-    - Soldier's Fanfare, Ode to Glory, Rogue's Scherzo, Dancer's Bagatelle (Bard songs, whole party)
-    - Bloodrage (Blood Knight)
-    - Quick Draw (Ranger, self only, together with Ability Haste)
-- **Empower it:** Performance: every point adds 0.2 seconds to song-based Haste (Bard)
-
-??? example "How we measured it"
-    In an Arena replay, a Bard alternated two Weapon Haste songs. The party's weapon timers counted down at 1.0 second per second until the first song landed. From then on, they counted down at 2.0 seconds per second for the rest of the fight, while their ability timers stayed at normal speed.
-
-    The two songs overlapped often, and weapon timers never went past double speed.
-
-    In a second replay, a Blood Knight cast Bloodrage while a Bard's Weapon Haste song was already running. The Blood Knight's weapon timer stayed at 2.0 seconds per second the whole time, the same speed as allies who only had the song.
+    - Soldier's Fanfare, Ode to Glory, Rogue's Scherzo, Dancer's Bagatelle: 30% at rank I, up to 60% at the highest rank, for as long as the song lasts (Bard songs, whole party)
+    - Bloodrage: 100% for 3 to 5 seconds (Blood Knight)
+    - Quick Draw: 100% All Haste for 2 to 5 seconds (Ranger, self only)
+    - Deadeye: 100% for 1.5 seconds after a weapon critical hit (Ranger trait)
+    - Tiger Stance: 5% to 14% per stack (Monk)
+    - Saffron Oil: +10% (weapon oil)
+    - % Weapon Haste and % All Haste (Suffix, always on)
+- **Empower it:** Performance: every point adds 3% to the Haste of every song (Bard)
 
 [:lucide-arrow-right: Next: Parties](../parties/index.md)

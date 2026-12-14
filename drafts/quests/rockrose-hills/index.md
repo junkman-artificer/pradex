@@ -1,0 +1,92 @@
+# Rockrose Hills Quests { data-no="03" data-kind="Region" }
+
+<p class="pdx-types"><span class="pdx-tag">5 townsfolk</span><span class="pdx-tag">11 quests</span></p>
+
+Rockrose Hills is copper country on the road to the Old City. Most of the work is in **Anvil Top**, a mining town on red clay, and in the **Redlode Mines** just west of it. Dougal is camped out on the road north of town, and Amos keeps his goats down in the south hills.
+
+## Who's who
+
+<div class="grid cards" markdown>
+
+-   :lucide-package:{ .lg .middle } __Dougal__
+
+    ---
+
+    A carter who drives wool down from the Shepherd's Steppes to the Old City.
+
+    [:lucide-arrow-right: 2 quests](dougal.md)
+
+-   :lucide-amphora:{ .lg .middle } __Petra__
+
+    ---
+
+    The potter in Anvil Top. She makes the town's pots, jars, and lamps.
+
+    [:lucide-arrow-right: 2 quests](petra.md)
+
+-   :lucide-hammer:{ .lg .middle } __Garrick__
+
+    ---
+
+    The smith in Anvil Top. Slow to praise good work and quick to spot bad.
+
+    [:lucide-arrow-right: 3 quests](garrick.md)
+
+-   :lucide-pickaxe:{ .lg .middle } __Orrin__
+
+    ---
+
+    Foreman of the Redlode Mines. First one down in the morning and last one up at night.
+
+    [:lucide-arrow-right: 1 quest](orrin.md)
+
+-   :lucide-tent-tree:{ .lg .middle } __Amos__
+
+    ---
+
+    An old goatherd who has kept his goats in the Rockrose Hills all his life. Not much happens there that he doesn't see.
+
+    [:lucide-arrow-right: 2 quests](amos.md)
+
+</div>
+
+## Quest list
+
+Each person's quests are listed in the order they unlock. A few cross over: Dougal's **Strange Metal** is turned in to Garrick, Garrick's **Hands for the Redlode** is turned in to Orrin, and Garrick's **The Maker's Mark** sends you to Aldous in the Old City.
+
+<div class="pdx-compact" markdown>
+
+| Given by | Quest | Turn in to |
+|---|---|---|
+| Dougal | [Stand and Deliver](dougal.md#stand-and-deliver) | Dougal |
+| Dougal | [Strange Metal](dougal.md#strange-metal) | **Garrick** |
+| Petra | [Red Clay](petra.md#red-clay) | Petra |
+| Petra | [Lighting the Way](petra.md#lighting-the-way) | Petra |
+| Garrick | [Hands for the Redlode](garrick.md#hands-for-the-redlode) | **Orrin** |
+| Garrick | [The First Pour](garrick.md#the-first-pour) | Garrick |
+| Garrick | [More Where That Came From](garrick.md#more-where-that-came-from) | Garrick |
+| Garrick | [The Maker's Mark](garrick.md#the-makers-mark) | **Aldous**, in the Old City |
+| Orrin | [Digger's Wages](orrin.md#diggers-wages) | Orrin |
+| Amos | [Jackals at the Fold](amos.md#jackals-at-the-fold) | Amos |
+| Amos | [Gum from the Rockrose](amos.md#gum-from-the-rockrose) | Amos |
+
+</div>
+
+## Places to know
+
+<div class="pdx-compact" markdown>
+
+| Place | What's there |
+|---|---|
+| Dougal's camp<br><span class="pdx-loc">Rockrose Hills · 45, 25</span> | Dougal's tent and broken cart, on the road north of town |
+| The Copper Kettle<br><span class="pdx-loc">Anvil Top · 44, 53</span> | The inn in Anvil Top, run by Maren. Rest, Stash, Change Class, Buy, Sell, Mailbox, and Craft. Sells Spring Water, Butter, Fire Crystals, Spiced Nut Mix, Old City Ale, and Artisan Sourdough |
+| Garrick's forge<br><span class="pdx-loc">Anvil Top · 41, 53</span> | The town forge, for Smithing. Garrick lets you use it once you finish [The First Pour](garrick.md#the-first-pour) |
+| Orrin's post<br><span class="pdx-loc">Rockrose Hills · 30, 46</span> | Orrin, at the top of the mine road |
+| Redlode Mines<br><span class="pdx-loc">Rockrose Hills · 23, 42</span> | The mine entrance. Copper veins and Red Clay Seams inside |
+| Bandits' cave<br><span class="pdx-loc">Rockrose Hills · 57, 34</span> | Leads into the Crude Hideout, where Dougal's stolen goods are |
+| Amos's house<br><span class="pdx-loc">Rockrose Hills · 57, 63</span> | Amos and his goat fold, in the south hills |
+| Rockrose Bushes | By the spring and along the river, south of Amos. Two of them are at <span class="pdx-loc">Rockrose Hills · 65, 68</span> and <span class="pdx-loc">Rockrose Hills · 60, 80</span> |
+
+</div>
+
+[:lucide-arrow-right: Next: Dougal](dougal.md)

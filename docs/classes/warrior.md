@@ -24,7 +24,7 @@ If you want a sturdy, forgiving first character that can tank or deal damage dep
     | 2 | Hemorrhage | Active | Inflict a deep wound dealing 80% weapon damage and applying Bleed for 4 damage per second for 4 seconds. |
     | 2 | Rage | Passive | Each successful attack fuels your anger, increasing your weapon damage by 1. |
     | 3 | Crippling Blow | Active | Deliver a powerful strike for 80% weapon damage and reduces the target's damage by 7 for 3 seconds. |
-    | 4 | Thunderclap | Active | Slam the ground with a thunderous blow, dealing 10 to 13 damage to the enemy front line and slowing them for 1 second. |
+    | 4 | Thunderclap | Active | Slam the ground with a thunderous blow, dealing 10 to 13 damage to the enemy front line and slowing them by 60% for 1 second. |
     | 4 | Shield Bearer | Trait | Allows shields to be equipped in your offhand. |
     | 5 | Dazzling Strike | Active | Disorient the enemy, striking them for 90% weapon damage and reducing their chance to hit by 30% for 3 seconds. |
     | 6 | War Cry | Active | Release a war cry, boosting all party members' weapon damage by 7 for 4 seconds. |
@@ -40,7 +40,7 @@ If you want a sturdy, forgiving first character that can tank or deal damage dep
     | 11 | Rage II | Passive | Each successful attack fuels your anger, increasing your weapon damage by 2. |
     | 12 | Counter | Trait | Attack with your main-hand weapon whenever you dodge an enemy attack. |
     | 12 | Crippling Blow II | Active | Deliver a powerful strike for 120% weapon damage and reduces the target's damage by 12 for 3 seconds. |
-    | 12 | Thunderclap II | Active | Slam the ground with a thunderous blow, dealing 17 to 21 damage to the enemy front line and slowing them for 1.25 seconds. |
+    | 12 | Thunderclap II | Active | Slam the ground with a thunderous blow, dealing 17 to 21 damage to the enemy front line and slowing them by 60% for 1.25 seconds. |
     | 13 | Berserk | Active | Enter a frenzied state, purging one negative status effect and increasing weapon damage by 1 for every 3% of health missing. |
     | 13 | Pain Suppression II | Active | Harness your inner fortitude, temporarily mitigating pain, reducing incoming damage by 12 for 4 seconds. |
     | 14 | Overkill | Passive | Revel in your defeated enemies, healing for half of the overkill damage dealt to each enemy. |
@@ -56,7 +56,7 @@ If you want a sturdy, forgiving first character that can tank or deal damage dep
     | 19 | Pain Suppression III | Active | Harness your inner fortitude, temporarily mitigating pain, reducing incoming damage by 17 for 4 seconds. |
     | 20 | Rage III | Passive | Each successful attack fuels your anger, increasing your weapon damage by 3. |
     | 20 | Crippling Blow III | Active | Deliver a powerful strike for 160% weapon damage and reduces the target's damage by 21 for 3 seconds. |
-    | 21 | Thunderclap III | Active | Slam the ground with a thunderous blow, dealing 32 to 35 damage to the enemy front line and slowing them for 1.5 seconds. |
+    | 21 | Thunderclap III | Active | Slam the ground with a thunderous blow, dealing 32 to 35 damage to the enemy front line and slowing them by 60% for 1.5 seconds. |
     | 23 | Blademail III | Active | Whenever an enemy successfully attacks you, deal 20 damage to the attacker for 5 seconds. |
     | 23 | Berserk II | Active | Enter a frenzied state, purging one negative status effect and increasing weapon damage by 1 for every 2% of health missing. |
     | 24 | War Cry III | Active | Release a war cry, boosting all party members' weapon damage by 21 for 4 seconds. |
@@ -66,7 +66,7 @@ If you want a sturdy, forgiving first character that can tank or deal damage dep
     | 25 | Crippling Blow IV | Active | Deliver a powerful strike for 200% weapon damage and reduces the target's damage by 28 for 3 seconds. |
     | 25 | Dazzling Strike III | Active | Disorient the enemy, striking them for 180% weapon damage and reducing their chance to hit by 30% for 3 seconds. |
     | 25 | Overkill II | Passive | Revel in your defeated enemies, healing for the overkill damage dealt to each enemy. |
-    | 25 | Thunderclap IV | Active | Slam the ground with a thunderous blow, dealing 58 to 64 damage to the enemy front line and slowing them for 1.75 seconds. |
+    | 25 | Thunderclap IV | Active | Slam the ground with a thunderous blow, dealing 58 to 64 damage to the enemy front line and slowing them by 60% for 1.75 seconds. |
     | 25 | Blademail IV | Active | Whenever an enemy successfully attacks you, deal 32 damage to the attacker for 5 seconds. |
     | 25 | War Cry IV | Active | Release a war cry, boosting all party members' weapon damage by 28 for 4 seconds. |
     | 25 | Mighty Strikes III | Active | Your weapon attacks deal 80% damage to adjacent enemies. |
@@ -165,7 +165,7 @@ A subclass can never go above level 12, so everything the Warrior unlocks after 
     | 2 | Hemorrhage | Active | Inflict a deep wound dealing 80% weapon damage and applying Bleed for 4 damage per second for 4 seconds. |
     | 2 | Rage | Passive | Each successful attack fuels your anger, increasing your weapon damage by 1. |
     | 3 | Crippling Blow | Active | Deliver a powerful strike for 80% weapon damage and reduces the target's damage by 7 for 3 seconds. |
-    | 4 | Thunderclap | Active | Slam the ground with a thunderous blow, dealing 10 to 13 damage to the enemy front line and slowing them for 1 second. |
+    | 4 | Thunderclap | Active | Slam the ground with a thunderous blow, dealing 10 to 13 damage to the enemy front line and slowing them by 60% for 1 second. |
     | 4 | Shield Bearer | Trait | Allows shields to be equipped in your offhand. |
     | 5 | Dazzling Strike | Active | Disorient the enemy, striking them for 90% weapon damage and reducing their chance to hit by 30% for 3 seconds. |
     | 6 | War Cry | Active | Release a war cry, boosting all party members' weapon damage by 7 for 4 seconds. |
@@ -181,6 +181,6 @@ A subclass can never go above level 12, so everything the Warrior unlocks after 
     | 11 | Rage II | Passive | Each successful attack fuels your anger, increasing your weapon damage by 2. |
     | 12 | Counter | Trait | Attack with your main-hand weapon whenever you dodge an enemy attack. |
     | 12 | Crippling Blow II | Active | Deliver a powerful strike for 120% weapon damage and reduces the target's damage by 12 for 3 seconds. |
-    | 12 | Thunderclap II | Active | Slam the ground with a thunderous blow, dealing 17 to 21 damage to the enemy front line and slowing them for 1.25 seconds. |
+    | 12 | Thunderclap II | Active | Slam the ground with a thunderous blow, dealing 17 to 21 damage to the enemy front line and slowing them by 60% for 1.25 seconds. |
 
 [:lucide-arrow-right: Next: Magician](magician.md)

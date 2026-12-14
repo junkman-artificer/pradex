@@ -32,7 +32,7 @@ If you like living on the edge and turning the enemy's blood into your own stayi
     | 7 | Blood Boil | Active | Boil the blood in your enemies' veins, applying Bleed to all enemies for 8 to 12 + 3% of your Max Health over 7 seconds. |
     | 8 | Blood Tap | Trait | Gain +1 Health Regen for every 4% of Max Health missing. |
     | 8 | Blood Bolt | Active | Hurl a lance of crystallized blood at a target enemy, dealing 10 to 14 + 3% of your Max Health in damage. |
-    | 8 | Bloodrage | Active | Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 3 seconds. |
+    | 8 | Bloodrage | Active | Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 3 seconds. |
     | 9 | Death Strike | Active | Strike at an open wound with ruthless precision, dealing 85% weapon damage +15% for every stack of Bleed on the target. |
     | 11 | Blood Strike II | Active | Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 15 + 3.75% of the enemy's Max Health over 7 seconds. |
     | 12 | Blood Pact II | Active | Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 8 + 4% of your Max Health. |
@@ -41,16 +41,16 @@ If you like living on the edge and turning the enemy's blood into your own stayi
     | 14 | Drain Life II | Active | Siphon lifeblood from a target enemy, stealing 18 to 22 + 3.5% Max Health. |
     | 14 | Blood Boil II | Active | Boil the blood in your enemies' veins, applying Bleed to all enemies for 16 to 20 + 4% of your Max Health over 7 seconds. |
     | 14 | Blood Bolt II | Active | Hurl a lance of crystallized blood at a target enemy, dealing 18 to 22 + 4% of your Max Health in damage. |
-    | 14 | Bloodrage II | Active | Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 4 seconds. |
+    | 14 | Bloodrage II | Active | Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 4 seconds. |
     | 14 | Communion II | Passive | Your successful weapon attacks grant allies 2 health regen per second for 4 seconds. This effect does not stack. |
-    | 16 | Sanguine Might | Trait | Your attacks deal +1 damage for every 10 health you are missing. |
+    | 16 | Sanguine Might | Trait | Each of your weapon strikes deals 1 extra pure damage for every 10 health you are missing. |
     | 16 | Thirst II | Passive | Your defeated enemies sate a primal hunger. Restore 7% of Max Health when an enemy is defeated. |
     | 17 | Death Strike II | Active | Strike at an open wound with ruthless precision, dealing 85% weapon damage +22.5% for every stack of Bleed on the target. |
     | 17 | Heart Strike II | Active | Plunge your weapon at the heart, dealing 85% weapon damage and healing for 2.75% of Max Health for every stack of Bleed on the target. |
     | 19 | Blood Pact III | Active | Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 12 + 5% of your Max Health. |
     | 20 | Blood Strike III | Active | Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 20 + 4.5% of the enemy's Max Health over 7 seconds. |
     | 20 | Drain Life III | Active | Siphon lifeblood from a target enemy, stealing 28 to 32 + 4% Max Health. |
-    | 21 | Bloodrage III | Active | Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 5 seconds. |
+    | 21 | Bloodrage III | Active | Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 5 seconds. |
     | 21 | Cruel Weapon III | Active | Coat your blade in cursed blood for 6 seconds. Your successful weapon attacks apply Bleed for 3% of enemy Max Health over 7 seconds. |
     | 22 | Blood Boil III | Active | Boil the blood in your enemies' veins, applying Bleed to all enemies for 26 to 30 + 5% of your Max Health over 7 seconds. |
     | 22 | Blood Bolt III | Active | Hurl a lance of crystallized blood at a target enemy, dealing 26 to 30 + 5% of your Max Health in damage. |
@@ -145,7 +145,7 @@ A subclass can never go above level 12, so everything the Blood Knight unlocks a
     | 7 | Blood Boil | Active | Boil the blood in your enemies' veins, applying Bleed to all enemies for 8 to 12 + 3% of your Max Health over 7 seconds. |
     | 8 | Blood Tap | Trait | Gain +1 Health Regen for every 4% of Max Health missing. |
     | 8 | Blood Bolt | Active | Hurl a lance of crystallized blood at a target enemy, dealing 10 to 14 + 3% of your Max Health in damage. |
-    | 8 | Bloodrage | Active | Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 3 seconds. |
+    | 8 | Bloodrage | Active | Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 3 seconds. |
     | 9 | Death Strike | Active | Strike at an open wound with ruthless precision, dealing 85% weapon damage +15% for every stack of Bleed on the target. |
     | 11 | Blood Strike II | Active | Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 15 + 3.75% of the enemy's Max Health over 7 seconds. |
     | 12 | Blood Pact II | Active | Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 8 + 4% of your Max Health. |

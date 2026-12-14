@@ -744,6 +744,9 @@
 .md-typeset .pdx-calc__out { border-left: 3px solid var(--pdx-screen); padding-left: 0.8rem; }
 .md-typeset .pdx-calc__result { font-family: var(--pdx-readout); font-size: 0.85rem; color: var(--pdx-screen); margin: 0.2rem 0 0.6rem; }
 .md-typeset .pdx-calc__skip td { color: var(--pdx-amber); }
+.md-typeset .pdx-calc__verdict { font-size: 0.75rem; font-weight: 700; margin: 0 0 0.6rem; }
+.md-typeset .pdx-calc__verdict.is-good { color: var(--pdx-screen); }
+.md-typeset .pdx-calc__verdict.is-short { color: var(--pdx-amber); }
 .md-typeset .pdx-calc__out { min-width: 0; }
 .md-typeset .pdx-calc__out .md-typeset__table { display: block; max-width: 100%; overflow: hidden; }
 .md-typeset .pdx-calc__out table:not([class]) { display: table; width: 100%; font-size: 0.66rem; }

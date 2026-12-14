@@ -33,7 +33,7 @@ If you like picking the right tool for each fight and dealing damage from a safe
     | 9 | Split Shot | Active | Split your shot into twin arrows, dealing 85% weapon damage to your target and to the enemy beside them. |
     | 10 | Deadly Shot | Active | Snipe the most wounded enemy, dealing 85% weapon damage to the enemy with the least remaining health. |
     | 11 | Tranquilizing Shot | Active | Fire a tranquilizing dart at the back line, dealing 10 to 14 damage and putting the target to Sleep for 2 seconds. |
-    | 11 | Quick Draw | Active | Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 2 seconds. |
+    | 11 | Quick Draw | Active | Nock and loose in one fluid motion, granting yourself 100% All Haste for 2 seconds. |
     | 12 | Quick Shot II | Active | Loose a swift arrow at a random enemy, dealing 100% weapon damage. |
     | 12 | Focus Fire | Trait | Every weapon attack grants 1 Focus (max 10). Each Focus increases your damage by 3%. Taking damage removes half of your Focus. |
     | 13 | Serpent Shot II | Active | Fire a poison-tipped arrow, dealing 80% weapon damage and applying 3 Poison. |
@@ -43,9 +43,9 @@ If you like picking the right tool for each fight and dealing damage from a safe
     | 15 | Arcane Shot II | Active | Loose an arcane-tipped arrow, dealing 95% weapon damage as arcane damage. |
     | 16 | Deadly Shot II | Active | Snipe the most wounded enemy, dealing 100% weapon damage to the enemy with the least remaining health. |
     | 16 | Piercing Shot II | Active | Loose a mighty shot at the front line, dealing 110% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage. |
-    | 16 | Deadeye | Trait | Your weapon critical hits grant 1.5 seconds of Weapon Haste. |
+    | 16 | Deadeye | Trait | Your weapon critical hits grant 100% Weapon Haste for 1.5 seconds. |
     | 17 | Tranquilizing Shot II | Active | Fire a tranquilizing dart at the back line, dealing 24 to 30 damage and putting the target to Sleep for 3 seconds. |
-    | 17 | Quick Draw II | Active | Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 3 seconds. |
+    | 17 | Quick Draw II | Active | Nock and loose in one fluid motion, granting yourself 100% All Haste for 3 seconds. |
     | 18 | Quick Shot III | Active | Loose a swift arrow at a random enemy, dealing 115% weapon damage. |
     | 19 | Explosive Shot III | Active | Fire an explosive arrow, dealing 40 to 46 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn III for 3 seconds. |
     | 19 | Penetrating Shot III | Active | Drive an arrow clean through the target, dealing 155% weapon damage plus 12 damage and ignoring half of their armor. |
@@ -55,7 +55,7 @@ If you like picking the right tool for each fight and dealing damage from a safe
     | 21 | Piercing Shot III | Active | Loose a mighty shot at the front line, dealing 135% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage. |
     | 22 | Arcane Shot III | Active | Loose an arcane-tipped arrow, dealing 110% weapon damage as arcane damage. |
     | 23 | Deadly Shot III | Active | Snipe the most wounded enemy, dealing 115% weapon damage to the enemy with the least remaining health. |
-    | 24 | Quick Draw III | Active | Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 4 seconds. |
+    | 24 | Quick Draw III | Active | Nock and loose in one fluid motion, granting yourself 100% All Haste for 4 seconds. |
     | 25 | Penetrating Shot IV | Active | Drive an arrow clean through the target, dealing 190% weapon damage plus 16 damage and ignoring half of their armor. |
     | 25 | Tranquilizing Shot III | Active | Fire a tranquilizing dart at the back line, dealing 42 to 48 damage and putting the target to Sleep for 4 seconds. |
     | 25 | Explosive Shot IV | Active | Fire an explosive arrow, dealing 60 to 66 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn IV for 3 seconds. |
@@ -63,7 +63,7 @@ If you like picking the right tool for each fight and dealing damage from a safe
     | 25 | Serpent Shot IV | Active | Fire a poison-tipped arrow, dealing 80% weapon damage and applying 7 Poison. |
     | 25 | Piercing Shot IV | Active | Loose a mighty shot at the front line, dealing 160% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage. |
     | 25 | Deadly Shot IV | Active | Snipe the most wounded enemy, dealing 130% weapon damage to the enemy with the least remaining health. |
-    | 25 | Quick Draw IV | Active | Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 5 seconds. |
+    | 25 | Quick Draw IV | Active | Nock and loose in one fluid motion, granting yourself 100% All Haste for 5 seconds. |
     | 25 | Penetrating Shot V | Active | Drive an arrow clean through the target, dealing 225% weapon damage plus 20 damage and ignoring half of their armor. |
 
 ## Priorities
@@ -124,13 +124,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Stormcaller Drake: Gloves, Helmet, Chest"
     **Found in:** Most Stormwatch travel decks, plus Howling Gorge. Level 23 gear.
 
-    **Why:** Weapon Speed, Hit, Crit, and Evasion on all three pieces.
+    **Why:** Weapon Haste, Hit, Crit, and Evasion on all three pieces.
 
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Lightning Striker Gauntlets</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">5%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
+    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Lightning Striker Gauntlets</span><span class="pdx-item__slot">Gloves</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Evasion <b class="c-oth">4%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">5%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">4%</b></span><span class="pdx-chip">Weapon Haste <b class="c-oth">7%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
 
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Stormcaller Drake&#x27;s Crown</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">46</b></span><span class="pdx-chip">Dexterity <b class="c-dex">7</b></span><span class="pdx-chip">Intellect <b class="c-int">7</b></span><span class="pdx-chip">Evasion <b class="c-oth">6%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">7%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">10%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
+    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Stormcaller Drake&#x27;s Crown</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">46</b></span><span class="pdx-chip">Dexterity <b class="c-dex">7</b></span><span class="pdx-chip">Intellect <b class="c-int">7</b></span><span class="pdx-chip">Evasion <b class="c-oth">6%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">7%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Haste <b class="c-oth">10%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
 
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Drakehide Harness</span><span class="pdx-item__slot">Chest</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">59</b></span><span class="pdx-chip">Strength <b class="c-str">6</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Evasion <b class="c-oth">8%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">6%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Speed <b class="c-oth">9%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
+    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Drakehide Harness</span><span class="pdx-item__slot">Chest</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">59</b></span><span class="pdx-chip">Strength <b class="c-str">6</b></span><span class="pdx-chip">Dexterity <b class="c-dex">9</b></span><span class="pdx-chip">Evasion <b class="c-oth">8%</b></span><span class="pdx-chip">Magic Resistance <b class="c-oth">6%</b></span><span class="pdx-chip">All Hit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">All Crit Rating <b class="c-oth">5%</b></span><span class="pdx-chip">Weapon Haste <b class="c-oth">9%</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">52</b></span></div></div>
 
 ## In a party
 
@@ -159,7 +159,7 @@ A subclass can never go above level 12, so everything the Ranger unlocks after t
     | 9 | Split Shot | Active | Split your shot into twin arrows, dealing 85% weapon damage to your target and to the enemy beside them. |
     | 10 | Deadly Shot | Active | Snipe the most wounded enemy, dealing 85% weapon damage to the enemy with the least remaining health. |
     | 11 | Tranquilizing Shot | Active | Fire a tranquilizing dart at the back line, dealing 10 to 14 damage and putting the target to Sleep for 2 seconds. |
-    | 11 | Quick Draw | Active | Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 2 seconds. |
+    | 11 | Quick Draw | Active | Nock and loose in one fluid motion, granting yourself 100% All Haste for 2 seconds. |
     | 12 | Quick Shot II | Active | Loose a swift arrow at a random enemy, dealing 100% weapon damage. |
     | 12 | Focus Fire | Trait | Every weapon attack grants 1 Focus (max 10). Each Focus increases your damage by 3%. Taking damage removes half of your Focus. |
 

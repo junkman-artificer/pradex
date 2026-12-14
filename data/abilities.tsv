@@ -2,7 +2,7 @@ class	level	tier	type	name	cost	cooldown	text
 WAR	2		Active	Hemorrhage	6 Mana	4.8s	Inflict a deep wound dealing 80.0% weapon damage and applying Bleed for 4.0 damage per second for 4 seconds.
 WAR	2		Passive	Rage			Each successful attack fuels your anger, increasing your weapon damage by 1.
 WAR	3		Active	Crippling Blow	6 Mana	5.3s	Deliver a powerful strike for 80.0% weapon damage and reduces the target's damage by 7.0 for 3 seconds.
-WAR	4		Active	Thunderclap	8 Mana	6.1s	Slam the ground with a thunderous blow, dealing 10.0 to 13.0 damage to the enemy front line and slowing them for 1 second.
+WAR	4		Active	Thunderclap	8 Mana	6.1s	Slam the ground with a thunderous blow, dealing 10.0 to 13.0 damage to the enemy front line and slowing them by 60% for 1 second.
 WAR	4		Trait	Shield Bearer			Allows shields to be equipped in your offhand.
 WAR	5		Active	Dazzling Strike	8 Mana	5.6s	Disorient the enemy, striking them for 90.0% weapon damage and reducing their chance to hit by 30.0% for 3 seconds.
 WAR	6		Active	War Cry	9 Mana	6.0s	Release a war cry, boosting all party members' weapon damage by 7.0 for 4 seconds.
@@ -18,7 +18,7 @@ WAR	11		Active	Intimidating Shout	9 Mana	6.0s	Let out an intimidating shout, red
 WAR	11		Passive	Rage II			Each successful attack fuels your anger, increasing your weapon damage by 2.
 WAR	12		Trait	Counter			Attack with your main-hand weapon whenever you dodge an enemy attack.
 WAR	12		Active	Crippling Blow II	12 Mana	5.3s	Deliver a powerful strike for 120.0% weapon damage and reduces the target's damage by 12.0 for 3 seconds.
-WAR	12		Active	Thunderclap II	14 Mana	6.1s	Slam the ground with a thunderous blow, dealing 17.0 to 21.0 damage to the enemy front line and slowing them for 1.25 seconds.
+WAR	12		Active	Thunderclap II	14 Mana	6.1s	Slam the ground with a thunderous blow, dealing 17.0 to 21.0 damage to the enemy front line and slowing them by 60% for 1.25 seconds.
 WAR	13		Active	Berserk	15 Mana	5.0s	Enter a frenzied state, purging one negative status effect and increasing weapon damage by 1 for every 3% of health missing.
 WAR	13		Active	Pain Suppression II	14 Mana	6.0s	Harness your inner fortitude, temporarily mitigating pain, reducing incoming damage by 12.0 for 4 seconds
 WAR	14		Passive	Overkill			Revel in your defeated enemies, healing for half of the overkill damage dealt to each enemy.
@@ -34,7 +34,7 @@ WAR	18		Active	Intimidating Shout II	20 Mana	6.0s	Let out an intimidating shout,
 WAR	19		Active	Pain Suppression III	22 Mana	6.0s	Harness your inner fortitude, temporarily mitigating pain, reducing incoming damage by 17.0 for 4 seconds
 WAR	20		Passive	Rage III			Each successful attack fuels your anger, increasing your weapon damage by 3.
 WAR	20		Active	Crippling Blow III	20 Mana	5.3s	Deliver a powerful strike for 160.0% weapon damage and reduces the target's damage by 21.0 for 3 seconds.
-WAR	21		Active	Thunderclap III	24 Mana	6.1s	Slam the ground with a thunderous blow, dealing 32.0 to 35.0 damage to the enemy front line and slowing them for 1.5 seconds.
+WAR	21		Active	Thunderclap III	24 Mana	6.1s	Slam the ground with a thunderous blow, dealing 32.0 to 35.0 damage to the enemy front line and slowing them by 60% for 1.5 seconds.
 WAR	23		Active	Blademail III	25 Mana	6.0s	Whenever an enemy successfully attacks you, deal 20.0 damage to the attacker for 5 seconds.
 WAR	23		Active	Berserk II	24 Mana	5.0s	Enter a frenzied state, purging one negative status effect and increasing weapon damage by 1 for every 2% of health missing.
 WAR	24		Active	War Cry III	20 Mana	6.0s	Release a war cry, boosting all party members' weapon damage by 21.0 for 4 seconds.
@@ -44,7 +44,7 @@ WAR	25	1	Active	Hemorrhage IV	28 Mana	4.8s	Inflict a deep wound dealing 200.0% w
 WAR	25	2	Active	Crippling Blow IV	32 Mana	5.3s	Deliver a powerful strike for 200.0% weapon damage and reduces the target's damage by 28.0 for 3 seconds.
 WAR	25	2	Active	Dazzling Strike III	34 Mana	5.6s	Disorient the enemy, striking them for 180.0% weapon damage and reducing their chance to hit by 30.0% for 3 seconds.
 WAR	25	2	Passive	Overkill II			Revel in your defeated enemies, healing for the overkill damage dealt to each enemy.
-WAR	25	2	Active	Thunderclap IV	32 Mana	6.1s	Slam the ground with a thunderous blow, dealing 58.0 to 64.0 damage to the enemy front line and slowing them for 1.75 seconds.
+WAR	25	2	Active	Thunderclap IV	32 Mana	6.1s	Slam the ground with a thunderous blow, dealing 58.0 to 64.0 damage to the enemy front line and slowing them by 60% for 1.75 seconds.
 WAR	25	3	Active	Blademail IV	32 Mana	6.0s	Whenever an enemy successfully attacks you, deal 32.0 damage to the attacker for 5 seconds.
 WAR	25	3	Active	War Cry IV	30 Mana	6.0s	Release a war cry, boosting all party members' weapon damage by 28.0 for 4 seconds.
 WAR	25	3	Active	Mighty Strikes III	30 Mana	6.0s	Your weapon attacks deal 80.0% damage to adjacent enemies.
@@ -149,7 +149,7 @@ THF	25	5	Active	Flurry III	40 Mana	6.5s	Deal 5 main-hand weapon strikes in quick
 THF	25	5	Passive	Leech III			Every fourth successful weapon attack restores 7.0 health for each Poison on the target enemy.
 PST	2		Active	Penance	6 Mana	4.5s	Speak a word of power, dealing 12.0 holy damage over 3 seconds to a target enemy.
 PST	3		Active	Holy Weapon	4 Mana	5.3s	Imbue your front line's weapons with holy power, causing their successful weapon attacks to heal them for 4.0 health.
-PST	4		Active	Divine Shield	5 Mana	6.3s	Wrap your front line in holy protection, granting each ally 8.0 Barrier.
+PST	4		Active	Divine Shield	5 Mana	6.3s	Wrap your front line in holy protection, granting each ally 8.0 Barrier plus 35.0% of your Intellect.
 PST	4		Trait	Piety			Allows Relics to be equipped in your offhand.
 PST	5		Active	Healing Word	8 Mana	7.2s	Speak a word of healing, instantly restoring 7.0 health and 5.0 mana to an allied character.
 PST	6		Active	Cleanse	10 Mana	8.4s	Infuse an ally with divine energy, removing one negative status effect.
@@ -159,21 +159,21 @@ PST	8		Active	Purge	12 Mana	8.9s	Exorcise an enemy, removing one positive status
 PST	9		Active	Holy Nova	12 Mana	9.3s	Release a burst of holy energy, dealing 9.0 damage to all enemies, and healing all allies for 5.0 health.
 PST	10		Active	Penance II	13 Mana	4.5s	Speak a word of power, dealing 24.0 holy damage over 3 seconds to a target enemy.
 PST	11		Active	Prayer of Healing	12 Mana	9.7s	Utter a prayer of healing, instantly restoring 9.0 health and 5.0 mana to all allies.
-PST	12		Active	Divine Shield II	14 Mana	6.3s	Wrap your front line in holy protection, granting each ally 18.0 Barrier.
+PST	12		Active	Divine Shield II	14 Mana	6.3s	Wrap your front line in holy protection, granting each ally 18.0 Barrier plus 50.0% of your Intellect.
 PST	12		Trait	Supplication			You may select from 4 blessings when you encounter a Shrine.
 PST	13		Active	Healing Word II	16 Mana	7.2s	Speak a word of healing, instantly restoring 14.0 health and 12.0 mana to an allied character.
 PST	14		Active	Holy Weapon II	10 Mana	5.3s	Imbue your front line's weapons with holy power, causing their successful weapon attacks to heal them for 13.0 health.
 PST	16		Trait	Deliverance			Once per combat, call upon divine mercy to resurrect a fallen ally with 20% health and mana.
 PST	16		Active	Holy Armor II	10 Mana	7.2s	Imbue your front line's armor with holy power, healing them for 10.0 health whenever they take damage.
 PST	17		Active	Cleanse II	28 Mana	8.4s	Infuse an ally with divine energy, removing two negative status effects.
-PST	17		Active	Divine Shield III	24 Mana	6.3s	Wrap your front line in holy protection, granting each ally 28.0 Barrier.
+PST	17		Active	Divine Shield III	24 Mana	6.3s	Wrap your front line in holy protection, granting each ally 28.0 Barrier plus 65.0% of your Intellect.
 PST	18		Active	Holy Nova II	30 Mana	9.3s	Release a burst of holy energy, dealing 18.0 damage to all enemies, and healing all allies for 10.0 health.
 PST	18		Active	Penance III	24 Mana	4.5s	Speak a word of power, dealing 42.0 holy damage over 3 seconds to a target enemy.
 PST	18		Active	Prayer of Healing II	26 Mana	9.7s	Utter a prayer of healing, instantly restoring 30.0 health and 14.0 mana to all allies.
 PST	20		Active	Mass Dispel	46 Mana	10.2s	Call upon divine power to remove one negative status effect from all allies.
 PST	21		Active	Purge II	28 Mana	8.9s	Exorcise an enemy, removing two positive status effects.
 PST	22		Active	Healing Word III	30 Mana	7.2s	Speak a word of healing, instantly restoring 36.0 health and 24.0 mana to an allied character.
-PST	23		Active	Divine Shield IV	32 Mana	6.3s	Wrap your front line in holy protection, granting each ally 40.0 Barrier.
+PST	23		Active	Divine Shield IV	32 Mana	6.3s	Wrap your front line in holy protection, granting each ally 40.0 Barrier plus 80.0% of your Intellect.
 PST	23		Active	Holy Weapon III	20 Mana	5.3s	Imbue your front line's weapons with holy power, causing their successful weapon attacks to heal them for 21.0 health.
 PST	24		Active	Holy Armor III	20 Mana	7.2s	Imbue your front line's armor with holy power, healing them for 18.0 health whenever they take damage.
 PST	24		Active	Mass Exorcism	54 Mana	10.2s	Unleash divine wrath to banish one positive status effect from every enemy.
@@ -181,48 +181,48 @@ PST	25		Active	Holy Nova III	46 Mana	9.3s	Release a burst of holy energy, dealin
 PST	25		Active	Penance IV	38 Mana	4.5s	Speak a word of power, dealing 60.0 holy damage over 3 seconds to a target enemy.
 PST	25		Active	Prayer of Healing III	42 Mana	9.7s	Utter a prayer of healing, instantly restoring 54.0 health and 30.0 mana to all allies.
 PST	25	1	Active	Healing Word IV	40 Mana	7.2s	Speak a word of healing, instantly restoring 56.0 health and 30.0 mana to an allied character.
-PST	25	2	Active	Divine Shield V	48 Mana	6.3s	Wrap your front line in holy protection, granting each ally 56.0 Barrier.
+PST	25	2	Active	Divine Shield V	48 Mana	6.3s	Wrap your front line in holy protection, granting each ally 56.0 Barrier plus 95.0% of your Intellect.
 PST	25	3	Active	Cleanse III	50 Mana	8.4s	Infuse an ally with divine energy, removing three negative status effects.
 PST	25	4	Active	Prayer of Healing IV	52 Mana	9.7s	Utter a prayer of healing, instantly restoring 64.0 health and 40.0 mana to all allies.
 PST	25	4	Active	Purge III	56 Mana	8.9s	Exorcise an enemy, removing three positive status effects.
 PST	25	5	Active	Healing Word V	50 Mana	7.2s	Speak a word of healing, instantly restoring 68.0 health and 42.0 mana to an allied character.
 PST	25	5	Active	Penance V	50 Mana	4.5s	Speak a word of power, dealing 90.0 holy damage over 3 seconds to a target enemy.
-BRD	2		Active	Soldier's Fanfare	4 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 8 for 4 seconds and grants them Weapon Haste for 1 second.
-BRD	3		Active	Wizard's Minuet	4 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 6 for 4 seconds and grants them Ability Haste for 1 second.
+BRD	2		Active	Soldier's Fanfare	4 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 8 and grants them 30% Weapon Haste for 4 seconds.
+BRD	3		Active	Wizard's Minuet	4 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 6 and grants them 30% Ability Haste for 4 seconds.
 BRD	4		Trait	Musician			Allows Instruments to be equipped in your offhand.
-BRD	4		Active	Requiem of Suffering	5 Mana	7.7s	Intone a sorrowful requiem that deals 3 damage per second for 4 seconds to all enemies and applies Slow for 1 second.
-BRD	5		Active	Ode to Glory	5 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 4 for 5 seconds, and grants them Weapon Haste for 1 second.
-BRD	6		Active	Rogue's Scherzo	4 Mana	6.7s	Strike up a sharp scherzo that grants allies 10% hit rating and crit rating for 4 seconds and Weapon Haste for 1 second.
-BRD	8		Active	Dancer's Bagatelle	5 Mana	7.6s	Play a rhythmic bagatelle that grants allies 10% evasion for 4 seconds and Weapon Haste for 1 second.
+BRD	4		Active	Requiem of Suffering	5 Mana	7.7s	Intone a sorrowful requiem that deals 3 damage to all enemies 4 times over 3 seconds and slows them by 30% for those 3 seconds.
+BRD	5		Active	Ode to Glory	5 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 4 and grants them 30% Weapon Haste for 5 seconds.
+BRD	6		Active	Rogue's Scherzo	4 Mana	6.7s	Strike up a sharp scherzo that grants allies 10% hit rating and crit rating as well as 30% Weapon Haste for 4 seconds.
+BRD	8		Active	Dancer's Bagatelle	5 Mana	7.6s	Play a rhythmic bagatelle that grants allies 10% evasion and 30% Weapon Haste for 4 seconds.
 BRD	8		Trait	Performer			Every 8 Dexterity and 8 Intellect increases Performance by 1.
-BRD	9		Active	Moonlight Rhapsody	7 Mana	8.4s	Weave an enchanting rhapsody that reduces mana cost of allies' spells by 4 for 5 seconds, and grants Ability Haste for 1 second.
-BRD	9		Active	Sorcerer's Lament	7 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 20% for 4 seconds and applies Slow for 1 second.
-BRD	10		Active	Meadowland Pastoral	9 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 2 health regen per second for 5 seconds, and Ability Haste for 1 second.
-BRD	11		Active	Requiem of Suffering II	14 Mana	7.7s	Intone a sorrowful requiem that deals 6 damage per second for 4 seconds to all enemies and applies Slow for 1.2 seconds.
+BRD	9		Active	Moonlight Rhapsody	7 Mana	8.4s	Weave an enchanting rhapsody that reduces the mana cost of allies' spells by 4 and grants them 30% Ability Haste for 5 seconds.
+BRD	9		Active	Sorcerer's Lament	7 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 20% and slows enemies by 30% for 4 seconds.
+BRD	10		Active	Meadowland Pastoral	9 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 2 health regen per second and 30% Ability Haste for 5 seconds.
+BRD	11		Active	Requiem of Suffering II	14 Mana	7.7s	Intone a sorrowful requiem that deals 6 damage to all enemies 4 times over 3 seconds and slows them by 40% for those 3 seconds.
 BRD	12		Trait	Harmony			Every point in Performance grants your party +1 Mana Regen.
-BRD	12		Active	Ode to Glory II	12 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 7 for 5 seconds, and grants them Weapon Haste for 1.2 seconds.
-BRD	12		Active	Soldier's Fanfare II	11 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 16 for 4 seconds and grants them Weapon Haste for 1.2 seconds.
-BRD	13		Active	Wizard's Minuet II	14 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 10 for 4 seconds and grants them Ability Haste for 1.2 seconds.
-BRD	14		Active	Rogue's Scherzo II	14 Mana	6.7s	Strike up a sharp scherzo that grants allies 15% hit rating and crit rating for 4 seconds and Weapon Haste for 1.2 seconds.
-BRD	15		Active	Moonlight Rhapsody II	16 Mana	8.4s	Weave an enchanting rhapsody that reduces mana cost of allies' spells by 7 for 5 seconds, and grants Ability Haste for 1.2 seconds.
-BRD	16		Active	Dancer's Bagatelle II	14 Mana	7.6s	Play a rhythmic bagatelle that grants allies 20% evasion for 4 seconds and Weapon Haste for 1.2 seconds.
-BRD	16		Trait	Virtuoso			Every time you cast an ability, gain Ability Haste for 0.1 seconds per Performance.
-BRD	17		Active	Meadowland Pastoral II	18 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 4 health regen per second for 5 seconds, and Ability Haste for 1.2 seconds.
-BRD	18		Active	Sorcerer's Lament II	16 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 30% for 4 seconds and applies Slow for 1.2 seconds.
-BRD	19		Active	Requiem of Suffering III	24 Mana	7.7s	Intone a sorrowful requiem that deals 10 damage per second for 4 seconds to all enemies and applies Slow for 1.4 seconds.
-BRD	20		Active	Wizard's Minuet III	22 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 14 for 4 seconds and grants them Ability Haste for 1.4 seconds.
-BRD	21		Active	Soldier's Fanfare III	18 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 24 for 4 seconds and grants them Weapon Haste for 1.4 seconds.
-BRD	22		Active	Ode to Glory III	20 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 11 for 5 seconds, and grants them Weapon Haste for 1.4 seconds.
-BRD	23		Active	Meadowland Pastoral III	27 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 6 health regen per second for 5 seconds, and Ability Haste for 1.4 seconds.
-BRD	23		Active	Moonlight Rhapsody III	26 Mana	8.4s	Weave an enchanting rhapsody that reduces mana cost of allies' spells by 11 for 5 seconds, and grants Ability Haste for 1.4 seconds.
-BRD	24		Active	Dancer's Bagatelle III	26 Mana	7.6s	Play a rhythmic bagatelle that grants allies 30% evasion for 4 seconds and Weapon Haste for 1.4 seconds.
-BRD	25		Active	Rogue's Scherzo III	33 Mana	6.7s	Strike up a sharp scherzo that grants allies 20% hit rating and crit rating for 4 seconds and Weapon Haste for 1.4 seconds.
-BRD	25	1	Active	Sorcerer's Lament III	28 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 40% for 4 seconds and applies Slow for 1.4 seconds.
-BRD	25	2	Active	Requiem of Suffering IV	34 Mana	7.7s	Intone a sorrowful requiem that deals 15 damage per second for 4 seconds to all enemies and applies Slow for 1.6 seconds.
-BRD	25	3	Active	Ode to Glory IV	30 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 15 for 5 seconds, and grants them Weapon Haste for 1.6 seconds.
-BRD	25	4	Active	Meadowland Pastoral IV	36 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 8 health regen per second for 5 seconds, and Ability Haste for 1.6 seconds.
-BRD	25	4	Active	Wizard's Minuet IV	30 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 18 for 4 seconds and grants them Ability Haste for 1.6 seconds.
-BRD	25	5	Active	Moonlight Rhapsody IV	34 Mana	8.4s	Weave an enchanting rhapsody that reduces mana cost of allies' spells by 15 for 5 seconds, and grants Ability Haste for 1.6 seconds.
+BRD	12		Active	Ode to Glory II	12 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 7 and grants them 40% Weapon Haste for 5 seconds.
+BRD	12		Active	Soldier's Fanfare II	11 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 16 and grants them 45% Weapon Haste for 4 seconds.
+BRD	13		Active	Wizard's Minuet II	14 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 10 and grants them 40% Ability Haste for 4 seconds.
+BRD	14		Active	Rogue's Scherzo II	14 Mana	6.7s	Strike up a sharp scherzo that grants allies 15% hit rating and crit rating as well as 45% Weapon Haste for 4 seconds.
+BRD	15		Active	Moonlight Rhapsody II	16 Mana	8.4s	Weave an enchanting rhapsody that reduces the mana cost of allies' spells by 7 and grants them 40% Ability Haste for 5 seconds.
+BRD	16		Active	Dancer's Bagatelle II	14 Mana	7.6s	Play a rhythmic bagatelle that grants allies 20% evasion and 45% Weapon Haste for 4 seconds.
+BRD	16		Trait	Virtuoso			Every time you spend mana on an ability, gain 3% All Haste per Performance for 3 seconds.
+BRD	17		Active	Meadowland Pastoral II	18 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 4 health regen per second and 40% Ability Haste for 5 seconds.
+BRD	18		Active	Sorcerer's Lament II	16 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 30% and slows enemies by 45% for 4 seconds.
+BRD	19		Active	Requiem of Suffering III	24 Mana	7.7s	Intone a sorrowful requiem that deals 10 damage to all enemies 4 times over 3 seconds and slows them by 50% for those 3 seconds.
+BRD	20		Active	Wizard's Minuet III	22 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 14 and grants them 50% Ability Haste for 4 seconds.
+BRD	21		Active	Soldier's Fanfare III	18 Mana	7.1s	Sound a heroic fanfare that increases your allies' weapon damage by 24 and grants them 60% Weapon Haste for 4 seconds.
+BRD	22		Active	Ode to Glory III	20 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 11 and grants them 50% Weapon Haste for 5 seconds.
+BRD	23		Active	Meadowland Pastoral III	27 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 6 health regen per second and 50% Ability Haste for 5 seconds.
+BRD	23		Active	Moonlight Rhapsody III	26 Mana	8.4s	Weave an enchanting rhapsody that reduces the mana cost of allies' spells by 11 and grants them 50% Ability Haste for 5 seconds.
+BRD	24		Active	Dancer's Bagatelle III	26 Mana	7.6s	Play a rhythmic bagatelle that grants allies 30% evasion and 60% Weapon Haste for 4 seconds.
+BRD	25		Active	Rogue's Scherzo III	33 Mana	6.7s	Strike up a sharp scherzo that grants allies 20% hit rating and crit rating as well as 60% Weapon Haste for 4 seconds.
+BRD	25	1	Active	Sorcerer's Lament III	28 Mana	7.9s	Compose a melancholic lament that decreases enemy magic resistance by 40% and slows enemies by 60% for 4 seconds.
+BRD	25	2	Active	Requiem of Suffering IV	34 Mana	7.7s	Intone a sorrowful requiem that deals 15 damage to all enemies 4 times over 3 seconds and slows them by 60% for those 3 seconds.
+BRD	25	3	Active	Ode to Glory IV	30 Mana	8.3s	Sing an inspiring ode that reduces damage taken by allies by 15 and grants them 60% Weapon Haste for 5 seconds.
+BRD	25	4	Active	Meadowland Pastoral IV	36 Mana	9.6s	Perform a soothing pastoral melody, granting all allies 8 health regen per second and 60% Ability Haste for 5 seconds.
+BRD	25	4	Active	Wizard's Minuet IV	30 Mana	8.1s	Play a mystical minuet that increases your allies' spellpower by 18 and grants them 60% Ability Haste for 4 seconds.
+BRD	25	5	Active	Moonlight Rhapsody IV	34 Mana	8.4s	Weave an enchanting rhapsody that reduces the mana cost of allies' spells by 15 and grants them 60% Ability Haste for 5 seconds.
 BLO	2		Active	Blood Strike	3% Max Health	4.8s	Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 10.0 + 3.0% of the enemy's Max Health over 7 seconds.
 BLO	3		Passive	Thirst			Your defeated enemies sate a primal hunger. Restore 6.0% of Max Health when an enemy is defeated.
 BLO	4		Active	Cruel Weapon	2% Max Health	6.5s	Coat your blade in cursed blood for 6 seconds. Your successful weapon attacks apply Bleed for 2.0% of enemy Max Health over 7 seconds.
@@ -234,7 +234,7 @@ BLO	6		Active	Drain Life	12 Mana	6.9s	Siphon lifeblood from a target enemy, stea
 BLO	7		Active	Blood Boil	3% Max Health	7.4s	Boil the blood in your enemies' veins, applying Bleed to all enemies for 8.0 to 12.0 +3.0% of your Max Health over 7 seconds.
 BLO	8		Trait	Blood Tap			Gain +1 Health Regen for every 4% of Max Health missing.
 BLO	8		Active	Blood Bolt	3% Max Health	7.2s	Hurl a lance of crystallized blood at a target enemy, dealing 10.0 to 14.0 + 3.0% of your Max Health in damage.
-BLO	8		Active	Bloodrage	2% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 3.0 seconds.
+BLO	8		Active	Bloodrage	2% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 3.0 seconds.
 BLO	9		Active	Death Strike	2% Max Health	5.7s	Strike at an open wound with ruthless precision, dealing 85.0% weapon damage +15.0% for every stack of Bleed on the target.
 BLO	11		Active	Blood Strike II	4% Max Health	4.8s	Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 15.0 + 3.75% of the enemy's Max Health over 7 seconds.
 BLO	12		Active	Blood Pact II	4% Max Health	8.3s	Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 8.0 + 4.0% of your Max Health.
@@ -243,16 +243,16 @@ BLO	13		Active	Cruel Weapon II	3% Max Health	6.5s	Coat your blade in cursed bloo
 BLO	14		Active	Drain Life II	24 Mana	6.9s	Siphon lifeblood from a target enemy, stealing 18.0 to 22.0 + 3.5% Max Health.
 BLO	14		Active	Blood Boil II	4% Max Health	7.4s	Boil the blood in your enemies' veins, applying Bleed to all enemies for 16.0 to 20.0 +4.0% of your Max Health over 7 seconds.
 BLO	14		Active	Blood Bolt II	4% Max Health	7.2s	Hurl a lance of crystallized blood at a target enemy, dealing 18.0 to 22.0 + 4.0% of your Max Health in damage.
-BLO	14		Active	Bloodrage II	3% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 4.0 seconds.
+BLO	14		Active	Bloodrage II	3% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 4.0 seconds.
 BLO	14		Passive	Communion II			Your successful weapon attacks grant allies 2.0 health regen per second for 4.0 seconds. This effect does not stack.
-BLO	16		Trait	Sanguine Might			Your attacks deal +1 damage for every 10 health you are missing.
+BLO	16		Trait	Sanguine Might			Each of your weapon strikes deals 1 extra pure damage for every 10 health you are missing.
 BLO	16		Passive	Thirst II			Your defeated enemies sate a primal hunger. Restore 7.0% of Max Health when an enemy is defeated.
 BLO	17		Active	Death Strike II	3% Max Health	5.7s	Strike at an open wound with ruthless precision, dealing 85.0% weapon damage +22.5% for every stack of Bleed on the target.
 BLO	17		Active	Heart Strike II	30 Mana	6.3s	Plunge your weapon at the heart, dealing 85.0% weapon damage and healing for 2.75% of Max Health for every stack of Bleed on the target.
 BLO	19		Active	Blood Pact III	5% Max Health	8.3s	Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 12.0 + 5.0% of your Max Health.
 BLO	20		Active	Blood Strike III	5% Max Health	4.8s	Inflict a deep wound, dealing 85% weapon damage and applying Bleed for 20.0 + 4.5% of the enemy's Max Health over 7 seconds.
 BLO	20		Active	Drain Life III	36 Mana	6.9s	Siphon lifeblood from a target enemy, stealing 28.0 to 32.0 + 4.0% Max Health.
-BLO	21		Active	Bloodrage III	4% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining Weapon Haste for 5.0 seconds.
+BLO	21		Active	Bloodrage III	4% Max Health	7.6s	Enter a bloody frenzy, purging one negative status effect and gaining 100% Weapon Haste for 5.0 seconds.
 BLO	21		Active	Cruel Weapon III	4% Max Health	6.5s	Coat your blade in cursed blood for 6 seconds. Your successful weapon attacks apply Bleed for 3.0% of enemy Max Health over 7 seconds.
 BLO	22		Active	Blood Boil III	5% Max Health	7.4s	Boil the blood in your enemies' veins, applying Bleed to all enemies for 26.0 to 30.0 +5.0% of your Max Health over 7 seconds.
 BLO	22		Active	Blood Bolt III	5% Max Health	7.2s	Hurl a lance of crystallized blood at a target enemy, dealing 26.0 to 30.0 + 5.0% of your Max Health in damage.
@@ -266,47 +266,47 @@ BLO	25	3	Active	Blood Boil IV	6% Max Health	7.4s	Boil the blood in your enemies'
 BLO	25	3	Active	Cruel Weapon IV	5% Max Health	6.5s	Coat your blade in cursed blood for 6 seconds. Your successful weapon attacks apply Bleed for 3.5% of enemy Max Health over 7 seconds.
 BLO	25	4	Active	Blood Bolt IV	6% Max Health	7.2s	Hurl a lance of crystallized blood at a target enemy, dealing 34.0 to 38.0 + 6.0% of your Max Health in damage.
 BLO	25	5	Active	Blood Pact IV	6% Max Health	8.3s	Sacrifice your own vitality to shield your allies, granting all other allies Barrier equal to 16.0 + 6.0% of your Max Health.
-RNG	2		Active	Penetrating Shot	5 Mana	5.6s	Drive an arrow clean through the target, dealing 90.0% weapon damage plus 5 damage and ignoring half of their armor.
-RNG	3		Active	Serpent Shot	6 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 1.0 Poison.
+RNG	2		Active	Penetrating Shot	4 Mana	5.6s	Drive an arrow clean through the target, dealing 90.0% weapon damage plus 5 damage and ignoring half of their armor.
+RNG	3		Active	Serpent Shot	5 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 1.0 Poison.
 RNG	4		Trait	Marksmanship			Your Bow attacks gain 10% hit rate.
-RNG	4		Active	Freezing Shot	7 Mana	5.6s	Fire a frost-tipped arrow, dealing 7.0 to 11.0 damage and freezing the target for 1 second.
-RNG	5		Active	Quick Shot	5 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 85.0% weapon damage.
-RNG	6		Active	Explosive Shot	8 Mana	6.5s	Fire an explosive arrow, dealing 8.0 to 12.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn for 3 seconds.
-RNG	7		Active	Arcane Shot	9 Mana	7.0s	Loose an arcane-tipped arrow, dealing 80.0% weapon damage as arcane damage.
-RNG	8		Active	Piercing Shot	7 Mana	6.0s	Loose a mighty shot at the front line, dealing 85.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
+RNG	4		Active	Freezing Shot	5 Mana	5.6s	Fire a frost-tipped arrow, dealing 7.0 to 11.0 damage and freezing the target for 1 second.
+RNG	5		Active	Quick Shot	4 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 85.0% weapon damage.
+RNG	6		Active	Explosive Shot	6 Mana	6.5s	Fire an explosive arrow, dealing 8.0 to 12.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn for 3 seconds.
+RNG	7		Active	Arcane Shot	7 Mana	7.0s	Loose an arcane-tipped arrow, dealing 80.0% weapon damage as arcane damage.
+RNG	8		Active	Piercing Shot	5 Mana	6.0s	Loose a mighty shot at the front line, dealing 85.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
 RNG	8		Trait	Survivalist			Gain +2 to Foraging skill rolls. Food restores twice as much health and mana.
-RNG	9		Active	Split Shot	9 Mana	6.5s	Split your shot into twin arrows, dealing 85.0% weapon damage to your target and to the enemy beside them.
-RNG	10		Active	Deadly Shot	8 Mana	5.7s	Snipe the most wounded enemy, dealing 85.0% weapon damage to the enemy with the least remaining health.
-RNG	11		Active	Tranquilizing Shot	10 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 10.0 to 14.0 damage and putting the target to Sleep for 2 seconds.
-RNG	11		Active	Quick Draw	8 Mana	7.6s	Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 2.0 seconds.
-RNG	12		Active	Quick Shot II	8 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 100.0% weapon damage.
+RNG	9		Active	Split Shot	7 Mana	6.5s	Split your shot into twin arrows, dealing 85.0% weapon damage to your target and to the enemy beside them.
+RNG	10		Active	Deadly Shot	6 Mana	5.7s	Snipe the most wounded enemy, dealing 85.0% weapon damage to the enemy with the least remaining health.
+RNG	11		Active	Tranquilizing Shot	8 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 10.0 to 14.0 damage and putting the target to Sleep for 2 seconds.
+RNG	11		Active	Quick Draw	6 Mana	7.6s	Nock and loose in one fluid motion, granting yourself 100% All Haste for 2.0 seconds.
+RNG	12		Active	Quick Shot II	6 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 100.0% weapon damage.
 RNG	12		Trait	Focus Fire			Every weapon attack grants 1 Focus (max 10). Each Focus increases your damage by 3%. Taking damage removes half of your Focus.
-RNG	13		Active	Serpent Shot II	15 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 3.0 Poison.
-RNG	13		Active	Penetrating Shot II	12 Mana	5.6s	Drive an arrow clean through the target, dealing 120.0% weapon damage plus 8 damage and ignoring half of their armor.
-RNG	14		Active	Explosive Shot II	17 Mana	6.5s	Fire an explosive arrow, dealing 24.0 to 30.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn II for 3 seconds.
-RNG	14		Active	Freezing Shot II	14 Mana	5.6s	Fire a frost-tipped arrow, dealing 18.0 to 24.0 damage and freezing the target for 2 seconds.
-RNG	15		Active	Arcane Shot II	18 Mana	7.0s	Loose an arcane-tipped arrow, dealing 95.0% weapon damage as arcane damage.
-RNG	16		Active	Deadly Shot II	16 Mana	5.7s	Snipe the most wounded enemy, dealing 100.0% weapon damage to the enemy with the least remaining health.
-RNG	16		Active	Piercing Shot II	16 Mana	6.0s	Loose a mighty shot at the front line, dealing 110.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
-RNG	16		Trait	Deadeye			Your weapon critical hits grant 1.5 seconds of Weapon Haste.
-RNG	17		Active	Tranquilizing Shot II	22 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 24.0 to 30.0 damage and putting the target to Sleep for 3 seconds.
-RNG	17		Active	Quick Draw II	16 Mana	7.6s	Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 3.0 seconds.
-RNG	18		Active	Quick Shot III	14 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 115.0% weapon damage.
-RNG	19		Active	Explosive Shot III	30 Mana	6.5s	Fire an explosive arrow, dealing 40.0 to 46.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn III for 3 seconds.
-RNG	19		Active	Penetrating Shot III	20 Mana	5.6s	Drive an arrow clean through the target, dealing 155.0% weapon damage plus 12 damage and ignoring half of their armor.
-RNG	20		Active	Serpent Shot III	26 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 5.0 Poison.
-RNG	20		Active	Split Shot II	24 Mana	6.5s	Split your shot into twin arrows, dealing 105.0% weapon damage to your target and to the enemy beside them.
-RNG	21		Active	Freezing Shot III	34 Mana	5.6s	Fire a frost-tipped arrow, dealing 36.0 to 42.0 damage and freezing the target for 3 seconds.
-RNG	21		Active	Piercing Shot III	24 Mana	6.0s	Loose a mighty shot at the front line, dealing 135.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
-RNG	22		Active	Arcane Shot III	28 Mana	7.0s	Loose an arcane-tipped arrow, dealing 110.0% weapon damage as arcane damage.
-RNG	23		Active	Deadly Shot III	26 Mana	5.7s	Snipe the most wounded enemy, dealing 115.0% weapon damage to the enemy with the least remaining health.
-RNG	24		Active	Quick Draw III	26 Mana	7.6s	Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 4.0 seconds.
-RNG	25	1	Active	Penetrating Shot IV	30 Mana	5.6s	Drive an arrow clean through the target, dealing 190.0% weapon damage plus 16 damage and ignoring half of their armor.
-RNG	25	1	Active	Tranquilizing Shot III	36 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 42.0 to 48.0 damage and putting the target to Sleep for 4 seconds.
-RNG	25	2	Active	Explosive Shot IV	44 Mana	6.5s	Fire an explosive arrow, dealing 60.0 to 66.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn IV for 3 seconds.
-RNG	25	3	Active	Quick Shot IV	22 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 130.0% weapon damage.
-RNG	25	3	Active	Serpent Shot IV	40 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 7.0 Poison.
-RNG	25	3	Active	Piercing Shot IV	34 Mana	6.0s	Loose a mighty shot at the front line, dealing 160.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
-RNG	25	4	Active	Deadly Shot IV	38 Mana	5.7s	Snipe the most wounded enemy, dealing 130.0% weapon damage to the enemy with the least remaining health.
-RNG	25	4	Active	Quick Draw IV	38 Mana	7.6s	Nock and loose in one fluid motion, granting yourself Ability and Weapon Haste for 5.0 seconds.
-RNG	25	5	Active	Penetrating Shot V	42 Mana	5.6s	Drive an arrow clean through the target, dealing 225.0% weapon damage plus 20 damage and ignoring half of their armor.
+RNG	13		Active	Serpent Shot II	11 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 3.0 Poison.
+RNG	13		Active	Penetrating Shot II	9 Mana	5.6s	Drive an arrow clean through the target, dealing 120.0% weapon damage plus 8 damage and ignoring half of their armor.
+RNG	14		Active	Explosive Shot II	13 Mana	6.5s	Fire an explosive arrow, dealing 24.0 to 30.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn II for 3 seconds.
+RNG	14		Active	Freezing Shot II	11 Mana	5.6s	Fire a frost-tipped arrow, dealing 18.0 to 24.0 damage and freezing the target for 2 seconds.
+RNG	15		Active	Arcane Shot II	14 Mana	7.0s	Loose an arcane-tipped arrow, dealing 95.0% weapon damage as arcane damage.
+RNG	16		Active	Deadly Shot II	12 Mana	5.7s	Snipe the most wounded enemy, dealing 100.0% weapon damage to the enemy with the least remaining health.
+RNG	16		Active	Piercing Shot II	12 Mana	6.0s	Loose a mighty shot at the front line, dealing 110.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
+RNG	16		Trait	Deadeye			Your weapon critical hits grant 100% Weapon Haste for 1.5 seconds.
+RNG	17		Active	Tranquilizing Shot II	17 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 24.0 to 30.0 damage and putting the target to Sleep for 3 seconds.
+RNG	17		Active	Quick Draw II	12 Mana	7.6s	Nock and loose in one fluid motion, granting yourself 100% All Haste for 3.0 seconds.
+RNG	18		Active	Quick Shot III	11 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 115.0% weapon damage.
+RNG	19		Active	Explosive Shot III	23 Mana	6.5s	Fire an explosive arrow, dealing 40.0 to 46.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn III for 3 seconds.
+RNG	19		Active	Penetrating Shot III	15 Mana	5.6s	Drive an arrow clean through the target, dealing 155.0% weapon damage plus 12 damage and ignoring half of their armor.
+RNG	20		Active	Serpent Shot III	20 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 5.0 Poison.
+RNG	20		Active	Split Shot II	18 Mana	6.5s	Split your shot into twin arrows, dealing 105.0% weapon damage to your target and to the enemy beside them.
+RNG	21		Active	Freezing Shot III	26 Mana	5.6s	Fire a frost-tipped arrow, dealing 36.0 to 42.0 damage and freezing the target for 3 seconds.
+RNG	21		Active	Piercing Shot III	18 Mana	6.0s	Loose a mighty shot at the front line, dealing 135.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
+RNG	22		Active	Arcane Shot III	21 Mana	7.0s	Loose an arcane-tipped arrow, dealing 110.0% weapon damage as arcane damage.
+RNG	23		Active	Deadly Shot III	20 Mana	5.7s	Snipe the most wounded enemy, dealing 115.0% weapon damage to the enemy with the least remaining health.
+RNG	24		Active	Quick Draw III	20 Mana	7.6s	Nock and loose in one fluid motion, granting yourself 100% All Haste for 4.0 seconds.
+RNG	25	1	Active	Penetrating Shot IV	23 Mana	5.6s	Drive an arrow clean through the target, dealing 190.0% weapon damage plus 16 damage and ignoring half of their armor.
+RNG	25	1	Active	Tranquilizing Shot III	27 Mana	8.0s	Fire a tranquilizing dart at the back line, dealing 42.0 to 48.0 damage and putting the target to Sleep for 4 seconds.
+RNG	25	2	Active	Explosive Shot IV	33 Mana	6.5s	Fire an explosive arrow, dealing 60.0 to 66.0 damage. If this attack hits, enemies adjacent to your target are struck as well, and all enemies hit suffer Burn IV for 3 seconds.
+RNG	25	3	Active	Quick Shot IV	17 Mana	4.0s	Loose a swift arrow at a random enemy, dealing 130.0% weapon damage.
+RNG	25	3	Active	Serpent Shot IV	30 Mana	5.2s	Fire a poison-tipped arrow, dealing 80.0% weapon damage and applying 7.0 Poison.
+RNG	25	3	Active	Piercing Shot IV	26 Mana	6.0s	Loose a mighty shot at the front line, dealing 160.0% weapon damage. If this attack hits, the enemy directly behind your target also takes a portion of the damage.
+RNG	25	4	Active	Deadly Shot IV	29 Mana	5.7s	Snipe the most wounded enemy, dealing 130.0% weapon damage to the enemy with the least remaining health.
+RNG	25	4	Active	Quick Draw IV	29 Mana	7.6s	Nock and loose in one fluid motion, granting yourself 100% All Haste for 5.0 seconds.
+RNG	25	5	Active	Penetrating Shot V	32 Mana	5.6s	Drive an arrow clean through the target, dealing 225.0% weapon damage plus 20 damage and ignoring half of their armor.
