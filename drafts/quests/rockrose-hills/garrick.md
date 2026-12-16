@@ -73,7 +73,7 @@ A bandits' cave is a strange place for old bronze. If those men had one bar, the
 When you bring them back, Garrick finds they're all the same bronze, and one still has a piece of the old casting in it, with a maker's mark he doesn't know.
 
 !!! warning "Partying? Check everyone has their bars"
-    In a party, not everyone gets an Old Bronze Bar from the same fight, so one of you can finish this questline before your friends. That catches you later, when it's time to enter the Thieves Hideout: if a party member hasn't caught up, you'll be out of sync. The game does warn you, but it doesn't stop you, and the warning is easy to miss. Before you go in, make sure everyone in the party is at the same step.
+    In a party, not everyone gets an Old Bronze Bar from the same fight, so one of you can finish this questline before your friends. That catches you later, when it's time to enter the Thieves' Hideout: if a party member hasn't caught up, you'll be out of sync. The game does warn you, but it doesn't stop you, and the warning is easy to miss. Before you go in, make sure everyone in the party is at the same step.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
@@ -120,16 +120,19 @@ Aldous figures the bronze got out somehow, and somebody carried it up into these
 Garrick spoke with Orrin while you were gone. The only furnace outside town is deep in the **Old Copper Works**, where they smelted their ore before the work moved up to Anvil Top. That mine is worked out, and nobody has dug there in years. Orrin has gone on ahead to see whether somebody has been melting bronze down there.
 
 - **What to do:** Meet Orrin down at the Old Copper Works and find out who has been using the furnace.
-- **Where:** West of town, at the bottom of the hill. Cross the white sand, and the old entrance is in the cliff on the far side.
+- **Where:** West of town, at the bottom of the hill. Cross the white sand, and the **Mine Entrance** is in the cliff on the far side, at <span class="pdx-loc">Rockrose Hills · 25, 54</span>. Inside, Orrin is at <span class="pdx-loc">The Old Copper Works · 61, 60</span>.
+- **Turn in to:** **Orrin**, down in the Old Copper Works.
 - **Rewards:** 100 EXP.
 
-!!! note "Still being mapped"
-    I'm on this one now. The rest will be added once I've finished it.
+Orrin is glad you found your way down. The furnace is still warm, and there are more of those crude bars in the crates nearby. He has two more jobs for you: [Orrin's Picks](orrin.md#orrins-picks) and [Voices Below](orrin.md#voices-below).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
 
     ![The quest card](../../assets/screens/rockrose-hills/garrick/the-old-furnace-1.webp){ loading=lazy }
+    ![The Mine Entrance, Rockrose Hills · 25, 54](../../assets/screens/rockrose-hills/garrick/the-old-furnace-2.webp){ loading=lazy }
+    ![Orrin, The Old Copper Works · 61, 60](../../assets/screens/rockrose-hills/garrick/the-old-furnace-3.webp){ loading=lazy }
+    ![Turn in to Orrin](../../assets/screens/rockrose-hills/garrick/the-old-furnace-4.webp){ loading=lazy }
 
     </div>
 

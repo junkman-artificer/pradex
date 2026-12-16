@@ -508,5 +508,132 @@
   "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.27.25 PM (2).jpeg",
   "out": "rockrose-hills/amos/ask-about-the-river-2.webp",
   "marks": []
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.26 PM.jpeg",
+  "out": "rockrose-hills/garrick/the-old-furnace-2.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     339,
+     796
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.29 PM (2).jpeg",
+  "out": "rockrose-hills/garrick/the-old-furnace-3.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     230,
+     908
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (1).jpeg",
+  "out": "rockrose-hills/garrick/the-old-furnace-4.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (4).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (6).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-2.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     666,
+     575
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM.jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-3.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     339,
+     627
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (2).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-4.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     121,
+     403
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (3).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-5.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     712,
+     690
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (4).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-6.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     418,
+     621
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (6).jpeg",
+  "out": "rockrose-hills/orrin/orrins-picks-7.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     227,
+     705
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (5).jpeg",
+  "out": "rockrose-hills/orrin/voices-below-1.webp",
+  "marks": []
  }
 ]

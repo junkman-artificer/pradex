@@ -1,6 +1,6 @@
 # Rockrose Hills Quests { data-no="03" data-kind="Region" }
 
-<p class="pdx-types"><span class="pdx-tag">5 townsfolk</span><span class="pdx-tag">12 quests</span></p>
+<p class="pdx-types"><span class="pdx-tag">5 townsfolk</span><span class="pdx-tag">14 quests</span></p>
 
 Rockrose Hills is copper country on the road to the Old City. Most of the work is in **Anvil Top**, a mining town on red clay, and in the **Redlode Mines** just west of it. Coming from Westfield, the road south from The Hayloft brings you in past Dougal's camp, north of town, and Amos keeps his goats down in the south hills.
 
@@ -38,7 +38,7 @@ Rockrose Hills is copper country on the road to the Old City. Most of the work i
 
     Foreman of the Redlode Mines. First one down in the morning and last one up at night.
 
-    [:lucide-arrow-right: 1 quest](orrin.md)
+    [:lucide-arrow-right: 3 quests](orrin.md)
 
 -   :lucide-tent-tree:{ .lg .middle } __Amos__
 
@@ -67,8 +67,10 @@ Each person's quests are listed in the order they unlock. A few cross over: Doug
 | Garrick | [More Where That Came From](garrick.md#more-where-that-came-from) | Garrick |
 | Garrick | [The Maker's Mark](garrick.md#the-makers-mark) | **Aldous**, in the Old City |
 | Aldous, in the Old City | [Closed by Order](garrick.md#closed-by-order) | **Garrick** |
-| Garrick | [The Old Furnace](garrick.md#the-old-furnace) | Still being mapped |
+| Garrick | [The Old Furnace](garrick.md#the-old-furnace) | **Orrin**, in the Old Copper Works |
 | Orrin | [Digger's Wages](orrin.md#diggers-wages) | Orrin |
+| Orrin | [Orrin's Picks](orrin.md#orrins-picks) | Still being mapped |
+| Orrin | [Voices Below](orrin.md#voices-below) | Still being mapped |
 | Amos | [Jackals at the Fold](amos.md#jackals-at-the-fold) | Amos |
 | Amos | [Gum from the Rockrose](amos.md#gum-from-the-rockrose) | Amos |
 
@@ -87,6 +89,7 @@ Each person's quests are listed in the order they unlock. A few cross over: Doug
 | Redlode Mines<br><span class="pdx-loc">Rockrose Hills · 23, 42</span> | The mine entrance. Copper veins and Red Clay Seams inside |
 | Bandits' cave<br><span class="pdx-loc">Rockrose Hills · 57, 34</span> | Leads into the Crude Hideout, where Dougal's stolen goods are |
 | Road Posts | The five posts for [Lighting the Way](petra.md#lighting-the-way), on the road toward the Old City: <span class="pdx-loc">Rockrose Hills · 45, 62</span>, <span class="pdx-loc">Rockrose Hills · 39, 67</span>, <span class="pdx-loc">Rockrose Hills · 32, 63</span>, <span class="pdx-loc">Rockrose Hills · 27, 68</span>, and <span class="pdx-loc">Rockrose Hills · 20, 65</span> |
+| Old Copper Works<br><span class="pdx-loc">Rockrose Hills · 25, 54</span> | The old mine, worked out for years. The **Mine Entrance** is in the cliff west of town, across the white sand. The old furnace is inside, and the way down into the **Thieves' Hideout** is in the top left corner, at <span class="pdx-loc">The Old Copper Works · 51, 45</span> |
 | Amos's house<br><span class="pdx-loc">Rockrose Hills · 57, 63</span> | Amos and his goat fold, in the south hills |
 | Rockrose Bushes | By the spring and along the river, south of Amos. Two of them are at <span class="pdx-loc">Rockrose Hills · 65, 68</span> and <span class="pdx-loc">Rockrose Hills · 60, 80</span> |
 
