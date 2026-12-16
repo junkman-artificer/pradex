@@ -1,0 +1,117 @@
+[
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.24 PM (3).jpeg",
+  "out": "old-city/aldous/getting-there-1.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     385,
+     775
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM.jpeg",
+  "out": "old-city/aldous/getting-there-2.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM (4).jpeg",
+  "out": "old-city/aldous/closed-by-order-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (1).jpeg",
+  "out": "old-city/aldous/closed-by-order-2.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (2).jpeg",
+  "out": "old-city/aldous/closed-by-order-3.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM.jpeg",
+  "out": "old-city/sabine/getting-there-1.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     590,
+     590
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (1).jpeg",
+  "out": "old-city/sabine/getting-there-2.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (4).jpeg",
+  "out": "old-city/sabine/sabines-notes-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (6).jpeg",
+  "out": "old-city/sabine/sabines-notes-2.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     378,
+     975
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (7).jpeg",
+  "out": "old-city/sabine/sabines-notes-3.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (9).jpeg",
+  "out": "old-city/sabine/sabines-notes-4.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     630,
+     1023
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (10).jpeg",
+  "out": "old-city/sabine/sabines-notes-5.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.30 PM (6).jpeg",
+  "out": "old-city/sabine/sabines-notes-6.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     263,
+     872
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (3).jpeg",
+  "out": "old-city/sabine/sabines-notes-7.webp",
+  "marks": []
+ }
+]

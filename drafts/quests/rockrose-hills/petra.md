@@ -44,11 +44,10 @@ The best clay comes out of the Redlode, from the red seams between the copper. P
 The king's men used to keep a light burning at every post on the road to the Old City, and nobody has lit them since they left in the spring. Petra has made new lamps and filled them with oil.
 
 - **Objective:** Light the lamps at the posts along the road. **0 / 5**
-- **Where:** Five **Road Posts** along the road south of Anvil Top. Tap one and press **Light**. Two of them are at <span class="pdx-loc">Rockrose Hills · 45, 62</span> and <span class="pdx-loc">Rockrose Hills · 39, 67</span>.
+- **Where:** Five **Road Posts** on the road from Anvil Top toward the Old City. Tap each one and press **Light**. They're at <span class="pdx-loc">Rockrose Hills · 45, 62</span>, <span class="pdx-loc">Rockrose Hills · 39, 67</span>, <span class="pdx-loc">Rockrose Hills · 32, 63</span>, <span class="pdx-loc">Rockrose Hills · 27, 68</span>, and <span class="pdx-loc">Rockrose Hills · 20, 65</span>.
 - **Rewards:** 100 EXP.
 
-!!! note "Still being mapped"
-    I've found two of the five posts so far. The rest will be added once I find them.
+Petra can see the nearest one from her door. A road is easier to walk when it's lit.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
@@ -57,6 +56,10 @@ The king's men used to keep a light burning at every post on the road to the Old
     ![A Road Post, Rockrose Hills · 45, 62](../../assets/screens/rockrose-hills/petra/lighting-the-way-2.webp){ loading=lazy }
     ![Light the post](../../assets/screens/rockrose-hills/petra/lighting-the-way-3.webp){ loading=lazy }
     ![A Road Post, Rockrose Hills · 39, 67](../../assets/screens/rockrose-hills/petra/lighting-the-way-4.webp){ loading=lazy }
+    ![A Road Post, Rockrose Hills · 32, 63](../../assets/screens/rockrose-hills/petra/lighting-the-way-5.webp){ loading=lazy }
+    ![A Road Post, Rockrose Hills · 27, 68](../../assets/screens/rockrose-hills/petra/lighting-the-way-6.webp){ loading=lazy }
+    ![A Road Post, Rockrose Hills · 20, 65](../../assets/screens/rockrose-hills/petra/lighting-the-way-7.webp){ loading=lazy }
+    ![Turn in to Petra](../../assets/screens/rockrose-hills/petra/lighting-the-way-8.webp){ loading=lazy }
 
     </div>
 

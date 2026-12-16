@@ -4,6 +4,55 @@
   "out": "rockrose-hills/dougal/getting-there-1.webp",
   "marks": [
    {
+    "shape": "path",
+    "points": [
+     [
+      790,
+      90
+     ],
+     [
+      830,
+      150
+     ],
+     [
+      815,
+      280
+     ],
+     [
+      790,
+      380
+     ],
+     [
+      765,
+      470
+     ],
+     [
+      740,
+      590
+     ],
+     [
+      690,
+      690
+     ],
+     [
+      630,
+      770
+     ],
+     [
+      590,
+      830
+     ],
+     [
+      500,
+      840
+     ],
+     [
+      425,
+      795
+     ]
+    ]
+   },
+   {
     "shape": "ring",
     "at": [
      409,
@@ -386,6 +435,78 @@
  {
   "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (7).jpeg",
   "out": "rockrose-hills/amos/gum-from-the-rockrose-5.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.23 PM.jpeg",
+  "out": "rockrose-hills/petra/lighting-the-way-5.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     415,
+     569
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.23 PM (1).jpeg",
+  "out": "rockrose-hills/petra/lighting-the-way-6.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     515,
+     866
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.24 PM.jpeg",
+  "out": "rockrose-hills/petra/lighting-the-way-7.webp",
+  "marks": [
+   {
+    "shape": "ring",
+    "at": [
+     324,
+     593
+    ],
+    "r": 55
+   }
+  ]
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (8).jpeg",
+  "out": "rockrose-hills/petra/lighting-the-way-8.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM (1).jpeg",
+  "out": "rockrose-hills/garrick/the-makers-mark-2.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (12).jpeg",
+  "out": "rockrose-hills/garrick/closed-by-order-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.32 PM (2).jpeg",
+  "out": "rockrose-hills/garrick/the-old-furnace-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.27.25 PM (1).jpeg",
+  "out": "rockrose-hills/amos/ask-about-the-river-1.webp",
+  "marks": []
+ },
+ {
+  "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.27.25 PM (2).jpeg",
+  "out": "rockrose-hills/amos/ask-about-the-river-2.webp",
   "marks": []
  }
 ]

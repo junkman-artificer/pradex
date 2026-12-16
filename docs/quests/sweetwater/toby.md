@@ -105,18 +105,18 @@ Toby has packed some water for his friend Sabine, who keeps an apothecary in the
 
 - **Unlocks:** At **level 6**.
 - **You'll receive:** **Parcel for Sabine** to deliver.
-- **Turn in to:** Sabine, at her apothecary in the Old City.
+- **Turn in to:** **Sabine**, at her market stall in the Old City, <span class="pdx-loc">The Old City · 49, 36</span>.
 - **Rewards:** 100 EXP.
 
-!!! note "Still being mapped"
-    The Old City is a long way past Westfield, and we haven't reached Sabine yet. Where to find her will be added once we do.
+Sabine has been looking out for it all week. The well in her yard has been turning foul for months, and so have the others in the city, and she can't make a tincture with water like that.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
 
-        ![Water for Sabine needs level 6](../../assets/screens/sweetwater/toby/water-for-sabine-1.webp){ loading=lazy }
+    ![Water for Sabine needs level 6](../../assets/screens/sweetwater/toby/water-for-sabine-1.webp){ loading=lazy }
     ![Toby, once you reach level 6](../../assets/screens/sweetwater/toby/water-for-sabine-2.webp){ loading=lazy }
     ![The quest card](../../assets/screens/sweetwater/toby/water-for-sabine-3.webp){ loading=lazy }
+    ![Turn in to Sabine](../../assets/screens/sweetwater/toby/water-for-sabine-4.webp){ loading=lazy }
 
     </div>
 

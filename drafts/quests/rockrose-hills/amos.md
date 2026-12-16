@@ -22,7 +22,7 @@ Amos is an old goatherd who has kept his goats in the Rockrose Hills all his lif
 The jackals have come down out of the dry hills this year. They took two kids last week and were at the fold again last night. Amos is too slow to chase them now, and the goats know it. They lie up in the rocks during the day.
 
 - **Objective:** Defeat jackals in the hills. **0 / 6**
-- **Where:** The hills around Amos's fold.
+- **Where:** Anywhere in the hills around Amos's fold. Jackals spawn all over the area, so there's no one spot to camp.
 - **Rewards:** 125 EXP.
 
 ??? example "Screenshots, Season 10"
@@ -42,7 +42,7 @@ Amos sells rockrose gum to the apothecaries in the city, and it's a good part of
 - **Where:** **Rockrose Bushes** south of Amos, by the spring and along the river. Tap one and press **Take**. Two of them are at <span class="pdx-loc">Rockrose Hills · 65, 68</span> and <span class="pdx-loc">Rockrose Hills · 60, 80</span>.
 - **Rewards:** 125 EXP and a **Strange Shard**.
 
-Amos found the shard in a dry stream bed a while ago. He doesn't know what it is, but thinks you may have a use for it. Once both quests are done, you can **Ask about the river**.
+Amos found the shard in a dry stream bed a while ago. He doesn't know what it is, but thinks you may have a use for it.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
@@ -52,5 +52,19 @@ Amos found the shard in a dry stream bed a while ago. He doesn't know what it is
     ![Take the gum](../../assets/screens/rockrose-hills/amos/gum-from-the-rockrose-3.webp){ loading=lazy }
     ![A Rockrose Bush, Rockrose Hills · 60, 80](../../assets/screens/rockrose-hills/amos/gum-from-the-rockrose-4.webp){ loading=lazy }
     ![Turn in to Amos](../../assets/screens/rockrose-hills/amos/gum-from-the-rockrose-5.webp){ loading=lazy }
+
+    </div>
+
+## Ask about the river
+
+Once both quests are done, Amos has one more thing to tell you. It's only a talk, with no quest attached.
+
+Boats have been going down the river at night without a lamp, ever since the summer. Where do they land? Somewhere below the bend, he says, and he's never seen one come back up.
+
+??? example "Screenshots, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![Boats on the river at night](../../assets/screens/rockrose-hills/amos/ask-about-the-river-1.webp){ loading=lazy }
+    ![Somewhere below the bend](../../assets/screens/rockrose-hills/amos/ask-about-the-river-2.webp){ loading=lazy }
 
     </div>

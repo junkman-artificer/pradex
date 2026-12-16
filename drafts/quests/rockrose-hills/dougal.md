@@ -9,10 +9,12 @@ Dougal drives wool down from the Shepherd's Steppes to the Old City. His axle cr
     - **Quests:** 2, one after another. The second is turned in to Garrick, in Anvil Top
     - **Total rewards:** 200 EXP
 
+Coming from Westfield, take the road south from The Hayloft. It runs down past the old wall and right by Dougal's camp, so he's the first person you meet in Rockrose Hills.
+
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>
 
-    ![Dougal's tent, Rockrose Hills · 45, 25](../../assets/screens/rockrose-hills/dougal/getting-there-1.webp){ loading=lazy }
+    ![From The Hayloft, down the road to Dougal's tent](../../assets/screens/rockrose-hills/dougal/getting-there-1.webp){ loading=lazy }
     ![Dougal](../../assets/screens/rockrose-hills/dougal/getting-there-2.webp){ loading=lazy }
 
     </div>
