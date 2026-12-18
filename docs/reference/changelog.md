@@ -2,6 +2,13 @@
 
 A log of what's been added to the guide.
 
+## December 18, 2026
+
+- **[Rockrose Hills](../quests/rockrose-hills/index.md)**: a new quest region with Dougal, Petra, Garrick, Orrin, and Amos, 14 quests in all, from the road posts to the Redlode Mines. It includes a party warning for More Where That Came From, and The Maker's Mark shows the road to the Old City in pictures.
+- **[The Old City](../quests/old-city/index.md)**: a new quest region with Sabine, Aldous, Brother Edmund, and Tavian, 7 quests in all, from the city's wells to the tombs under the Sanctum. The Burrows quests that follow will be added here as they're mapped.
+- **[Toby](../quests/sweetwater/toby.md#water-for-sabine)**: Water for Sabine now links to Sabine's page and gives her market stall's location.
+- **Season 10**: ability text on every class page, [Status Effects](../combat/status-effects.md), and [Stats](../gearing-up/stats.md) now follow the Season 10 changes, including how Haste and Slow add up. The [Mana Calculator](../tools/mana-calculator.md) now counts fights instead of cards.
+
 ## December 11, 2026
 
 - **[Westfield](../quests/westfield/index.md)**: a new quest region with Bess, Silas, and Jem, 7 quests in all, from beetles in the wheat to what's grinding under the old mill. Bess's page shows the road there from Sweetwater in pictures.

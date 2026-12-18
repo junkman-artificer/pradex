@@ -22,6 +22,22 @@ Quests are grouped by region, and then by the person who gives them, so you can 
 
     [:lucide-arrow-right: Westfield quests](westfield/index.md)
 
+-   :lucide-pickaxe:{ .lg .middle } __Rockrose Hills__
+
+    ---
+
+    Copper country on the road to the Old City. Five townsfolk around the mining town of Anvil Top, a bandit hideout, and an old copper works.
+
+    [:lucide-arrow-right: Rockrose Hills quests](rockrose-hills/index.md)
+
+-   :lucide-castle:{ .lg .middle } __The Old City__
+
+    ---
+
+    The walled city on the hill. Four townsfolk, from the Sanctum down to the West Quay, and the sealed tombs underneath.
+
+    [:lucide-arrow-right: Old City quests](old-city/index.md)
+
 </div>
 
 ## How quests work

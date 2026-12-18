@@ -105,7 +105,7 @@ Toby has packed some water for his friend Sabine, who keeps an apothecary in the
 
 - **Unlocks:** At **level 6**.
 - **You'll receive:** **Parcel for Sabine** to deliver.
-- **Turn in to:** **Sabine**, at her market stall in the Old City, <span class="pdx-loc">The Old City · 49, 36</span>.
+- **Turn in to:** **[Sabine](../old-city/sabine.md)**, at her market stall in the Old City, <span class="pdx-loc">The Old City · 49, 36</span>.
 - **Rewards:** 100 EXP.
 
 Sabine has been looking out for it all week. The well in her yard has been turning foul for months, and so have the others in the city, and she can't make a tincture with water like that.

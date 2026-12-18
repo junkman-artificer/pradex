@@ -111,4 +111,4 @@ The phantom leaves behind a **Carved Ring**, a small wooden ring with a name cut
 
     </div>
 
-[:lucide-arrow-right: Next: Classes](../../classes/index.md)
+[:lucide-arrow-right: Next: Rockrose Hills](../rockrose-hills/index.md)

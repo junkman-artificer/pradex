@@ -82,7 +82,7 @@ Each person's quests are listed in the order they unlock. Watch the **Turn in to
 | Toby | [Frogs in the Pond](toby.md#frogs-in-the-pond) | Toby |
 | Toby | [A Balm for the Road](toby.md#a-balm-for-the-road) | Toby |
 | Toby | [Water from a Living Spring](toby.md#water-from-a-living-spring) | Toby |
-| Toby | [Water for Sabine](toby.md#water-for-sabine) | **Sabine**, in the Old City |
+| Toby | [Water for Sabine](toby.md#water-for-sabine) | **[Sabine](../old-city/sabine.md)**, in the Old City |
 | Edith | [Tending the Graves](edith.md#tending-the-graves) | Edith |
 
 </div>

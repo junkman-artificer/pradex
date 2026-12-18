@@ -2083,5 +2083,1324 @@
     "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (2).jpeg",
     "out": "sweetwater/toby/water-for-sabine-4.webp",
     "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.22 PM.jpeg",
+    "out": "rockrose-hills/dougal/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            790,
+            90
+          ],
+          [
+            830,
+            150
+          ],
+          [
+            815,
+            280
+          ],
+          [
+            790,
+            380
+          ],
+          [
+            765,
+            470
+          ],
+          [
+            740,
+            590
+          ],
+          [
+            690,
+            690
+          ],
+          [
+            630,
+            770
+          ],
+          [
+            590,
+            830
+          ],
+          [
+            500,
+            840
+          ],
+          [
+            425,
+            795
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          409,
+          781
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.22 PM (1).jpeg",
+    "out": "rockrose-hills/dougal/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.22 PM (2).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.28 PM (7).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          822,
+          804
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.28 PM (9).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          489,
+          542
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.29 PM (1).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          624,
+          1001
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.29 PM (3).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          379,
+          739
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.29 PM (4).jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          746,
+          634
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.30 PM.jpeg",
+    "out": "rockrose-hills/dougal/stand-and-deliver-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.30 PM (3).jpeg",
+    "out": "rockrose-hills/dougal/strange-metal-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.30 PM (6).jpeg",
+    "out": "rockrose-hills/dougal/strange-metal-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM.jpeg",
+    "out": "rockrose-hills/petra/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          340,
+          907
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (2).jpeg",
+    "out": "rockrose-hills/petra/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (3).jpeg",
+    "out": "rockrose-hills/petra/red-clay-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (2).jpeg",
+    "out": "rockrose-hills/petra/red-clay-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          551,
+          788
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (3).jpeg",
+    "out": "rockrose-hills/petra/red-clay-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (13).jpeg",
+    "out": "rockrose-hills/petra/red-clay-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.25 PM (1).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (4).jpeg",
+    "out": "rockrose-hills/garrick/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          480,
+          712
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (5).jpeg",
+    "out": "rockrose-hills/garrick/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (6).jpeg",
+    "out": "rockrose-hills/garrick/hands-for-the-redlode-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (10).jpeg",
+    "out": "rockrose-hills/garrick/hands-for-the-redlode-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.27 PM (1).jpeg",
+    "out": "rockrose-hills/garrick/the-first-pour-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.27 PM (2).jpeg",
+    "out": "rockrose-hills/garrick/the-first-pour-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          631,
+          792
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.28 PM.jpeg",
+    "out": "rockrose-hills/garrick/the-first-pour-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.28 PM (2).jpeg",
+    "out": "rockrose-hills/garrick/the-first-pour-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.28 PM (4).jpeg",
+    "out": "rockrose-hills/garrick/the-first-pour-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.30 PM (9).jpeg",
+    "out": "rockrose-hills/garrick/more-where-that-came-from-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (8).jpeg",
+    "out": "rockrose-hills/orrin/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          452,
+          625
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.23 PM (9).jpeg",
+    "out": "rockrose-hills/orrin/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM.jpeg",
+    "out": "rockrose-hills/orrin/diggers-wages-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (1).jpeg",
+    "out": "rockrose-hills/orrin/diggers-wages-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (9).jpeg",
+    "out": "rockrose-hills/orrin/diggers-wages-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 6/WhatsApp Image 2026-12-13 at 10.32.24 PM (11).jpeg",
+    "out": "rockrose-hills/orrin/diggers-wages-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.45 PM (1).jpeg",
+    "out": "rockrose-hills/garrick/more-where-that-came-from-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.45 PM (3).jpeg",
+    "out": "rockrose-hills/garrick/more-where-that-came-from-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (1).jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (2).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          523,
+          804
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (3).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (7).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          489,
+          574
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (4).jpeg",
+    "out": "rockrose-hills/amos/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          808,
+          788
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (5).jpeg",
+    "out": "rockrose-hills/amos/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (6).jpeg",
+    "out": "rockrose-hills/amos/jackals-at-the-fold-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.46 PM (10).jpeg",
+    "out": "rockrose-hills/amos/jackals-at-the-fold-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (1).jpeg",
+    "out": "rockrose-hills/amos/gum-from-the-rockrose-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (2).jpeg",
+    "out": "rockrose-hills/amos/gum-from-the-rockrose-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          891,
+          1093
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (3).jpeg",
+    "out": "rockrose-hills/amos/gum-from-the-rockrose-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (4).jpeg",
+    "out": "rockrose-hills/amos/gum-from-the-rockrose-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          477,
+          1010
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 7/WhatsApp Image 2026-12-14 at 2.45.47 PM (7).jpeg",
+    "out": "rockrose-hills/amos/gum-from-the-rockrose-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.23 PM.jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          415,
+          569
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.23 PM (1).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          515,
+          866
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.24 PM.jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-7.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          324,
+          593
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (8).jpeg",
+    "out": "rockrose-hills/petra/lighting-the-way-8.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM (1).jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (12).jpeg",
+    "out": "rockrose-hills/garrick/closed-by-order-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.32 PM (2).jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.27.25 PM (1).jpeg",
+    "out": "rockrose-hills/amos/ask-about-the-river-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.27.25 PM (2).jpeg",
+    "out": "rockrose-hills/amos/ask-about-the-river-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.26 PM.jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          339,
+          796
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.29 PM (2).jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          230,
+          908
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (1).jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (4).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (6).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          666,
+          575
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM.jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          339,
+          627
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (2).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          121,
+          403
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (3).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          712,
+          690
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (4).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          418,
+          621
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.31 PM (6).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-7.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          227,
+          705
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 9/WhatsApp Image 2026-12-16 at 2.00.30 PM (5).jpeg",
+    "out": "rockrose-hills/orrin/voices-below-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.26 PM (4).jpeg",
+    "out": "rockrose-hills/orrin/orrins-picks-8.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.27 PM (4).jpeg",
+    "out": "rockrose-hills/orrin/voices-below-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          575,
+          1038
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.27 PM (5).jpeg",
+    "out": "rockrose-hills/orrin/voices-below-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.28 PM (1).jpeg",
+    "out": "rockrose-hills/orrin/voices-below-4.webp",
+    "marks": []
+  },
+  {
+    "src": "WhatsApp Image 2026-12-18 at 9.52.04 AM.jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-route-1.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1060,
+            330
+          ],
+          [
+            1095,
+            450
+          ],
+          [
+            1080,
+            600
+          ],
+          [
+            1020,
+            720
+          ],
+          [
+            930,
+            810
+          ],
+          [
+            840,
+            920
+          ],
+          [
+            750,
+            1035
+          ],
+          [
+            630,
+            1075
+          ],
+          [
+            500,
+            1065
+          ],
+          [
+            375,
+            990
+          ],
+          [
+            270,
+            840
+          ],
+          [
+            150,
+            760
+          ],
+          [
+            0,
+            745
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "src": "WhatsApp Image 2026-12-18 at 9.52.04 AM (1).jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-route-2.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1148,
+            735
+          ],
+          [
+            960,
+            758
+          ],
+          [
+            840,
+            810
+          ],
+          [
+            750,
+            900
+          ],
+          [
+            660,
+            1035
+          ],
+          [
+            570,
+            1095
+          ],
+          [
+            450,
+            1118
+          ],
+          [
+            300,
+            1110
+          ],
+          [
+            180,
+            1050
+          ],
+          [
+            90,
+            990
+          ],
+          [
+            0,
+            960
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "src": "WhatsApp Image 2026-12-18 at 9.52.04 AM (2).jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-route-3.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1148,
+            940
+          ],
+          [
+            1000,
+            935
+          ],
+          [
+            870,
+            930
+          ],
+          [
+            760,
+            935
+          ],
+          [
+            640,
+            925
+          ],
+          [
+            540,
+            860
+          ],
+          [
+            440,
+            790
+          ],
+          [
+            300,
+            760
+          ],
+          [
+            150,
+            770
+          ],
+          [
+            0,
+            800
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          700,
+          935
+        ],
+        "r": 60,
+        "label": "Entrance to the Old City",
+        "offset": [
+          40,
+          -120
+        ]
+      }
+    ]
+  },
+  {
+    "src": "WhatsApp Image 2026-12-18 at 9.52.04 AM (4).jpeg",
+    "out": "rockrose-hills/garrick/the-makers-mark-route-4.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1148,
+            960
+          ],
+          [
+            1000,
+            930
+          ],
+          [
+            850,
+            895
+          ],
+          [
+            720,
+            865
+          ],
+          [
+            628,
+            845
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          570,
+          830
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.24 PM (3).jpeg",
+    "out": "old-city/aldous/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          385,
+          775
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM.jpeg",
+    "out": "old-city/aldous/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.25 PM (4).jpeg",
+    "out": "old-city/aldous/closed-by-order-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (1).jpeg",
+    "out": "old-city/aldous/closed-by-order-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (2).jpeg",
+    "out": "old-city/aldous/closed-by-order-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM.jpeg",
+    "out": "old-city/sabine/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          590,
+          590
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (1).jpeg",
+    "out": "old-city/sabine/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (4).jpeg",
+    "out": "old-city/sabine/sabines-notes-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (6).jpeg",
+    "out": "old-city/sabine/sabines-notes-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          378,
+          975
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.26 PM (7).jpeg",
+    "out": "old-city/sabine/sabines-notes-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (9).jpeg",
+    "out": "old-city/sabine/sabines-notes-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          630,
+          1023
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.27 PM (10).jpeg",
+    "out": "old-city/sabine/sabines-notes-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.30 PM (6).jpeg",
+    "out": "old-city/sabine/sabines-notes-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          263,
+          872
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 8/WhatsApp Image 2026-12-15 at 5.07.31 PM (3).jpeg",
+    "out": "old-city/sabine/sabines-notes-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.27 PM (8).jpeg",
+    "out": "old-city/edmund/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          475,
+          1296
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.28 PM.jpeg",
+    "out": "old-city/edmund/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.28 PM (5).jpeg",
+    "out": "old-city/edmund/grave-goods-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.28 PM (6).jpeg",
+    "out": "old-city/edmund/grave-goods-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          599,
+          742
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (1).jpeg",
+    "out": "old-city/edmund/grave-goods-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          339,
+          793
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (2).jpeg",
+    "out": "old-city/edmund/grave-goods-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          469,
+          1038
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (3).jpeg",
+    "out": "old-city/edmund/grave-goods-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (4).jpeg",
+    "out": "old-city/edmund/grave-goods-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          554,
+          736
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (5).jpeg",
+    "out": "old-city/edmund/grave-goods-7.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          742,
+          811
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.29 PM (6).jpeg",
+    "out": "old-city/edmund/grave-goods-8.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          596,
+          1038
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.30 PM (4).jpeg",
+    "out": "old-city/edmund/grave-goods-9.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.30 PM (7).jpeg",
+    "out": "old-city/edmund/incense-for-the-dead-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.30 PM (10).jpeg",
+    "out": "old-city/edmund/incense-for-the-dead-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          560,
+          690
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.31 PM (2).jpeg",
+    "out": "old-city/edmund/incense-for-the-dead-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.31 PM (5).jpeg",
+    "out": "old-city/edmund/laid-to-rest-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.31 PM (7).jpeg",
+    "out": "old-city/edmund/laid-to-rest-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          560,
+          681
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.31 PM (8).jpeg",
+    "out": "old-city/edmund/laid-to-rest-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.32 PM (4).jpeg",
+    "out": "old-city/edmund/laid-to-rest-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.33 PM.jpeg",
+    "out": "old-city/sabine/under-the-south-wall-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.33 PM (3).jpeg",
+    "out": "old-city/sabine/under-the-south-wall-2.webp",
+    "marks": []
+  },
+  {
+    "src": "WhatsApp Image 2026-12-18 at 10.13.53 AM.jpeg",
+    "out": "old-city/tavian/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1040,
+            890
+          ],
+          [
+            0,
+            1000
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          1088,
+          877
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.33 PM (1).jpeg",
+    "out": "old-city/tavian/getting-there-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          330,
+          1480
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.35 PM (2).jpeg",
+    "out": "old-city/tavian/getting-there-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          415,
+          690
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.33 PM (2).jpeg",
+    "out": "old-city/tavian/getting-there-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.33 PM (5).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.34 PM (1).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          506,
+          923
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.34 PM (2).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          654,
+          811
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.34 PM (3).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          836,
+          978
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.34 PM (4).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          742,
+          929
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.34 PM (5).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.35 PM (3).jpeg",
+    "out": "old-city/tavian/short-on-the-tally-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 10/WhatsApp Image 2026-12-17 at 9.33.35 PM (10).jpeg",
+    "out": "old-city/tavian/back-to-the-quay-1.webp",
+    "marks": []
   }
 ]

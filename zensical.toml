@@ -36,6 +36,21 @@ nav = [
       { "Silas" = "quests/westfield/silas.md" },
       { "Jem" = "quests/westfield/jem.md" },
     ] },
+    { "Rockrose Hills" = [
+      "quests/rockrose-hills/index.md",
+      { "Dougal" = "quests/rockrose-hills/dougal.md" },
+      { "Petra" = "quests/rockrose-hills/petra.md" },
+      { "Garrick" = "quests/rockrose-hills/garrick.md" },
+      { "Orrin" = "quests/rockrose-hills/orrin.md" },
+      { "Amos" = "quests/rockrose-hills/amos.md" },
+    ] },
+    { "The Old City" = [
+      "quests/old-city/index.md",
+      { "Sabine" = "quests/old-city/sabine.md" },
+      { "Aldous" = "quests/old-city/aldous.md" },
+      { "Brother Edmund" = "quests/old-city/edmund.md" },
+      { "Tavian" = "quests/old-city/tavian.md" },
+    ] },
   ] },
   { "Classes" = [
     "classes/index.md",
