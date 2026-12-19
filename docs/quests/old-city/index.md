@@ -1,8 +1,8 @@
 # Old City Quests { data-no="04" data-kind="Region" }
 
-<p class="pdx-types"><span class="pdx-tag">4 townsfolk</span><span class="pdx-tag">7 quests</span></p>
+<p class="pdx-types"><span class="pdx-tag">6 townsfolk</span><span class="pdx-tag">10 quests</span></p>
 
-The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Light up the hill and the West Quay down by the water. Below it all lie the **Old City Catacombs**, the city's old tombs. Three quests from earlier regions end here: Toby's [Water for Sabine](../sweetwater/toby.md#water-for-sabine), Garrick's [The Maker's Mark](../rockrose-hills/garrick.md#the-makers-mark), and Orrin's [Voices Below](../rockrose-hills/orrin.md#voices-below), which brings you up out of the tombs to Brother Edmund.
+The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Light up the hill, the West Quay down by the water, and the Burrows, the lower city, along the foot of the wall south of the quay. Below it all lie the **Old City Catacombs**, the city's old tombs. Three quests from earlier regions end here: Toby's [Water for Sabine](../sweetwater/toby.md#water-for-sabine), Garrick's [The Maker's Mark](../rockrose-hills/garrick.md#the-makers-mark), and Orrin's [Voices Below](../rockrose-hills/orrin.md#voices-below), which brings you up out of the tombs to Brother Edmund.
 
 ## Who's who
 
@@ -38,7 +38,23 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 
     Harbour master of the West Quay. Every crate that crosses the piers goes into his ledger.
 
-    [:lucide-arrow-right: 1 quest](tavian.md)
+    [:lucide-arrow-right: 2 quests](tavian.md)
+
+-   :lucide-mail:{ .lg .middle } __Nib__
+
+    ---
+
+    A boy of about twelve who runs messages for the Crimson Hand.
+
+    [:lucide-arrow-right: 1 quest](nib.md)
+
+-   :lucide-venetian-mask:{ .lg .middle } __Varro__
+
+    ---
+
+    Runs business for the Crimson Hand from a tower in the middle of the Burrows.
+
+    [:lucide-arrow-right: 1 quest](varro.md)
 
 </div>
 
@@ -55,6 +71,9 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Stone Pedestal | [Laid to Rest](edmund.md#laid-to-rest) | Brother Edmund |
 | Sabine | [Under the South Wall](sabine.md#under-the-south-wall) | **Tavian**, on the West Quay |
 | Tavian | [Short on the Tally](tavian.md#short-on-the-tally) | Tavian |
+| Tavian | [Back to the Quay](tavian.md#back-to-the-quay) | Tavian |
+| Nib | [Sent For](nib.md#sent-for) | **Varro**, in his tower |
+| Varro | [Bad for Business](varro.md#bad-for-business) | Varro |
 
 </div>
 
@@ -76,6 +95,11 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Old City Catacombs | The old tombs under the city. The **Bone Gallery**, the oldest and lowest part, has a **Stone Pedestal** at <span class="pdx-loc">Old City Catacombs · 50, 51</span> |
 | Tavian's house<br><span class="pdx-loc">The West Quay · 26, 48</span> | The harbour master, with the yard crates and the harbour office nearby |
 | Quay Well<br><span class="pdx-loc">The West Quay · 21, 46</span> | The well on the West Quay, a short walk up from the piers |
+| The Lanes | The streets of the Burrows, south of the quay. Stolen cargo ends up here, including the Harbour Crates for [Back to the Quay](tavian.md#back-to-the-quay) |
+| Varro's Tower<br><span class="pdx-loc">The Lanes · 37, 64</span> | The Crimson Hand's tower in the middle of the Burrows. The stairs up are at <span class="pdx-loc">Varro's Tower · 51, 46</span>, and Varro is on Level 2 at <span class="pdx-loc">Varro's Tower Level 2 · 51, 47</span> |
+| The Rust Quarter | East of Varro's Tower across the canal. Malco's breakaway crew, with Rust Quarter Thugs at Level 9 |
+| South Gate Lever<br><span class="pdx-loc">The Old City · 52, 58</span> | Opens the south gate in the city wall, near the Rust Quarter |
+| The sewer grate<br><span class="pdx-loc">The Lanes · 39, 53</span> | The way down into the Old City Sewers. Varro's men let you through once you've finished [Bad for Business](varro.md#bad-for-business) |
 
 </div>
 
@@ -83,6 +107,6 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
     The Sanctum, the Academy, the Brotherhood of Steel, and the Crooked Fiddle each sell skillbooks for their classes, at 1 or 4 silver each.
 
 !!! info "What's next"
-    Tavian's **Back to the Quay** takes you into the Lanes of the Burrows, south of the quay along the foot of the wall. The Burrows are still part of the Old City, and I'll add those quests here soon.
+    Once Varro's men let you through the sewer grate, the next quests are down in the **Old City Sewers**. They're still being mapped, and I'll add them here soon.
 
 [:lucide-arrow-right: Next: Sabine](sabine.md)

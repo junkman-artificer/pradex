@@ -2,6 +2,10 @@
 
 A log of what's been added to the guide.
 
+## December 19, 2026
+
+- **[The Old City](../quests/old-city/index.md)**: into the Burrows. Tavian's [Back to the Quay](../quests/old-city/tavian.md#back-to-the-quay) is written up in full, and there are new pages for [Nib](../quests/old-city/nib.md), the Crimson Hand's messenger boy, and [Varro](../quests/old-city/varro.md), who runs the Hand from his tower. That's 3 more quests, 10 in the Old City so far. The Old City Sewers are next.
+
 ## December 18, 2026
 
 - **[Rockrose Hills](../quests/rockrose-hills/index.md)**: a new quest region with Dougal, Petra, Garrick, Orrin, and Amos, 14 quests in all, from the road posts to the Redlode Mines. It includes a party warning for More Where That Came From, and The Maker's Mark shows the road to the Old City in pictures.

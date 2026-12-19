@@ -50,6 +50,8 @@ nav = [
       { "Aldous" = "quests/old-city/aldous.md" },
       { "Brother Edmund" = "quests/old-city/edmund.md" },
       { "Tavian" = "quests/old-city/tavian.md" },
+      { "Nib" = "quests/old-city/nib.md" },
+      { "Varro" = "quests/old-city/varro.md" },
     ] },
   ] },
   { "Classes" = [

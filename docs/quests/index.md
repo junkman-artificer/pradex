@@ -34,7 +34,7 @@ Quests are grouped by region, and then by the person who gives them, so you can 
 
     ---
 
-    The walled city on the hill. Four townsfolk, from the Sanctum down to the West Quay, and the sealed tombs underneath.
+    The walled city on the hill. Six townsfolk, from the Sanctum down to the Burrows, and the sealed tombs underneath.
 
     [:lucide-arrow-right: Old City quests](old-city/index.md)
 

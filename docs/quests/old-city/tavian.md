@@ -1,14 +1,14 @@
 # Tavian { data-no="04" data-kind="NPC" }
 
-<p class="pdx-types"><span class="pdx-tag">West Quay</span><span class="pdx-tag">1 quest</span></p>
+<p class="pdx-types"><span class="pdx-tag">West Quay</span><span class="pdx-tag">2 quests</span></p>
 
 Tavian is the harbour master of the West Quay. Every crate that crosses the piers goes into his ledger before it goes anywhere else.
 
 !!! info "At a glance"
     - **Where:** His house by the piers, <span class="pdx-loc">The West Quay · 26, 48</span>
-    - **Quests:** 1 here, after you turn in Sabine's [Under the South Wall](sabine.md#under-the-south-wall). His next one, Back to the Quay, leads into the Burrows and will be added soon
-    - **Total rewards:** 125 EXP
-    - **Nearest inn:** The Mooring, next door at <span class="pdx-loc">The West Quay · 25, 45</span>. Setting your Hearth there saves the walk back down for his next quest
+    - **Quests:** 2, one after another, after you turn in Sabine's [Under the South Wall](sabine.md#under-the-south-wall)
+    - **Total rewards:** 250 EXP and 5 silver
+    - **Nearest inn:** The Mooring, next door at <span class="pdx-loc">The West Quay · 25, 45</span>. Setting your Hearth there saves the walk back down from the upper city
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>
@@ -53,13 +53,26 @@ Tavian has three things to talk about. They're talks only, with no quest attache
 
 ## Back to the Quay
 
-Tavian's next quest takes you into the Burrows: take back 4 of the harbour's branded crates from the Lanes, for 125 EXP and 5 silver. The Burrows are still part of the Old City, so it'll be written up here soon.
+Whatever is stolen on this quay goes into the Burrows and gets sold on from there, so this week's crates can't have gone far. Tavian can't ask the watch: Sergeant Rennic keeps the one post below the walls, and he doesn't have the men to send into the lanes. So he's asking you, and the harbour will pay for the work. His crates have the harbour's brand burned into the lid. Bring back the ones you can find, and go carefully. The Hand will be keeping an eye on them.
+
+- **Objective:** Take back the harbour's crates from the Lanes. **0 / 4**
+- **Items to turn in:** Harbour Crate × 4
+- **Where:** Four **Harbour Crates**, stacked with other stolen cargo in the Lanes, at <span class="pdx-loc">The Lanes · 33, 63</span>, <span class="pdx-loc">The Lanes · 32, 57</span>, <span class="pdx-loc">The Lanes · 42, 69</span>, and <span class="pdx-loc">The Lanes · 40, 62</span>. Tap each one and press **Take**.
+- **Rewards:** 125 EXP and 5 silver.
+
+The lids are still nailed down, and the crates go back up the hill on the next cart. The thieves will know by now who carried them out, so mind yourself in the lanes. Somebody already has: a boy named [Nib](nib.md) has been watching you from across the yard.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
 
     ![The quest card](../../assets/screens/old-city/tavian/back-to-the-quay-1.webp){ loading=lazy }
+    ![Harbour Crate, The Lanes · 33, 63](../../assets/screens/old-city/tavian/back-to-the-quay-2.webp){ loading=lazy }
+    ![Harbour Crate, The Lanes · 32, 57](../../assets/screens/old-city/tavian/back-to-the-quay-3.webp){ loading=lazy }
+    ![Take the crate](../../assets/screens/old-city/tavian/back-to-the-quay-4.webp){ loading=lazy }
+    ![Harbour Crate, The Lanes · 42, 69](../../assets/screens/old-city/tavian/back-to-the-quay-5.webp){ loading=lazy }
+    ![Harbour Crate, The Lanes · 40, 62](../../assets/screens/old-city/tavian/back-to-the-quay-6.webp){ loading=lazy }
+    ![Turn in to Tavian](../../assets/screens/old-city/tavian/back-to-the-quay-7.webp){ loading=lazy }
 
     </div>
 
-[:lucide-arrow-right: Next: Classes](../../classes/index.md)
+[:lucide-arrow-right: Next: Nib](nib.md)
