@@ -56,6 +56,10 @@ nav = [
       { "Calypthia" = "quests/old-city/calypthia.md" },
     ] },
   ] },
+  { "Shops" = [
+    "shops/index.md",
+    { "The Old City" = "shops/old-city.md" },
+  ] },
   { "Classes" = [
     "classes/index.md",
     { "Warrior" = "classes/warrior.md" },
@@ -142,7 +146,7 @@ nav = [
 extra_css = [
   "stylesheets/extra.css",
 ]
-extra_javascript = ["javascripts/extra.js", "javascripts/pdx-abilities.js", "javascripts/mana-calc.js"]
+extra_javascript = ["javascripts/extra.js", "javascripts/pdx-abilities.js", "javascripts/mana-calc.js", "javascripts/pdx-locshots.js", "javascripts/pdx-locshot.js"]
 
 [project.theme]
 variant = "classic"

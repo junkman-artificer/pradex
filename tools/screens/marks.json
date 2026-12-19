@@ -3268,29 +3268,33 @@
     "marks": []
   },
   {
-    "src": "WhatsApp Image 2026-12-18 at 10.13.53 AM.jpeg",
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.03 PM (1).jpeg",
     "out": "old-city/tavian/getting-there-1.webp",
     "marks": [
       {
         "shape": "path",
         "points": [
           [
-            1040,
-            890
+            955,
+            695
+          ],
+          [
+            904,
+            762
           ],
           [
             0,
-            1000
+            772
           ]
         ]
       },
       {
         "shape": "ring",
         "at": [
-          1088,
-          877
+          985,
+          664
         ],
-        "r": 50
+        "r": 45
       }
     ]
   },
@@ -3586,7 +3590,16 @@
   {
     "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.10.59 AM (2).jpeg",
     "out": "old-city/varro/bad-for-business-3.webp",
-    "marks": []
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          912,
+          290
+        ],
+        "r": 45
+      }
+    ]
   },
   {
     "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.10.59 AM (3).jpeg",
@@ -4120,5 +4133,103 @@
     "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM.jpeg",
     "out": "old-city/calypthia/shortcut-5.webp",
     "marks": []
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.02 PM (9).jpeg",
+    "out": "old-city/varro/bad-for-business-8.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          606,
+          767
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.27.59 PM.jpeg",
+    "out": "shops/old-city/vesper-crypt.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          354,
+          914
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.00 PM (1).jpeg",
+    "out": "shops/old-city/sanctum.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          674,
+          1422
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.00 PM (5).jpeg",
+    "out": "shops/old-city/academy.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          997,
+          818
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.00 PM (8).jpeg",
+    "out": "shops/old-city/odds-and-ends.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          616,
+          1207
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.01 PM (5).jpeg",
+    "out": "shops/old-city/brotherhood.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          269,
+          618
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 12.28.02 PM (3).jpeg",
+    "out": "shops/old-city/crooked-fiddle.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          469,
+          635
+        ],
+        "r": 50
+      }
+    ]
   }
 ]

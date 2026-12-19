@@ -26,7 +26,7 @@ Varro runs business for the Crimson Hand in the Old City from a tower in the mid
 There's a crew of thugs in the Rust Quarter who were Varro's once. They broke away from the Hand and set up a little guild of their own. He wouldn't mind that, but they're stupid and not very careful. They take what they like, and it's upsetting the nice arrangement he has with the city watch. Their leader is a man named Malco, and Varro wants him dealt with.
 
 - **Objective:** Defeat Malco in the Rust Quarter.
-- **Where:** The **Rust Quarter**, east of Varro's Tower across the canal. **Rust Quarter Thugs** (Level 9) stand in the way, and **Malco** is Level 12.
+- **Where:** The **Rust Quarter**, east of Varro's Tower across the canal. **Rust Quarter Thugs** (Level 9) stand in the way, and **Malco**, Level 12, waits at the top of the quarter, just below the south gate, at <span class="pdx-loc">The Rust Quarter · 51, 61</span>.
 - **Rewards:** 150 EXP. Beating Malco also gives 100 EXP.
 
 Without Malco, the rest of them will scurry into hiding, and before long they'll be back under the Hand. The grate is yours, as Varro promised, and his men there will let you through. Down below, the [Keeper's Logbook](logbook.md) starts the next quest.
@@ -40,6 +40,7 @@ Without Malco, the rest of them will scurry into hiding, and before long they'll
     ![The quest card](../../assets/screens/old-city/varro/bad-for-business-1.webp){ loading=lazy }
     ![Rust Quarter Thug, Level 9](../../assets/screens/old-city/varro/bad-for-business-2.webp){ loading=lazy }
     ![Malco, Level 12](../../assets/screens/old-city/varro/bad-for-business-3.webp){ loading=lazy }
+    ![Malco's spot, The Rust Quarter · 51, 61](../../assets/screens/old-city/varro/bad-for-business-8.webp){ loading=lazy }
     ![Malco beaten](../../assets/screens/old-city/varro/bad-for-business-4.webp){ loading=lazy }
     ![South Gate Lever, The Old City · 52, 58](../../assets/screens/old-city/varro/bad-for-business-5.webp){ loading=lazy }
     ![The south gate swings open](../../assets/screens/old-city/varro/bad-for-business-6.webp){ loading=lazy }

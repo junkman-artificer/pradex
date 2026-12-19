@@ -104,9 +104,10 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | The Lantern Inn<br><span class="pdx-loc">The Old City · 49, 40</span> | Rest Party (30 copper), Stash, Change Class, Mailbox, Use Kitchen, and Set as Hearth |
 | The Mooring<br><span class="pdx-loc">The West Quay · 25, 45</span> | A sailors' inn below the walls, run by Idra. Rest Party (30 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth. Sells Spring Water, Fire Crystals, Firewood, Old City Ale, Artisan Sourdough, and Spiced Rum |
 | Sanctum of the Sacred Light<br><span class="pdx-loc">The Old City · 37, 31</span> | Brother Edmund, a priest. Buy, Sell, and Use Loom. Sells Priest and Monk skillbooks. The Sanctum Fountain is out front at <span class="pdx-loc">The Old City · 38, 33</span> |
+| Vesper Crypt<br><span class="pdx-loc">The Old City · 36, 20</span> | A dimly lit crypt kept by a single aging keeper, the last gathering place for the blood knights. Buy and Sell. Sells Blood Knight skillbooks |
 | Academy of the Golden Flame<br><span class="pdx-loc">The Old City · 52, 28</span> | Buy, Sell, Enchant Equipment, and Disenchant Equipment. Sells Magician skillbooks |
 | Brotherhood of Steel<br><span class="pdx-loc">The Old City · 40, 42</span> | The soldiers' barracks. Buy, Sell, and Craft. Sells Warrior and Ranger skillbooks |
-| Old City Odds & Ends<br><span class="pdx-loc">The Old City · 44, 46</span> | Buy, Sell, and Repair. Copper tools, cooking ingredients, crystals, Flax Fibers, Tin Ore, and food |
+| Old City Odds & Ends<br><span class="pdx-loc">The Old City · 44, 46</span> | Buy, Sell, and Repair. Copper tools, cooking ingredients, crystals, Flax Fibers, and food |
 | The Crooked Fiddle<br><span class="pdx-loc">The Old City · 30, 34</span> | A tavern. Buy and Sell. Food and drinks, plus Thief and Bard skillbooks |
 | Town Well<br><span class="pdx-loc">The Old City · 45, 42</span> | The stone well in the square |
 | The graveyard<br><span class="pdx-loc">The Old City · 39, 22</span> | North of the Sanctum. The **Gate Lever** here opens the graveyard gate, and the **Mausoleum** at <span class="pdx-loc">The Old City · 39, 18</span> is the way down into the Old City Catacombs |
@@ -115,7 +116,7 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Quay Well<br><span class="pdx-loc">The West Quay · 21, 46</span> | The well on the West Quay, a short walk up from the piers |
 | The Lanes | The streets of the Burrows, south of the quay. Stolen cargo ends up here, including the Harbour Crates for [Back to the Quay](tavian.md#back-to-the-quay) |
 | Varro's Tower<br><span class="pdx-loc">The Lanes · 37, 64</span> | The Crimson Hand's tower in the middle of the Burrows. The stairs up are at <span class="pdx-loc">Varro's Tower · 51, 46</span>, and Varro is on Level 2 at <span class="pdx-loc">Varro's Tower Level 2 · 51, 47</span> |
-| The Rust Quarter | East of Varro's Tower across the canal. Malco's breakaway crew, with Rust Quarter Thugs at Level 9 |
+| The Rust Quarter | East of Varro's Tower across the canal. Malco's breakaway crew, with Rust Quarter Thugs at Level 9 and Malco at <span class="pdx-loc">The Rust Quarter · 51, 61</span> |
 | South Gate Lever<br><span class="pdx-loc">The Old City · 52, 58</span> | Opens the south gate in the city wall, near the Rust Quarter |
 | The sewer grate<br><span class="pdx-loc">The Lanes · 39, 53</span> | The way down into the Old City Sewers. Varro's men let you through once you've finished [Bad for Business](varro.md#bad-for-business) |
 | The Old City Sewers | The sluice works under the city. The keeper's office, with the [Keeper's Logbook](logbook.md), is at <span class="pdx-loc">The Old City Sewers · 42, 65</span>, and the stairs down to the Buried Sea are at <span class="pdx-loc">The Old City Sewers · 50, 50</span> |
@@ -126,7 +127,7 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 </div>
 
 !!! tip "Skillbooks"
-    The Sanctum, the Academy, the Brotherhood of Steel, and the Crooked Fiddle each sell skillbooks for their classes, at 1 or 4 silver each.
+    The Sanctum, the Academy, the Brotherhood of Steel, the Crooked Fiddle, and the Vesper Crypt each sell skillbooks for their classes, at 1 or 4 silver each. Each book is stocked one at a time, so it can show as sold out after someone buys it. Every shop's full stock and prices are on [Old City Shops](../../shops/old-city.md).
 
 !!! info "What's next"
     Calypthia's **Heart of the Spring** ends with the **Selbinan Compass**, which unlocks your [support class](../../classes/index.md#subclasses). Visit any inn to choose one. That's every Old City quest found so far.

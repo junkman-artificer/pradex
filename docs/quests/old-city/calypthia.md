@@ -90,4 +90,4 @@ Back in Relic's Rest, the light in the stone steadies as it settles into the hol
 
     </div>
 
-[:lucide-arrow-right: Next: Classes](../../classes/index.md)
+[:lucide-arrow-right: Next: Shops](../../shops/index.md)

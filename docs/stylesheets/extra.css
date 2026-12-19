@@ -886,3 +886,18 @@
   .md-typeset .pdx-gallery { grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .md-typeset .pdx-gallery figure figcaption { font-size: .55rem; }
 }
+
+/* Coordinates with a screenshot: hover or tap to see where the place is */
+.md-typeset .pdx-loc--shot { cursor: pointer; }
+.md-typeset .pdx-loc--shot:hover,
+.md-typeset .pdx-loc--shot:focus-visible,
+.md-typeset .pdx-loc--shot[aria-expanded="true"] { border-color: var(--pdx-screen); background: rgba(126, 224, 143, 0.18); outline: none; }
+.pdx-locshot {
+  position: fixed; z-index: 900; padding: .4rem; border-radius: .6rem;
+  background: var(--pdx-panel, #161a20); border: 1px solid rgba(126, 224, 143, 0.45);
+  box-shadow: 0 .6rem 1.6rem rgba(0, 0, 0, .55); pointer-events: none;
+}
+.pdx-locshot[hidden] { display: none; }
+.pdx-locshot img { display: block; width: 100%; height: auto; border-radius: .4rem; }
+.pdx-locshot__cap { margin-top: .35rem; font-size: .62rem; line-height: 1.35; color: var(--md-default-fg-color--light); }
+.pdx-locshot img { max-height: 62vh; object-fit: contain; }
