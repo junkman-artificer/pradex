@@ -15,7 +15,7 @@ Bess is Pell's mother. She and her husband, Hal, grow wheat and flax on their fa
     ![From the Riverbend Tavern, cross the bridge to the market and take the road west](../../assets/screens/westfield/bess/getting-there-1.webp){ loading=lazy }
     ![Stay on the road. Don't take the small bridge south](../../assets/screens/westfield/bess/getting-there-2.webp){ loading=lazy }
     ![The road leads north to Bess's farm, Westfield · 17, 42](../../assets/screens/westfield/bess/getting-there-3.webp){ loading=lazy }
-    ![Moved on from Sweetwater? Once your Hearth is at The Hayloft, Westfield · 22, 52, start from there](../../assets/screens/westfield/bess/getting-there-4.webp){ loading=lazy }
+    ![Moved on from Sweetwater? Once your Hearth is set, start from The Hayloft, Westfield · 22, 52](../../assets/screens/westfield/bess/getting-there-4.webp){ loading=lazy }
     ![From The Hayloft, cross the bridge north and follow the road to Bess](../../assets/screens/westfield/bess/getting-there-5.webp){ loading=lazy }
 
     </div>

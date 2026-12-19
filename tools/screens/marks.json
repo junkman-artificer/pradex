@@ -4424,5 +4424,52 @@
         "r": 50
       }
     ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.25.54 PM.jpeg",
+    "out": "shops/westfield/hayloft.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          562,
+          794
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.25.54 PM (4).jpeg",
+    "out": "shops/westfield/supply-store.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          708,
+          921
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.30.54 PM.jpeg",
+    "out": "shops/old-city/the-mooring.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          275,
+          1300
+        ],
+        "r": 95,
+        "label": "The Mooring",
+        "offset": [
+          0,
+          -150
+        ]
+      }
+    ]
   }
 ]

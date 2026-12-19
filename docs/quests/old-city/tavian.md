@@ -8,7 +8,7 @@ Tavian is the harbour master of the West Quay. Every crate that crosses the pier
     - **Where:** His house by the piers, <span class="pdx-loc">The West Quay · 26, 48</span>
     - **Quests:** 2, one after another, after you turn in Sabine's [Under the South Wall](sabine.md#under-the-south-wall)
     - **Total rewards:** 250 EXP and 5 silver
-    - **Nearest inn:** The Mooring, next door at <span class="pdx-loc">The West Quay · 25, 45</span>. Setting your Hearth there saves the walk back down from the upper city
+    - **Nearest inn:** The Mooring, next door at <span class="pdx-loc" data-shot="../../../assets/screens/shops/old-city/the-mooring.webp" data-shot-caption="The Mooring, The West Quay · 25, 45">The West Quay · 25, 45</span>. Setting your Hearth there saves the walk back down from the upper city
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>

@@ -58,6 +58,7 @@ nav = [
   ] },
   { "Shops" = [
     "shops/index.md",
+    { "Westfield" = "shops/westfield.md" },
     { "Rockrose Hills" = "shops/rockrose-hills.md" },
     { "The Old City" = "shops/old-city.md" },
   ] },

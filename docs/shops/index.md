@@ -4,6 +4,14 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 
 <div class="grid cards" markdown>
 
+-   :lucide-wheat:{ .lg .middle } __Westfield__
+
+    ---
+
+    The Hayloft, and a general store in Flaxton with cheap skillbooks for every class but the Monk.
+
+    [:lucide-arrow-right: Westfield shops](westfield.md)
+
 -   :lucide-pickaxe:{ .lg .middle } __Rockrose Hills__
 
     ---
@@ -28,4 +36,4 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 !!! tip "Prices"
     100 copper make 1 silver, and 100 silver make 1 gold. See [Economy](../economy/index.md#currency).
 
-[:lucide-arrow-right: Next: Rockrose Hills](rockrose-hills.md)
+[:lucide-arrow-right: Next: Westfield](westfield.md)

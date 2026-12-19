@@ -6,6 +6,7 @@ A log of what's been added to the guide.
 
 - **[Shops](../shops/index.md)**: a new section listing every town's shops and everything they stock, with prices. It starts with [the Old City](../shops/old-city.md): skillbooks for every class from five guild halls, including the Blood Knight's Vesper Crypt, plus Odds & Ends, the Crooked Fiddle, and The Mooring.
 - **[Varro](../quests/old-city/varro.md#bad-for-business)**: Malco's spot is now marked, at the top of the Rust Quarter.
+- **[Westfield shops](../shops/westfield.md)**: The Hayloft and the Westfield Supply Store, whose skillbooks cost half what the Old City's guild halls charge.
 - **[Rockrose Hills shops](../shops/rockrose-hills.md)**: The Copper Kettle and Anvil Top Tools & Tack, with full stock and prices.
 - **[The Old Furnace](../quests/rockrose-hills/garrick.md#the-old-furnace)**: the walk inside the Old Copper Works, from the Mine Entrance to Orrin, is now shown in pictures.
 - **Coordinates**: hover a green coordinate pill on a computer, or tap it on a phone, to see a screenshot of where that place is. It works across the guide wherever there's a picture of the spot.

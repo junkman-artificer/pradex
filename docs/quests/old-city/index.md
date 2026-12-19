@@ -102,7 +102,7 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Place | What's there |
 |---|---|
 | The Lantern Inn<br><span class="pdx-loc">The Old City · 49, 40</span> | Rest Party (30 copper), Stash, Change Class, Mailbox, Use Kitchen, and Set as Hearth |
-| The Mooring<br><span class="pdx-loc">The West Quay · 25, 45</span> | A sailors' inn below the walls, run by Idra. Rest Party (30 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth. Sells Spring Water, Fire Crystals, Firewood, Old City Ale, Artisan Sourdough, and Spiced Rum |
+| The Mooring<br><span class="pdx-loc" data-shot="../../assets/screens/shops/old-city/the-mooring.webp" data-shot-caption="The Mooring, The West Quay · 25, 45">The West Quay · 25, 45</span> | A sailors' inn below the walls, run by Idra. Rest Party (30 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth. Sells Spring Water, Fire Crystals, Firewood, Old City Ale, Artisan Sourdough, and Spiced Rum |
 | Sanctum of the Sacred Light<br><span class="pdx-loc">The Old City · 37, 31</span> | Brother Edmund, a priest. Buy, Sell, and Use Loom. Sells Priest and Monk skillbooks. The Sanctum Fountain is out front at <span class="pdx-loc">The Old City · 38, 33</span> |
 | Vesper Crypt<br><span class="pdx-loc">The Old City · 36, 20</span> | A dimly lit crypt kept by a single aging keeper, the last gathering place for the blood knights. Buy and Sell. Sells Blood Knight skillbooks |
 | Academy of the Golden Flame<br><span class="pdx-loc">The Old City · 52, 28</span> | Buy, Sell, Enchant Equipment, and Disenchant Equipment. Sells Magician skillbooks |

@@ -61,6 +61,7 @@ Each person's quests are listed in the order they unlock. **A Letter Home** is P
 |---|---|
 | Bess's farm<br><span class="pdx-loc">Westfield · 17, 42</span> | Bess, with wheat and flax fields all around, and the Flaxen Rows where you pull flax |
 | The Hayloft<br><span class="pdx-loc">Westfield · 22, 52</span> | The inn in Flaxton, run by Mrs. Berry. Rest Party for 15 copper, plus Stash, Change Class, Buy, Sell, Mailbox, Kitchen, and Set as Hearth. Setting your Hearth here is how you move on from Sweetwater |
+| Westfield Supply Store<br><span class="pdx-loc">Westfield · 24, 54</span> | The general store in Flaxton. Buy, Sell, and Repair Tools. Copper tools, crystals, food, and a skillbook for every class but the Monk. Full stock on [Westfield Shops](../../shops/westfield.md) |
 | Jem's house<br><span class="pdx-loc">Westfield · 26, 64</span> | Jem's farm, south of the hamlet, beside the Old Mill |
 | The Old Granary<br><span class="pdx-loc">Westfield · 30, 70</span> | A two floor building full of rats, for Jem's [Rats in the Granary](jem.md#rats-in-the-granary) |
 | The Old Mill<br><span class="pdx-loc">Westfield · 32, 70</span> | The windmill next to the Old Granary, for Jem's [Tainted Grain](jem.md#tainted-grain) and [The Miller's Vault](jem.md#the-millers-vault) |

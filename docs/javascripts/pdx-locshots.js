@@ -220,6 +220,10 @@ window.PDX_LOCSHOTS = {
 "assets/screens/old-city/tavian/back-to-the-quay-5.webp",
 "Harbour Crate, The Lanes · 42, 69"
 ],
+"the miller's vault · 46, 47": [
+"assets/screens/westfield/jem/the-millers-vault-3.webp",
+"The Whispering Phantom, Level 6, The Miller's Vault · 46, 47"
+],
 "the old city sewers · 38, 36": [
 "assets/screens/old-city/logbook/beneath-the-waters-4.webp",
 "Second Sluice Lever, The Old City Sewers · 38, 36"
@@ -324,6 +328,10 @@ window.PDX_LOCSHOTS = {
 "assets/screens/westfield/jem/rats-in-the-granary-3.webp",
 "Stairs up, The Old Granary · 44, 50"
 ],
+"the old mill · 45, 50": [
+"assets/screens/westfield/jem/the-millers-vault-2.webp",
+"Jem inside the Old Mill, The Old Mill · 45, 50"
+],
 "the old mill · 46, 50": [
 "assets/screens/westfield/jem/the-millers-vault-2.webp",
 "Stairs down to the vault, The Old Mill · 46, 50"
@@ -339,6 +347,10 @@ window.PDX_LOCSHOTS = {
 "the west quay · 21, 46": [
 "assets/screens/old-city/sabine/sabines-notes-6.webp",
 "The Quay Well, The West Quay · 21, 46"
+],
+"the west quay · 25, 45": [
+"../assets/screens/shops/old-city/the-mooring.webp",
+"The Mooring, The West Quay · 25, 45"
 ],
 "the west quay · 25, 51": [
 "assets/screens/old-city/nib/getting-there-1.webp",
@@ -392,6 +404,14 @@ window.PDX_LOCSHOTS = {
 "assets/screens/westfield/bess/getting-there-3.webp",
 "The road leads north to Bess's farm, Westfield · 17, 42"
 ],
+"westfield · 22, 52": [
+"assets/screens/westfield/bess/getting-there-4.webp",
+"Moved on from Sweetwater? Once your Hearth is set, start from The Hayloft, Westfield · 22, 52"
+],
+"westfield · 24, 54": [
+"assets/screens/shops/westfield/supply-store.webp",
+"Westfield Supply Store, Westfield · 24, 54"
+],
 "westfield · 26, 64": [
 "assets/screens/westfield/jem/getting-there-1.webp",
 "From The Hayloft, follow the road south to Jem's house, Westfield · 26, 64"
@@ -399,6 +419,10 @@ window.PDX_LOCSHOTS = {
 "westfield · 30, 70": [
 "assets/screens/westfield/jem/rats-in-the-granary-2.webp",
 "The Old Granary, Westfield · 30, 70"
+],
+"westfield · 32, 70": [
+"assets/screens/westfield/jem/tainted-grain-2.webp",
+"The Old Mill, next to the Old Granary, Westfield · 32, 70"
 ],
 "westfield · 38, 57": [
 "assets/screens/westfield/silas/getting-there-1.webp",

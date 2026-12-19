@@ -1,4 +1,4 @@
-# Rockrose Hills Shops { data-no="02" data-kind="Region" }
+# Rockrose Hills Shops { data-no="03" data-kind="Region" }
 
 <p class="pdx-types"><span class="pdx-tag">2 shops</span><span class="pdx-tag">Anvil Top</span></p>
 

@@ -1,4 +1,4 @@
-# Old City Shops { data-no="01" data-kind="Region" }
+# Old City Shops { data-no="04" data-kind="Region" }
 
 <p class="pdx-types"><span class="pdx-tag">7 shops</span><span class="pdx-tag">Skillbooks for every class</span></p>
 
@@ -149,7 +149,7 @@ A general store beside the East Gate Bazaar. It sells provisions, crystals, and 
 
 ## The Mooring
 
-<span class="pdx-loc">The West Quay · 25, 45</span> · Rest Party (30 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth · Idra
+<span class="pdx-loc" data-shot="../../assets/screens/shops/old-city/the-mooring.webp" data-shot-caption="The Mooring, The West Quay · 25, 45">The West Quay · 25, 45</span> · Rest Party (30 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth · Idra
 
 A sailors' inn below the walls, next door to Tavian's house.
 
