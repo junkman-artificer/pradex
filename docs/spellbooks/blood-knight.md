@@ -2,29 +2,43 @@
 
 Where to get every Blood Knight spellbook, by the level you can learn it. For how drops work, see [Spellbooks](index.md).
 
+## Season 10
+
 <div class="pdx-compact" markdown>
 
 | Level | Ability | Where to get it |
 |---|---|---|
-| 2 | [Blood Strike](https://www.pradotraveler.com/abilities/697){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Vesper Crypt (Eastern Gate) for 1 silver" } |
-| 3 | [Thirst](https://www.pradotraveler.com/abilities/698){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Vesper Crypt (Eastern Gate) for 1 silver" } |
-| 4 | [Cruel Weapon](https://www.pradotraveler.com/abilities/699){ target="_blank" } | Buy at Vesper Crypt (Eastern Gate), 1 silver |
-| 5 | [Blood Pact](https://www.pradotraveler.com/abilities/701){ target="_blank" } | Buy at Westfield Supply Store (Westfield), 2 silver :lucide-store:{ title="Also at Vesper Crypt (Eastern Gate) for 4 silver" } |
-| 5 | [Communion](https://www.pradotraveler.com/abilities/702){ target="_blank" } | Farm in Old Mill Dungeon (Westfield) |
-| 6 | [Heart Strike](https://www.pradotraveler.com/abilities/704){ target="_blank" } | Farm in Old Mill Dungeon (Westfield) |
-| 6 | [Drain Life](https://www.pradotraveler.com/abilities/703){ target="_blank" } | Buy at Vesper Crypt (Eastern Gate), 4 silver |
-| 7 | [Blood Boil](https://www.pradotraveler.com/abilities/705){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 8 | [Blood Bolt](https://www.pradotraveler.com/abilities/706){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 8 | [Bloodrage](https://www.pradotraveler.com/abilities/708){ target="_blank" } | Buy at Gloomguard Armaments (Gloomhaven), 8 silver |
-| 9 | [Death Strike](https://www.pradotraveler.com/abilities/709){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 11 | [Blood Strike II](https://www.pradotraveler.com/abilities/710){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Blood Pact II](https://www.pradotraveler.com/abilities/711){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 13 | [Cruel Weapon II](https://www.pradotraveler.com/abilities/713){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 14 | [Drain Life II](https://www.pradotraveler.com/abilities/718){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [Blood Boil II](https://www.pradotraveler.com/abilities/714){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [Blood Bolt II](https://www.pradotraveler.com/abilities/715){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [Bloodrage II](https://www.pradotraveler.com/abilities/716){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [Communion II](https://www.pradotraveler.com/abilities/717){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
+| 2 | [Blood Strike](https://www.pradotraveler.com/abilities/697){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Vesper Crypt (The Old City) for 1 silver" } |
+| 3 | [Thirst](https://www.pradotraveler.com/abilities/698){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Vesper Crypt (The Old City) for 1 silver" } |
+| 4 | [Cruel Weapon](https://www.pradotraveler.com/abilities/699){ target="_blank" } | Buy at [Vesper Crypt](../shops/old-city.md#vesper-crypt) (The Old City), 1 silver |
+| 5 | [Blood Pact](https://www.pradotraveler.com/abilities/701){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Vesper Crypt (The Old City) for 4 silver" } |
+| 5 | [Communion](https://www.pradotraveler.com/abilities/702){ target="_blank" } | Farm in The Old Mill (Westfield) |
+| 6 | [Heart Strike](https://www.pradotraveler.com/abilities/704){ target="_blank" } | Farm in The Old Mill (Westfield) |
+| 6 | [Drain Life](https://www.pradotraveler.com/abilities/703){ target="_blank" } | Buy at [Vesper Crypt](../shops/old-city.md#vesper-crypt) (The Old City), 4 silver |
+| 7 | [Blood Boil](https://www.pradotraveler.com/abilities/705){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 8 | [Blood Bolt](https://www.pradotraveler.com/abilities/706){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | [Bloodrage](https://www.pradotraveler.com/abilities/708){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Death Strike](https://www.pradotraveler.com/abilities/709){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 11 | [Blood Strike II](https://www.pradotraveler.com/abilities/710){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Blood Pact II](https://www.pradotraveler.com/abilities/711){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Cruel Weapon II](https://www.pradotraveler.com/abilities/713){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 14 | [Drain Life II](https://www.pradotraveler.com/abilities/718){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [Blood Boil II](https://www.pradotraveler.com/abilities/714){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [Blood Bolt II](https://www.pradotraveler.com/abilities/715){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [Bloodrage II](https://www.pradotraveler.com/abilities/716){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [Communion II](https://www.pradotraveler.com/abilities/717){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+
+</div>
+
+## Legacy
+
+!!! warning "Still legacy"
+    Nothing in Season 10 drops these books yet. Season 10 goes as far as the Old City, where level 14 books are already a rare drop, and everything past it is legacy. The sources below are from before Season 10 and will be updated when the new content is released.
+
+<div class="pdx-compact" markdown>
+
+| Level | Ability | Where to get it |
+|---|---|---|
 | 16 | [Thirst II](https://www.pradotraveler.com/abilities/720){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 17 | [Death Strike II](https://www.pradotraveler.com/abilities/721){ target="_blank" } | Farm in Briarstone Keep :lucide-move-right: The Guard Tower (Briarstone Quarry) |
 | 17 | [Heart Strike II](https://www.pradotraveler.com/abilities/722){ target="_blank" } | Buy at Gale's Training Yard (Stormwatch), 30 silver |

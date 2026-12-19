@@ -6,6 +6,7 @@ A log of what's been added to the guide.
 
 - **[Shops](../shops/index.md)**: a new section listing every town's shops and everything they stock, with prices. It starts with [the Old City](../shops/old-city.md): skillbooks for every class from five guild halls, including the Blood Knight's Vesper Crypt, plus Odds & Ends, the Crooked Fiddle, and The Mooring.
 - **[Varro](../quests/old-city/varro.md#bad-for-business)**: Malco's spot is now marked, at the top of the Rust Quarter.
+- **[Spellbooks](../spellbooks/index.md)**: Rebuilt for Season 10. Shop books now point to the Season 10 shops, farmed books up to level 14 point to the Season 10 areas whose monsters match, and level 15 and up sits under Legacy until the new content arrives. The Monk has its own page.
 - **[Sweetwater shops](../shops/sweetwater.md)**: Sweetwater Sundries, the Riverbend Tavern, the Sunflower Apothecary, and the Sunflower Market. Every class's first two skillbooks are 50 copper here.
 - **[Westfield shops](../shops/westfield.md)**: The Hayloft and the Westfield Supply Store, whose skillbooks cost half what the Old City's guild halls charge.
 - **[Rockrose Hills shops](../shops/rockrose-hills.md)**: The Copper Kettle and Anvil Top Tools & Tack, with full stock and prices.

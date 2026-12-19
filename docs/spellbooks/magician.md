@@ -2,23 +2,37 @@
 
 Where to get every Magician spellbook, by the level you can learn it. For how drops work, see [Spellbooks](index.md).
 
+## Season 10
+
 <div class="pdx-compact" markdown>
 
 | Level | Ability | Where to get it |
 |---|---|---|
-| 2 | [Fireball](https://www.pradotraveler.com/abilities/229){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Academy of the Golden Flame (Eastern Gate) for 1 silver" } |
-| 3 | [Firebrand Weapon](https://www.pradotraveler.com/abilities/233){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Academy of the Golden Flame (Eastern Gate) for 1 silver" } |
-| 5 | [Frostbolt](https://www.pradotraveler.com/abilities/236){ target="_blank" } | Buy at Westfield Supply Store (Westfield), 2 silver :lucide-store:{ title="Also at Academy of the Golden Flame (Eastern Gate) for 4 silver" } |
-| 6 | [Mage Armor](https://www.pradotraveler.com/abilities/248){ target="_blank" } | Buy at Academy of the Golden Flame (Eastern Gate), 4 silver |
-| 7 | [Icebrand Weapon](https://www.pradotraveler.com/abilities/242){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 8 | [Arcane Missiles](https://www.pradotraveler.com/abilities/220){ target="_blank" } | Buy at Academy of the Golden Flame (Eastern Gate), 4 silver |
-| 9 | [Lightning Bolt](https://www.pradotraveler.com/abilities/245){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 10 | [Fireball II](https://www.pradotraveler.com/abilities/230){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 11 | [Dragon's Breath](https://www.pradotraveler.com/abilities/226){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Mage Armor II](https://www.pradotraveler.com/abilities/249){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 13 | [Arcane Infusion](https://www.pradotraveler.com/abilities/217){ target="_blank" } | Buy at Gloomguard Armaments (Gloomhaven), 20 silver |
-| 13 | [Blizzard](https://www.pradotraveler.com/abilities/223){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 14 | [Firebrand Weapon II](https://www.pradotraveler.com/abilities/234){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
+| 2 | [Fireball](https://www.pradotraveler.com/abilities/229){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Academy of the Golden Flame (The Old City) for 1 silver" } |
+| 3 | [Firebrand Weapon](https://www.pradotraveler.com/abilities/233){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Academy of the Golden Flame (The Old City) for 1 silver" } |
+| 5 | [Frostbolt](https://www.pradotraveler.com/abilities/236){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Academy of the Golden Flame (The Old City) for 4 silver" } |
+| 6 | [Mage Armor](https://www.pradotraveler.com/abilities/248){ target="_blank" } | Buy at [Academy of the Golden Flame](../shops/old-city.md#academy-of-the-golden-flame) (The Old City), 4 silver |
+| 7 | [Icebrand Weapon](https://www.pradotraveler.com/abilities/242){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 8 | [Arcane Missiles](https://www.pradotraveler.com/abilities/220){ target="_blank" } | Buy at [Academy of the Golden Flame](../shops/old-city.md#academy-of-the-golden-flame) (The Old City), 4 silver |
+| 9 | [Lightning Bolt](https://www.pradotraveler.com/abilities/245){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 10 | [Fireball II](https://www.pradotraveler.com/abilities/230){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Dragon's Breath](https://www.pradotraveler.com/abilities/226){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Mage Armor II](https://www.pradotraveler.com/abilities/249){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Arcane Infusion](https://www.pradotraveler.com/abilities/217){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Blizzard](https://www.pradotraveler.com/abilities/223){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 14 | [Firebrand Weapon II](https://www.pradotraveler.com/abilities/234){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+
+</div>
+
+## Legacy
+
+!!! warning "Still legacy"
+    Nothing in Season 10 drops these books yet. Season 10 goes as far as the Old City, where level 14 books are already a rare drop, and everything past it is legacy. The sources below are from before Season 10 and will be updated when the new content is released.
+
+<div class="pdx-compact" markdown>
+
+| Level | Ability | Where to get it |
+|---|---|---|
 | 15 | [Frostbolt II](https://www.pradotraveler.com/abilities/237){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 15 | [Mirror Image](https://www.pradotraveler.com/abilities/251){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 16 | [Icebrand Weapon II](https://www.pradotraveler.com/abilities/243){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |

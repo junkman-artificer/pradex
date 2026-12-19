@@ -83,6 +83,7 @@ nav = [
     { "Bard" = "spellbooks/bard.md" },
     { "Blood Knight" = "spellbooks/blood-knight.md" },
     { "Ranger" = "spellbooks/ranger.md" },
+    { "Monk" = "spellbooks/monk.md" },
   ] },
   { "Combat" = [
     "combat/index.md",

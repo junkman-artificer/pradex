@@ -2,23 +2,37 @@
 
 Where to get every Priest spellbook, by the level you can learn it. For how drops work, see [Spellbooks](index.md).
 
+## Season 10
+
 <div class="pdx-compact" markdown>
 
 | Level | Ability | Where to get it |
 |---|---|---|
-| 2 | [Penance](https://www.pradotraveler.com/abilities/654){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Sanctum of the Sacred Light (Eastern Gate) for 1 silver" } |
-| 3 | [Holy Weapon](https://www.pradotraveler.com/abilities/655){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Sanctum of the Sacred Light (Eastern Gate) for 1 silver" } |
-| 4 | [Divine Shield](https://www.pradotraveler.com/abilities/656){ target="_blank" } | Buy at Sanctum of the Sacred Light (Eastern Gate), 1 silver |
-| 5 | [Healing Word](https://www.pradotraveler.com/abilities/239){ target="_blank" } | Buy at Westfield Supply Store (Westfield), 2 silver :lucide-store:{ title="Also at Sanctum of the Sacred Light (Eastern Gate) for 4 silver" } |
-| 6 | [Cleanse](https://www.pradotraveler.com/abilities/658){ target="_blank" } | Buy at Sanctum of the Sacred Light (Eastern Gate), 4 silver |
-| 7 | [Holy Armor](https://www.pradotraveler.com/abilities/659){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 8 | [Purge](https://www.pradotraveler.com/abilities/661){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 9 | [Holy Nova](https://www.pradotraveler.com/abilities/662){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 10 | [Penance II](https://www.pradotraveler.com/abilities/663){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 11 | [Prayer of Healing](https://www.pradotraveler.com/abilities/252){ target="_blank" } | Buy at Gloomguard Armaments (Gloomhaven), 20 silver |
-| 12 | [Divine Shield II](https://www.pradotraveler.com/abilities/664){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 13 | [Healing Word II](https://www.pradotraveler.com/abilities/240){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 14 | [Holy Weapon II](https://www.pradotraveler.com/abilities/666){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
+| 2 | [Penance](https://www.pradotraveler.com/abilities/654){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Sanctum of the Sacred Light (The Old City) for 1 silver" } |
+| 3 | [Holy Weapon](https://www.pradotraveler.com/abilities/655){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Sanctum of the Sacred Light (The Old City) for 1 silver" } |
+| 4 | [Divine Shield](https://www.pradotraveler.com/abilities/656){ target="_blank" } | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 1 silver |
+| 5 | [Healing Word](https://www.pradotraveler.com/abilities/239){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Sanctum of the Sacred Light (The Old City) for 4 silver" } |
+| 6 | [Cleanse](https://www.pradotraveler.com/abilities/658){ target="_blank" } | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 4 silver |
+| 7 | [Holy Armor](https://www.pradotraveler.com/abilities/659){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 8 | [Purge](https://www.pradotraveler.com/abilities/661){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Holy Nova](https://www.pradotraveler.com/abilities/662){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 10 | [Penance II](https://www.pradotraveler.com/abilities/663){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Prayer of Healing](https://www.pradotraveler.com/abilities/252){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Divine Shield II](https://www.pradotraveler.com/abilities/664){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Healing Word II](https://www.pradotraveler.com/abilities/240){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 14 | [Holy Weapon II](https://www.pradotraveler.com/abilities/666){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+
+</div>
+
+## Legacy
+
+!!! warning "Still legacy"
+    Nothing in Season 10 drops these books yet. Season 10 goes as far as the Old City, where level 14 books are already a rare drop, and everything past it is legacy. The sources below are from before Season 10 and will be updated when the new content is released.
+
+<div class="pdx-compact" markdown>
+
+| Level | Ability | Where to get it |
+|---|---|---|
 | 16 | [Holy Armor II](https://www.pradotraveler.com/abilities/668){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 17 | [Cleanse II](https://www.pradotraveler.com/abilities/669){ target="_blank" } | Farm in Briarstone Keep :lucide-move-right: The Guard Tower (Briarstone Quarry) |
 | 17 | [Divine Shield III](https://www.pradotraveler.com/abilities/670){ target="_blank" } | Farm in Briarstone Keep :lucide-move-right: The Guard Tower (Briarstone Quarry) |

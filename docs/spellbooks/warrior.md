@@ -2,31 +2,45 @@
 
 Where to get every Warrior spellbook, by the level you can learn it. For how drops work, see [Spellbooks](index.md).
 
+## Season 10
+
 <div class="pdx-compact" markdown>
 
 | Level | Ability | Where to get it |
 |---|---|---|
-| 2 | [Hemorrhage](https://www.pradotraveler.com/abilities/368){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Brotherhood of Steel (Eastern Gate) for 1 silver" } |
-| 2 | [Rage](https://www.pradotraveler.com/abilities/383){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at Brotherhood of Steel (Eastern Gate) for 1 silver" } |
-| 3 | [Crippling Blow](https://www.pradotraveler.com/abilities/362){ target="_blank" } | Buy at Brotherhood of Steel (Eastern Gate), 1 silver |
+| 2 | [Hemorrhage](https://www.pradotraveler.com/abilities/368){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Brotherhood of Steel (The Old City) for 1 silver" } |
+| 2 | [Rage](https://www.pradotraveler.com/abilities/383){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at Brotherhood of Steel (The Old City) for 1 silver" } |
+| 3 | [Crippling Blow](https://www.pradotraveler.com/abilities/362){ target="_blank" } | Buy at [Brotherhood of Steel](../shops/old-city.md#brotherhood-of-steel) (The Old City), 1 silver |
 | 4 | [Thunderclap](https://www.pradotraveler.com/abilities/787){ target="_blank" } | Farm in Whispering Caves (Sweetwater) |
-| 5 | [Dazzling Strike](https://www.pradotraveler.com/abilities/365){ target="_blank" } | Buy at Westfield Supply Store (Westfield), 2 silver :lucide-store:{ title="Also at Brotherhood of Steel (Eastern Gate) for 4 silver" } |
-| 6 | [War Cry](https://www.pradotraveler.com/abilities/392){ target="_blank" } | Buy at Brotherhood of Steel (Eastern Gate), 4 silver |
-| 7 | [Blademail](https://www.pradotraveler.com/abilities/358){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 7 | [Pain Suppression](https://www.pradotraveler.com/abilities/379){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 8 | [Provoke](https://www.pradotraveler.com/abilities/382){ target="_blank" } | Buy at Brotherhood of Steel (Eastern Gate), 4 silver |
-| 9 | [Mighty Strikes](https://www.pradotraveler.com/abilities/375){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 10 | [Hemorrhage II](https://www.pradotraveler.com/abilities/369){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 10 | [Glancing Blows](https://www.pradotraveler.com/abilities/367){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 10 | [Whirlwind](https://www.pradotraveler.com/abilities/395){ target="_blank" } | Buy at Gloomguard Armaments (Gloomhaven), 20 silver |
-| 11 | [Intimidating Shout](https://www.pradotraveler.com/abilities/372){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 11 | [Rage II](https://www.pradotraveler.com/abilities/384){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Crippling Blow II](https://www.pradotraveler.com/abilities/363){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Thunderclap II](https://www.pradotraveler.com/abilities/788){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 13 | [Berserk](https://www.pradotraveler.com/abilities/356){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 13 | [Pain Suppression II](https://www.pradotraveler.com/abilities/380){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 14 | [Overkill](https://www.pradotraveler.com/abilities/377){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [War Cry II](https://www.pradotraveler.com/abilities/393){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
+| 5 | [Dazzling Strike](https://www.pradotraveler.com/abilities/365){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Brotherhood of Steel (The Old City) for 4 silver" } |
+| 6 | [War Cry](https://www.pradotraveler.com/abilities/392){ target="_blank" } | Buy at [Brotherhood of Steel](../shops/old-city.md#brotherhood-of-steel) (The Old City), 4 silver |
+| 7 | [Blademail](https://www.pradotraveler.com/abilities/358){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 7 | [Pain Suppression](https://www.pradotraveler.com/abilities/379){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 8 | [Provoke](https://www.pradotraveler.com/abilities/382){ target="_blank" } | Buy at [Brotherhood of Steel](../shops/old-city.md#brotherhood-of-steel) (The Old City), 4 silver |
+| 9 | [Mighty Strikes](https://www.pradotraveler.com/abilities/375){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 10 | [Hemorrhage II](https://www.pradotraveler.com/abilities/369){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 10 | [Glancing Blows](https://www.pradotraveler.com/abilities/367){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 10 | [Whirlwind](https://www.pradotraveler.com/abilities/395){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Intimidating Shout](https://www.pradotraveler.com/abilities/372){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Rage II](https://www.pradotraveler.com/abilities/384){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Crippling Blow II](https://www.pradotraveler.com/abilities/363){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Thunderclap II](https://www.pradotraveler.com/abilities/788){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Berserk](https://www.pradotraveler.com/abilities/356){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Pain Suppression II](https://www.pradotraveler.com/abilities/380){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 14 | [Overkill](https://www.pradotraveler.com/abilities/377){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [War Cry II](https://www.pradotraveler.com/abilities/393){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+
+</div>
+
+## Legacy
+
+!!! warning "Still legacy"
+    Nothing in Season 10 drops these books yet. Season 10 goes as far as the Old City, where level 14 books are already a rare drop, and everything past it is legacy. The sources below are from before Season 10 and will be updated when the new content is released.
+
+<div class="pdx-compact" markdown>
+
+| Level | Ability | Where to get it |
+|---|---|---|
 | 15 | [Blademail II](https://www.pradotraveler.com/abilities/359){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 15 | [Dazzling Strike II](https://www.pradotraveler.com/abilities/366){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 16 | [Provoke II](https://www.pradotraveler.com/abilities/690){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |

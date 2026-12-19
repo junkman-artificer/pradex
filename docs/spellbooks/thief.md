@@ -2,31 +2,45 @@
 
 Where to get every Thief spellbook, by the level you can learn it. For how drops work, see [Spellbooks](index.md).
 
+## Season 10
+
 <div class="pdx-compact" markdown>
 
 | Level | Ability | Where to get it |
 |---|---|---|
-| 2 | [Deadly Poison](https://www.pradotraveler.com/abilities/316){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at The Crimson Hand (Eastern Gate) for 1 silver" } |
-| 3 | [Venomous Strike](https://www.pradotraveler.com/abilities/353){ target="_blank" } | Buy at Sunflower Market (Sweetwater), 50 copper :lucide-store:{ title="Also at The Crimson Hand (Eastern Gate) for 1 silver" } |
-| 4 | [Poisoned Dagger](https://www.pradotraveler.com/abilities/341){ target="_blank" } | Buy at The Crimson Hand (Eastern Gate), 1 silver |
-| 5 | [Kidney Punch](https://www.pradotraveler.com/abilities/333){ target="_blank" } | Buy at The Crimson Hand (Eastern Gate), 4 silver |
-| 6 | [Explosive Grenade](https://www.pradotraveler.com/abilities/322){ target="_blank" } | Buy at Westfield Supply Store (Westfield), 2 silver :lucide-store:{ title="Also at The Crimson Hand (Eastern Gate) for 4 silver" } |
-| 7 | [Twin Strike](https://www.pradotraveler.com/abilities/352){ target="_blank" } | Farm in Thieves' Hideout (Eastern Gate) |
-| 8 | [Leech](https://www.pradotraveler.com/abilities/336){ target="_blank" } | Buy at The Crimson Hand (Eastern Gate), 4 silver |
-| 9 | [Extraction](https://www.pradotraveler.com/abilities/325){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 9 | [Flash Bomb](https://www.pradotraveler.com/abilities/328){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 9 | [Mutilate](https://www.pradotraveler.com/abilities/784){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate) |
-| 10 | [Marked for Death](https://www.pradotraveler.com/abilities/339){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 10 | [Strangling Gas](https://www.pradotraveler.com/abilities/346){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 11 | [Evasion](https://www.pradotraveler.com/abilities/320){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 11 | [Subduing Strike](https://www.pradotraveler.com/abilities/349){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Shiv](https://www.pradotraveler.com/abilities/344){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Poisoned Dagger II](https://www.pradotraveler.com/abilities/342){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 12 | [Deadly Poison II](https://www.pradotraveler.com/abilities/317){ target="_blank" } | Farm in Sunken Crypts (The Burrows) |
-| 13 | [Flurry](https://www.pradotraveler.com/abilities/330){ target="_blank" } | Buy at Gloomguard Armaments (Gloomhaven), 20 silver |
-| 13 | [Cunning Strike](https://www.pradotraveler.com/abilities/314){ target="_blank" } | Farm in Gloomwood Den (Gloomhaven) |
-| 14 | [Venomous Strike II](https://www.pradotraveler.com/abilities/354){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
-| 14 | [Decoy](https://www.pradotraveler.com/abilities/319){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
+| 2 | [Deadly Poison](https://www.pradotraveler.com/abilities/316){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at The Crooked Fiddle (The Old City) for 1 silver" } |
+| 3 | [Venomous Strike](https://www.pradotraveler.com/abilities/353){ target="_blank" } | Buy at [Sweetwater Sundries](../shops/sweetwater.md#sweetwater-sundries) (Sweetwater), 50 copper :lucide-store:{ title="Also at The Crooked Fiddle (The Old City) for 1 silver" } |
+| 4 | [Poisoned Dagger](https://www.pradotraveler.com/abilities/341){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 1 silver |
+| 5 | [Kidney Punch](https://www.pradotraveler.com/abilities/333){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 4 silver |
+| 6 | [Explosive Grenade](https://www.pradotraveler.com/abilities/322){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at The Crooked Fiddle (The Old City) for 4 silver" } |
+| 7 | [Twin Strike](https://www.pradotraveler.com/abilities/352){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
+| 8 | [Leech](https://www.pradotraveler.com/abilities/336){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 4 silver |
+| 9 | [Extraction](https://www.pradotraveler.com/abilities/325){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Flash Bomb](https://www.pradotraveler.com/abilities/328){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Mutilate](https://www.pradotraveler.com/abilities/784){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 10 | [Marked for Death](https://www.pradotraveler.com/abilities/339){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 10 | [Strangling Gas](https://www.pradotraveler.com/abilities/346){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Evasion](https://www.pradotraveler.com/abilities/320){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 11 | [Subduing Strike](https://www.pradotraveler.com/abilities/349){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Shiv](https://www.pradotraveler.com/abilities/344){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Poisoned Dagger II](https://www.pradotraveler.com/abilities/342){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 12 | [Deadly Poison II](https://www.pradotraveler.com/abilities/317){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Flurry](https://www.pradotraveler.com/abilities/330){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 13 | [Cunning Strike](https://www.pradotraveler.com/abilities/314){ target="_blank" } | Farm in The Buried Sea (The Old City) |
+| 14 | [Venomous Strike II](https://www.pradotraveler.com/abilities/354){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+| 14 | [Decoy](https://www.pradotraveler.com/abilities/319){ target="_blank" } | Rare drop in The Buried Sea (The Old City) |
+
+</div>
+
+## Legacy
+
+!!! warning "Still legacy"
+    Nothing in Season 10 drops these books yet. Season 10 goes as far as the Old City, where level 14 books are already a rare drop, and everything past it is legacy. The sources below are from before Season 10 and will be updated when the new content is released.
+
+<div class="pdx-compact" markdown>
+
+| Level | Ability | Where to get it |
+|---|---|---|
 | 15 | [Explosive Grenade II](https://www.pradotraveler.com/abilities/323){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 15 | [Kidney Punch II](https://www.pradotraveler.com/abilities/334){ target="_blank" } | Farm in Goblin Warrens (Gloomhaven) |
 | 16 | [Leech II](https://www.pradotraveler.com/abilities/337){ target="_blank" } | Buy at Gale's Training Yard (Stormwatch), 30 silver |
