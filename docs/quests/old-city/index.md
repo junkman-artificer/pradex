@@ -1,6 +1,6 @@
 # Old City Quests { data-no="04" data-kind="Region" }
 
-<p class="pdx-types"><span class="pdx-tag">6 townsfolk</span><span class="pdx-tag">10 quests</span></p>
+<p class="pdx-types"><span class="pdx-tag">7 townsfolk</span><span class="pdx-tag">12 quests</span></p>
 
 The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Light up the hill, the West Quay down by the water, and the Burrows, the lower city, along the foot of the wall south of the quay. Below it all lie the **Old City Catacombs**, the city's old tombs. Three quests from earlier regions end here: Toby's [Water for Sabine](../sweetwater/toby.md#water-for-sabine), Garrick's [The Maker's Mark](../rockrose-hills/garrick.md#the-makers-mark), and Orrin's [Voices Below](../rockrose-hills/orrin.md#voices-below), which brings you up out of the tombs to Brother Edmund.
 
@@ -56,6 +56,22 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 
     [:lucide-arrow-right: 1 quest](varro.md)
 
+-   :lucide-book-open:{ .lg .middle } __Keeper's Logbook__
+
+    ---
+
+    The last sluice keeper's logbook, open on the desk in his office in the sewers.
+
+    [:lucide-arrow-right: 1 quest](logbook.md)
+
+-   :lucide-waves:{ .lg .middle } __Calypthia__
+
+    ---
+
+    A nereid bound to the chamber of Relic's Rest, set to guard the sacred relic of the spring.
+
+    [:lucide-arrow-right: 1 quest](calypthia.md)
+
 </div>
 
 ## Quest list
@@ -74,6 +90,8 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Tavian | [Back to the Quay](tavian.md#back-to-the-quay) | Tavian |
 | Nib | [Sent For](nib.md#sent-for) | **Varro**, in his tower |
 | Varro | [Bad for Business](varro.md#bad-for-business) | Varro |
+| Keeper's Logbook | [Beneath the Waters](logbook.md#beneath-the-waters) | **Calypthia**, in Relic's Rest |
+| Calypthia | [Heart of the Spring](calypthia.md#heart-of-the-spring) | Calypthia |
 
 </div>
 
@@ -100,6 +118,10 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | The Rust Quarter | East of Varro's Tower across the canal. Malco's breakaway crew, with Rust Quarter Thugs at Level 9 |
 | South Gate Lever<br><span class="pdx-loc">The Old City · 52, 58</span> | Opens the south gate in the city wall, near the Rust Quarter |
 | The sewer grate<br><span class="pdx-loc">The Lanes · 39, 53</span> | The way down into the Old City Sewers. Varro's men let you through once you've finished [Bad for Business](varro.md#bad-for-business) |
+| The Old City Sewers | The sluice works under the city. The keeper's office, with the [Keeper's Logbook](logbook.md), is at <span class="pdx-loc">The Old City Sewers · 42, 65</span>, and the stairs down to the Buried Sea are at <span class="pdx-loc">The Old City Sewers · 50, 50</span> |
+| The Buried Sea | A flooded cavern below the sewers, with an Unlit Campfire on the shore for Rest and Cook. The cavern to Relic's Rest is at <span class="pdx-loc">The Buried Sea · 48, 34</span>, and a rowboat at <span class="pdx-loc">The Buried Sea · 51, 44</span> crosses to Smuggler's Cove |
+| Relic's Rest | Calypthia's chamber, with the Empty Pedestal at <span class="pdx-loc">Relic's Rest · 50, 48</span> |
+| Tomb of the Fathers | Flooded tombs in the Buried Sea. The Tomb Lever at <span class="pdx-loc">The Buried Sea · 35, 35</span> drains them, and the stairs up at <span class="pdx-loc">The Buried Sea · 35, 22</span> lead into the Old City Catacombs, a shortcut back to the city |
 
 </div>
 
@@ -107,6 +129,6 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
     The Sanctum, the Academy, the Brotherhood of Steel, and the Crooked Fiddle each sell skillbooks for their classes, at 1 or 4 silver each.
 
 !!! info "What's next"
-    Once Varro's men let you through the sewer grate, the next quests are down in the **Old City Sewers**. They're still being mapped, and I'll add them here soon.
+    Calypthia's **Heart of the Spring** ends with the **Selbinan Compass**, which unlocks your [support class](../../classes/index.md#subclasses). Visit any inn to choose one. That's every Old City quest found so far.
 
 [:lucide-arrow-right: Next: Sabine](sabine.md)

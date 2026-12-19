@@ -8,7 +8,8 @@ Varro runs business for the Crimson Hand in the Old City from a tower in the mid
     - **Where:** Upstairs in his tower, <span class="pdx-loc">Varro's Tower Level 2 · 51, 47</span>. The door is in the Lanes, at <span class="pdx-loc">The Lanes · 37, 64</span>
     - **Quests:** 1, after you turn in Nib's [Sent For](nib.md#sent-for). Finishing it gets you through the sewer grate
     - **Total rewards:** 150 EXP, plus 100 EXP from beating Malco
-    - **Also here:** **Boor**, Varro's muscle. He was a butcher in the Burrows before Varro found other work for him, and he still carries the cleaver. He has nothing to discuss
+    - **Also here:** **Boor**, Varro's muscle. He was a butcher in the Burrows before Varro found other work for him, and he still carries the cleaver. He has nothing to discuss in the tower
+    - **Later:** Varro turns up again in Calypthia's [Heart of the Spring](calypthia.md#heart-of-the-spring), on a dock in Rockrose Hills. Boor is a fight there, as **Boor the Butcher**, Level 13
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>
@@ -28,7 +29,7 @@ There's a crew of thugs in the Rust Quarter who were Varro's once. They broke aw
 - **Where:** The **Rust Quarter**, east of Varro's Tower across the canal. **Rust Quarter Thugs** (Level 9) stand in the way, and **Malco** is Level 12.
 - **Rewards:** 150 EXP. Beating Malco also gives 100 EXP.
 
-Without Malco, the rest of them will scurry into hiding, and before long they'll be back under the Hand. The grate is yours, as Varro promised, and his men there will let you through.
+Without Malco, the rest of them will scurry into hiding, and before long they'll be back under the Hand. The grate is yours, as Varro promised, and his men there will let you through. Down below, the [Keeper's Logbook](logbook.md) starts the next quest.
 
 !!! tip "The South Gate Lever"
     Near the Rust Quarter, the **South Gate Lever** at <span class="pdx-loc">The Old City · 52, 58</span> opens the south gate in the city wall. It isn't part of the quest.
@@ -46,4 +47,4 @@ Without Malco, the rest of them will scurry into hiding, and before long they'll
 
     </div>
 
-[:lucide-arrow-right: Next: Classes](../../classes/index.md)
+[:lucide-arrow-right: Next: Keeper's Logbook](logbook.md)

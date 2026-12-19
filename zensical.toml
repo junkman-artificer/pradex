@@ -52,6 +52,8 @@ nav = [
       { "Tavian" = "quests/old-city/tavian.md" },
       { "Nib" = "quests/old-city/nib.md" },
       { "Varro" = "quests/old-city/varro.md" },
+      { "Keeper's Logbook" = "quests/old-city/logbook.md" },
+      { "Calypthia" = "quests/old-city/calypthia.md" },
     ] },
   ] },
   { "Classes" = [

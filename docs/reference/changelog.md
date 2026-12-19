@@ -4,7 +4,8 @@ A log of what's been added to the guide.
 
 ## December 19, 2026
 
-- **[The Old City](../quests/old-city/index.md)**: into the Burrows. Tavian's [Back to the Quay](../quests/old-city/tavian.md#back-to-the-quay) is written up in full, and there are new pages for [Nib](../quests/old-city/nib.md), the Crimson Hand's messenger boy, and [Varro](../quests/old-city/varro.md), who runs the Hand from his tower. That's 3 more quests, 10 in the Old City so far. The Old City Sewers are next.
+- **[The Old City](../quests/old-city/index.md)**: into the Burrows. Tavian's [Back to the Quay](../quests/old-city/tavian.md#back-to-the-quay) is written up in full, and there are new pages for [Nib](../quests/old-city/nib.md), the Crimson Hand's messenger boy, and [Varro](../quests/old-city/varro.md), who runs the Hand from his tower. That's 3 more quests, 10 in the Old City so far.
+- **[The Old City Sewers](../quests/old-city/logbook.md)**: the [Keeper's Logbook](../quests/old-city/logbook.md) and [Calypthia](../quests/old-city/calypthia.md) finish the Old City, down through the sewers and the Buried Sea. Calypthia's Heart of the Spring rewards the **Selbinan Compass**, which unlocks your [support class](../classes/index.md#subclasses), plus a shortcut home through the Tomb of the Fathers.
 
 ## December 18, 2026
 

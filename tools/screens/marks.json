@@ -3612,5 +3612,460 @@
     "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.00 AM (6).jpeg",
     "out": "old-city/varro/boor-1.webp",
     "marks": []
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.00 AM (7).jpeg",
+    "out": "old-city/logbook/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          544,
+          474
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.00 AM (8).jpeg",
+    "out": "old-city/logbook/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.00 AM (9).jpeg",
+    "out": "old-city/logbook/getting-there-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          418,
+          1074
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.01 AM.jpeg",
+    "out": "old-city/logbook/getting-there-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.01 AM (1).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.01 AM (2).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          568,
+          690
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 11/WhatsApp Image 2026-12-19 at 12.11.01 AM (4).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.27 AM.jpeg",
+    "out": "old-city/logbook/beneath-the-waters-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          328,
+          172
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.27 AM (2).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.27 AM (3).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          1014,
+          966
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.27 AM (4).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.28 AM.jpeg",
+    "out": "old-city/logbook/beneath-the-waters-8.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          516,
+          962
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.28 AM (2).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-9.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.28 AM (4).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-10.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          386,
+          680
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.28 AM (7).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-11.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.29 AM (2).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-12.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          1006,
+          364
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.29 AM (3).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-13.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.29 AM (4).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-14.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          546,
+          630
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.29 AM (5).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-15.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.29 AM (6).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-16.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.30 AM (2).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-17.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.30 AM (5).jpeg",
+    "out": "old-city/logbook/beneath-the-waters-18.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM (3).jpeg",
+    "out": "old-city/logbook/buried-sea-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM (4).jpeg",
+    "out": "old-city/logbook/buried-sea-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM (6).jpeg",
+    "out": "old-city/logbook/buried-sea-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM (7).jpeg",
+    "out": "old-city/logbook/buried-sea-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.28 AM (8).jpeg",
+    "out": "old-city/logbook/buried-sea-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.30 AM.jpeg",
+    "out": "old-city/calypthia/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          550,
+          536
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.30 AM (1).jpeg",
+    "out": "old-city/calypthia/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.30 AM (8).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.31 AM (2).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          794,
+          1410
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.31 AM (3).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.31 AM (4).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          1100,
+          656
+        ],
+        "r": 42
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.31 AM (5).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.31 AM (7).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          880,
+          940
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.32 AM.jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.32 AM (4).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-8.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM.jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-9.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM (5).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-10.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM (8).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-11.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          590,
+          766
+        ],
+        "r": 40
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM (11).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-12.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          332,
+          694
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM (12).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-13.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          52,
+          1104
+        ],
+        "r": 42
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.33 AM (13).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-14.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          356,
+          234
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.34 AM (3).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-15.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          564,
+          902
+        ],
+        "r": 40
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.34 AM (5).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-16.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.34 AM (8).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-17.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.34 AM (10).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-18.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM.jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-19.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (1).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-20.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (2).jpeg",
+    "out": "old-city/calypthia/heart-of-the-spring-21.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (3).jpeg",
+    "out": "old-city/calypthia/shortcut-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (4).jpeg",
+    "out": "old-city/calypthia/shortcut-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          710,
+          690
+        ],
+        "r": 45
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (6).jpeg",
+    "out": "old-city/calypthia/shortcut-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.35 AM (7).jpeg",
+    "out": "old-city/calypthia/shortcut-4.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          568,
+          168
+        ],
+        "r": 40
+      }
+    ]
+  },
+  {
+    "src": "Upload 12/WhatsApp Image 2026-12-19 at 2.01.36 AM.jpeg",
+    "out": "old-city/calypthia/shortcut-5.webp",
+    "marks": []
   }
 ]

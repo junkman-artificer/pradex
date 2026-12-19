@@ -92,6 +92,7 @@ Each person's quests are listed in the order they unlock. A few cross over: Doug
 | Old Copper Works<br><span class="pdx-loc">Rockrose Hills · 25, 54</span> | The old mine, worked out for years. The **Mine Entrance** is in the cliff west of town, across the white sand. The old furnace is inside, and the way down into the **Thieves' Hideout** is in the top left corner, at <span class="pdx-loc">The Old Copper Works · 51, 45</span> |
 | Amos's house<br><span class="pdx-loc">Rockrose Hills · 57, 63</span> | Amos and his goat fold, in the south hills |
 | Rockrose Bushes | By the spring and along the river, south of Amos. Two of them are at <span class="pdx-loc">Rockrose Hills · 65, 68</span> and <span class="pdx-loc">Rockrose Hills · 60, 80</span> |
+| Smugglers' cove<br><span class="pdx-loc">Rockrose Hills · 34, 85</span> | A dock on the water where Varro waits in the Old City's [Heart of the Spring](../old-city/calypthia.md#heart-of-the-spring). You reach it by boat from Smuggler's Cove, and the cave at <span class="pdx-loc">Rockrose Hills · 21, 79</span> leads back |
 
 </div>
 
