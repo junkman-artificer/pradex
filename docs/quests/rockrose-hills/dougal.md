@@ -14,7 +14,7 @@ Coming from Westfield, take the road south from The Hayloft. It runs down past t
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>
 
-    ![From The Hayloft, down the road to Dougal's tent](../../assets/screens/rockrose-hills/dougal/getting-there-1.webp){ loading=lazy }
+    ![From The Hayloft, down the road to Dougal's tent, Rockrose Hills · 45, 25](../../assets/screens/rockrose-hills/dougal/getting-there-1.webp){ loading=lazy }
     ![Dougal](../../assets/screens/rockrose-hills/dougal/getting-there-2.webp){ loading=lazy }
 
     </div>
@@ -33,10 +33,10 @@ Nobody would have tried it while the king's men still watched this road, but now
 
     ![The quest card](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-1.webp){ loading=lazy }
     ![The cave, Rockrose Hills · 57, 34](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-2.webp){ loading=lazy }
-    ![Stolen Goods](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-3.webp){ loading=lazy }
-    ![Stolen Goods](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-4.webp){ loading=lazy }
-    ![Stolen Goods](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-5.webp){ loading=lazy }
-    ![Stolen Goods](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-6.webp){ loading=lazy }
+    ![Stolen Goods, Crude Hideout · 49, 35](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-3.webp){ loading=lazy }
+    ![Stolen Goods, Crude Hideout · 54, 46](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-4.webp){ loading=lazy }
+    ![Stolen Goods, Crude Hideout · 38, 39](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-5.webp){ loading=lazy }
+    ![Stolen Goods, Crude Hideout · 41, 36](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-6.webp){ loading=lazy }
     ![Turn in to Dougal](../../assets/screens/rockrose-hills/dougal/stand-and-deliver-7.webp){ loading=lazy }
 
     </div>

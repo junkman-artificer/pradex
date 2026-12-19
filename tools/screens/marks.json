@@ -4231,5 +4231,198 @@
         "r": 50
       }
     ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.00.25 PM (6).jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-route-1.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            974,
+            826
+          ],
+          [
+            925,
+            845
+          ],
+          [
+            700,
+            875
+          ],
+          [
+            475,
+            815
+          ],
+          [
+            250,
+            755
+          ],
+          [
+            25,
+            710
+          ],
+          [
+            -185,
+            695
+          ],
+          [
+            -305,
+            755
+          ],
+          [
+            -395,
+            815
+          ],
+          [
+            -515,
+            845
+          ],
+          [
+            -640,
+            885
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.00.25 PM (7).jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-route-2.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1660,
+            825
+          ],
+          [
+            1435,
+            855
+          ],
+          [
+            1210,
+            795
+          ],
+          [
+            985,
+            735
+          ],
+          [
+            760,
+            690
+          ],
+          [
+            550,
+            675
+          ],
+          [
+            430,
+            735
+          ],
+          [
+            340,
+            795
+          ],
+          [
+            220,
+            825
+          ],
+          [
+            95,
+            865
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.00.26 PM.jpeg",
+    "out": "rockrose-hills/garrick/the-old-furnace-route-3.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            2540,
+            1015
+          ],
+          [
+            2315,
+            1045
+          ],
+          [
+            2090,
+            985
+          ],
+          [
+            1865,
+            925
+          ],
+          [
+            1640,
+            880
+          ],
+          [
+            1430,
+            865
+          ],
+          [
+            1310,
+            925
+          ],
+          [
+            1220,
+            985
+          ],
+          [
+            1100,
+            1015
+          ],
+          [
+            935,
+            1050
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          898,
+          1060
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.00.24 PM (3).jpeg",
+    "out": "shops/rockrose-hills/copper-kettle.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          599,
+          806
+        ],
+        "r": 50
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.00.25 PM.jpeg",
+    "out": "shops/rockrose-hills/tools-and-tack.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          379,
+          928
+        ],
+        "r": 50
+      }
+    ]
   }
 ]

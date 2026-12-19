@@ -83,7 +83,8 @@ Each person's quests are listed in the order they unlock. A few cross over: Doug
 | Place | What's there |
 |---|---|
 | Dougal's camp<br><span class="pdx-loc">Rockrose Hills · 45, 25</span> | Dougal's tent and broken cart, on the road north of town |
-| The Copper Kettle<br><span class="pdx-loc">Anvil Top · 44, 53</span> | The inn in Anvil Top, run by Maren. Rest, Stash, Change Class, Buy, Sell, Mailbox, and Craft. Sells Spring Water, Butter, Fire Crystals, Spiced Nut Mix, Old City Ale, and Artisan Sourdough |
+| The Copper Kettle<br><span class="pdx-loc">Anvil Top · 44, 53</span> | The inn in Anvil Top, run by Maren. Rest Party (20 copper), Stash, Change Class, Buy, Sell, Mailbox, Use Kitchen, and Set as Hearth. Sells Spring Water, Butter, Spiced Nut Mix, Old City Ale, and Artisan Sourdough |
+| Anvil Top Tools & Tack<br><span class="pdx-loc">Anvil Top · 42, 55</span> | The general store on the road through town. Buy, Sell, and Repair Tools. Copper tools, crystals, Flax Fibers, and Copper Ore. Full stock on [Rockrose Hills Shops](../../shops/rockrose-hills.md) |
 | Garrick's forge<br><span class="pdx-loc">Anvil Top · 41, 53</span> | The town forge, for Smithing. Garrick lets you use it once you finish [The First Pour](garrick.md#the-first-pour) |
 | Orrin's post<br><span class="pdx-loc">Rockrose Hills · 30, 46</span> | Orrin, at the top of the mine road |
 | Redlode Mines<br><span class="pdx-loc">Rockrose Hills · 23, 42</span> | The mine entrance. Copper veins and Red Clay Seams inside |

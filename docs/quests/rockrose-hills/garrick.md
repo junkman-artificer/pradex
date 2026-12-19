@@ -138,6 +138,17 @@ Garrick spoke with Orrin while you were gone. The only furnace outside town is d
 
 Orrin is glad you found your way down. The furnace is still warm, and there are more of those crude bars in the crates nearby. He has two more jobs for you: [Orrin's Picks](orrin.md#orrins-picks) and [Voices Below](orrin.md#voices-below).
 
+Inside, it's a long walk west from the Mine Entrance along the tunnel to Orrin, by the old furnace.
+
+??? example "Getting there, Season 10"
+    <div class="pdx-gallery" markdown>
+
+    ![From the Mine Entrance, head west along the tunnel](../../assets/screens/rockrose-hills/garrick/the-old-furnace-route-1.webp){ loading=lazy }
+    ![Keep west](../../assets/screens/rockrose-hills/garrick/the-old-furnace-route-2.webp){ loading=lazy }
+    ![Orrin by the old furnace, The Old Copper Works · 61, 60](../../assets/screens/rockrose-hills/garrick/the-old-furnace-route-3.webp){ loading=lazy }
+
+    </div>
+
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
 

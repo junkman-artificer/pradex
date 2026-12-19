@@ -4,6 +4,14 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 
 <div class="grid cards" markdown>
 
+-   :lucide-pickaxe:{ .lg .middle } __Rockrose Hills__
+
+    ---
+
+    Two shops in Anvil Top: Maren's inn, and a general store with copper tools, crystals, and ore.
+
+    [:lucide-arrow-right: Rockrose Hills shops](rockrose-hills.md)
+
 -   :lucide-castle:{ .lg .middle } __The Old City__
 
     ---
@@ -20,4 +28,4 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 !!! tip "Prices"
     100 copper make 1 silver, and 100 silver make 1 gold. See [Economy](../economy/index.md#currency).
 
-[:lucide-arrow-right: Next: The Old City](old-city.md)
+[:lucide-arrow-right: Next: Rockrose Hills](rockrose-hills.md)

@@ -6,6 +6,8 @@ A log of what's been added to the guide.
 
 - **[Shops](../shops/index.md)**: a new section listing every town's shops and everything they stock, with prices. It starts with [the Old City](../shops/old-city.md): skillbooks for every class from five guild halls, including the Blood Knight's Vesper Crypt, plus Odds & Ends, the Crooked Fiddle, and The Mooring.
 - **[Varro](../quests/old-city/varro.md#bad-for-business)**: Malco's spot is now marked, at the top of the Rust Quarter.
+- **[Rockrose Hills shops](../shops/rockrose-hills.md)**: The Copper Kettle and Anvil Top Tools & Tack, with full stock and prices.
+- **[The Old Furnace](../quests/rockrose-hills/garrick.md#the-old-furnace)**: the walk inside the Old Copper Works, from the Mine Entrance to Orrin, is now shown in pictures.
 - **Coordinates**: hover a green coordinate pill on a computer, or tap it on a phone, to see a screenshot of where that place is. It works across the guide wherever there's a picture of the spot.
 
 - **[The Old City](../quests/old-city/index.md)**: into the Burrows. Tavian's [Back to the Quay](../quests/old-city/tavian.md#back-to-the-quay) is written up in full, and there are new pages for [Nib](../quests/old-city/nib.md), the Crimson Hand's messenger boy, and [Varro](../quests/old-city/varro.md), who runs the Hand from his tower. That's 3 more quests, 10 in the Old City so far.

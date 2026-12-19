@@ -12,6 +12,30 @@ window.PDX_LOCSHOTS = {
 "assets/screens/rockrose-hills/petra/getting-there-1.webp",
 "Petra's stilt house, Anvil Top · 41, 55"
 ],
+"anvil top · 42, 55": [
+"assets/screens/shops/rockrose-hills/tools-and-tack.webp",
+"Anvil Top Tools & Tack, Anvil Top · 42, 55"
+],
+"anvil top · 44, 53": [
+"assets/screens/shops/rockrose-hills/copper-kettle.webp",
+"The Copper Kettle, Anvil Top · 44, 53"
+],
+"crude hideout · 38, 39": [
+"assets/screens/rockrose-hills/dougal/stand-and-deliver-5.webp",
+"Stolen Goods, Crude Hideout · 38, 39"
+],
+"crude hideout · 41, 36": [
+"assets/screens/rockrose-hills/dougal/stand-and-deliver-6.webp",
+"Stolen Goods, Crude Hideout · 41, 36"
+],
+"crude hideout · 49, 35": [
+"assets/screens/rockrose-hills/dougal/stand-and-deliver-3.webp",
+"Stolen Goods, Crude Hideout · 49, 35"
+],
+"crude hideout · 54, 46": [
+"assets/screens/rockrose-hills/dougal/stand-and-deliver-4.webp",
+"Stolen Goods, Crude Hideout · 54, 46"
+],
 "meadowshire · 35, 31": [
 "assets/screens/sweetwater/edith/getting-there-2.webp",
 "Edith's house, Meadowshire · 35, 31"
@@ -123,6 +147,10 @@ window.PDX_LOCSHOTS = {
 "rockrose hills · 39, 67": [
 "assets/screens/rockrose-hills/petra/lighting-the-way-4.webp",
 "A Road Post, Rockrose Hills · 39, 67"
+],
+"rockrose hills · 45, 25": [
+"assets/screens/rockrose-hills/dougal/getting-there-1.webp",
+"From The Hayloft, down the road to Dougal's tent, Rockrose Hills · 45, 25"
 ],
 "rockrose hills · 45, 62": [
 "assets/screens/rockrose-hills/petra/lighting-the-way-2.webp",
@@ -285,8 +313,8 @@ window.PDX_LOCSHOTS = {
 "A Redlode Pick, The Old Copper Works · 61, 46"
 ],
 "the old copper works · 61, 60": [
-"assets/screens/rockrose-hills/garrick/the-old-furnace-3.webp",
-"Orrin, The Old Copper Works · 61, 60"
+"assets/screens/rockrose-hills/garrick/the-old-furnace-route-3.webp",
+"Orrin by the old furnace, The Old Copper Works · 61, 60"
 ],
 "the old granary level 2 · 46, 44": [
 "assets/screens/westfield/jem/rats-in-the-granary-4.webp",
