@@ -99,6 +99,7 @@ Each person's quests are listed in the order they unlock. Watch the **Turn in to
 | The landing<br><span class="pdx-loc">Meadowshire · 45, 51</span> | Sandy riverbank below the tavern, with crabs |
 | Whispering Caves<br><span class="pdx-loc">Meadowshire · 62, 41</span> | Pell waits at the mouth. Earthcaps grow inside, and the far exit leads up to the Living Spring |
 | Sunflower Apothecary<br><span class="pdx-loc">Meadowshire · 48, 34</span> | Toby. Buy, Sell, and Use Laboratory, with an Alchemy Lab next door |
+| Sweetwater Sundries<br><span class="pdx-loc">Meadowshire · 39, 37</span> | The general store at the head of the market. Buy, Sell, and Repair Tools, with every class's first two skillbooks for 50 copper. Full stock on [Sweetwater Shops](../../shops/sweetwater.md) |
 | Edith's house<br><span class="pdx-loc">Meadowshire · 35, 31</span> | Edith, across the river by the old graveyard |
 | Living Spring<br><span class="pdx-loc">Meadowshire · 69, 36</span> | In the hills east of the village, guarded by River Golems |
 

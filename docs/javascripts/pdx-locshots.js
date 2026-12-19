@@ -20,6 +20,14 @@ window.PDX_LOCSHOTS = {
 "assets/screens/shops/rockrose-hills/copper-kettle.webp",
 "The Copper Kettle, Anvil Top · 44, 53"
 ],
+"bram's watchtower level 2 · 50, 52": [
+"assets/screens/sweetwater/bram/a-view-from-the-top-3.webp",
+"Stairs up to the top, Bram's Watchtower Level 2 · 50, 52"
+],
+"bram's watchtower · 46, 48": [
+"assets/screens/sweetwater/bram/a-view-from-the-top-2.webp",
+"Stairs up from the ground floor, Bram's Watchtower · 46, 48"
+],
 "crude hideout · 38, 39": [
 "assets/screens/rockrose-hills/dougal/stand-and-deliver-5.webp",
 "Stolen Goods, Crude Hideout · 38, 39"
@@ -40,6 +48,10 @@ window.PDX_LOCSHOTS = {
 "assets/screens/sweetwater/edith/getting-there-2.webp",
 "Edith's house, Meadowshire · 35, 31"
 ],
+"meadowshire · 39, 37": [
+"assets/screens/shops/sweetwater/sundries.webp",
+"Sweetwater Sundries, Meadowshire · 39, 37"
+],
 "meadowshire · 45, 51": [
 "assets/screens/sweetwater/hilda/casks-at-the-landing-2.webp",
 "A cask on the landing, Meadowshire · 45, 51"
@@ -51,6 +63,10 @@ window.PDX_LOCSHOTS = {
 "meadowshire · 47, 56": [
 "assets/screens/sweetwater/bram/getting-there-2.webp",
 "The watchtower road, Meadowshire · 47, 56"
+],
+"meadowshire · 47, 57": [
+"assets/screens/sweetwater/bram/bram-tent.webp",
+"Bram's tent, Meadowshire · 47, 57"
 ],
 "meadowshire · 48, 34": [
 "assets/screens/sweetwater/toby/getting-there-2.webp",
@@ -349,7 +365,7 @@ window.PDX_LOCSHOTS = {
 "The Quay Well, The West Quay · 21, 46"
 ],
 "the west quay · 25, 45": [
-"../assets/screens/shops/old-city/the-mooring.webp",
+"assets/screens/shops/old-city/the-mooring.webp",
 "The Mooring, The West Quay · 25, 45"
 ],
 "the west quay · 25, 51": [
@@ -431,6 +447,10 @@ window.PDX_LOCSHOTS = {
 "westfield · 41, 59": [
 "assets/screens/westfield/silas/the-tanners-trade-3.webp",
 "The Tanning Rack, Westfield · 41, 59"
+],
+"whispering caves · 49, 50": [
+"assets/screens/sweetwater/pell/earthcaps-in-the-dark-2.webp",
+"An earthcap patch inside the cave, Whispering Caves · 49, 50"
 ],
 "whispering caves · 50, 34": [
 "assets/screens/sweetwater/toby/water-from-a-living-spring-3.webp",

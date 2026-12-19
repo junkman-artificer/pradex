@@ -34,7 +34,7 @@ It's dark in the cave, there are bats, and Pell is fairly sure he saw a big spid
     <div class="pdx-gallery" markdown>
 
     ![The quest card](../../assets/screens/sweetwater/pell/earthcaps-in-the-dark-1.webp){ loading=lazy }
-    ![An earthcap patch inside the cave](../../assets/screens/sweetwater/pell/earthcaps-in-the-dark-2.webp){ loading=lazy }
+    ![An earthcap patch inside the cave, Whispering Caves · 49, 50](../../assets/screens/sweetwater/pell/earthcaps-in-the-dark-2.webp){ loading=lazy }
     ![Turn in to Hilda](../../assets/screens/sweetwater/pell/earthcaps-in-the-dark-3.webp){ loading=lazy }
 
     </div>

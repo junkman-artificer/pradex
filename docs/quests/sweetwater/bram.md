@@ -5,7 +5,7 @@
 Bram is a retired adventurer who keeps the old watchtower on the Sweetwater road. He takes one look at your clothes and decides you need outfitting, and his first quest is where you pick up your first class Manual.
 
 !!! info "At a glance"
-    - **Where:** His tent beside the watchtower, <span class="pdx-loc">Meadowshire · 47, 57</span>
+    - **Where:** His tent beside the watchtower, <span class="pdx-loc" data-shot="../../../assets/screens/sweetwater/bram/bram-tent.webp" data-shot-caption="Bram's tent, Meadowshire · 47, 57">Meadowshire · 47, 57</span>
     - **Quests:** 2, one after another
     - **Total rewards:** 150 EXP, a Simple Cotton Shirt and Trousers, and a class Manual of your choice
 
@@ -81,8 +81,8 @@ Once you're at the top, a banner tells you the quest is ready. Tap the tower to 
     <div class="pdx-gallery" markdown>
 
     ![The quest card](../../assets/screens/sweetwater/bram/a-view-from-the-top-1.webp){ loading=lazy }
-    ![Stairs up from the ground floor](../../assets/screens/sweetwater/bram/a-view-from-the-top-2.webp){ loading=lazy }
-    ![Stairs up to the top](../../assets/screens/sweetwater/bram/a-view-from-the-top-3.webp){ loading=lazy }
+    ![Stairs up from the ground floor, Bram's Watchtower · 46, 48](../../assets/screens/sweetwater/bram/a-view-from-the-top-2.webp){ loading=lazy }
+    ![Stairs up to the top, Bram's Watchtower Level 2 · 50, 52](../../assets/screens/sweetwater/bram/a-view-from-the-top-3.webp){ loading=lazy }
     ![The view from the top](../../assets/screens/sweetwater/bram/a-view-from-the-top-4.webp){ loading=lazy }
     ![Turn in to Bram](../../assets/screens/sweetwater/bram/a-view-from-the-top-5.webp){ loading=lazy }
 

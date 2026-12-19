@@ -4,6 +4,14 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 
 <div class="grid cards" markdown>
 
+-   :lucide-sun:{ .lg .middle } __Sweetwater__
+
+    ---
+
+    The Riverbend Tavern, an apothecary, a player market, and every class's first two skillbooks for 50 copper each.
+
+    [:lucide-arrow-right: Sweetwater shops](sweetwater.md)
+
 -   :lucide-wheat:{ .lg .middle } __Westfield__
 
     ---
@@ -36,4 +44,4 @@ Every town's shops, and everything they stock. Each town page lists its shops in
 !!! tip "Prices"
     100 copper make 1 silver, and 100 silver make 1 gold. See [Economy](../economy/index.md#currency).
 
-[:lucide-arrow-right: Next: Westfield](westfield.md)
+[:lucide-arrow-right: Next: Sweetwater](sweetwater.md)

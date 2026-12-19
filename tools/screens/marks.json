@@ -4471,5 +4471,61 @@
         ]
       }
     ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.37.21 PM (1).jpeg",
+    "out": "shops/sweetwater/sundries.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          736,
+          572
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.37.23 PM.jpeg",
+    "out": "shops/sweetwater/riverbend-tavern.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          676,
+          1060
+        ],
+        "r": 75
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.37.23 PM (4).jpeg",
+    "out": "shops/sweetwater/apothecary.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          736,
+          262
+        ],
+        "r": 55
+      }
+    ]
+  },
+  {
+    "src": "Upload 13/WhatsApp Image 2026-12-19 at 1.37.24 PM.jpeg",
+    "out": "sweetwater/bram/bram-tent.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          636,
+          980
+        ],
+        "r": 55
+      }
+    ]
   }
 ]
