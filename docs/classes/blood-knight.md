@@ -123,13 +123,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 In a party, the Blood Knight brings a bit of everything: real damage from their Bleeds, the staying power to hold the front line, and some support on top. **Vampiric Aura** gives the whole party Weapon Lifesteal without taking up an ability slot. If you have room, **Communion** gives allies Health Regen whenever you land a weapon hit, and **Blood Pact** trades some of your health for Barrier on everyone else. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
 **Warrior** is a great fit, for **Iron Will**, which turns your Strength into extra Health Regen, plus **Shield Bearer** and plenty of raw Strength. **Thief** is impressive too: Dual Wield gives you a second weapon, and **Focus Target** keeps you on one enemy until it drops, so **Thirst** kicks in sooner.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Blood Knight unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Blood Knight unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Blood Knight unlocks by level 12"
     | Level | Name | Type | What it does |

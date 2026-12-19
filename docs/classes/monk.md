@@ -72,11 +72,11 @@ Much of the Monk's defense comes from Barrier. **Inner Fire** turns every point 
     | 25 | Closed Fist V | Active | Strike an enemy with your main-hand weapon, dealing 120% weapon damage plus 25 damage. You gain 1 Chi. |
 
 !!! note "Still being written"
-    Nobody on Pradex has played the Monk yet. Priorities, starter notes, uniques, and the best subclasses will be added once we have.
+    Nobody on Pradex has played the Monk yet. Priorities, starter notes, uniques, and the best support classes will be added once we have.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Monk unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Monk unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Monk unlocks by level 12"
     | Level | Name | Type | What it does |

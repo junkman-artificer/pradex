@@ -15,7 +15,7 @@ The logbook of the last keeper of the Old City's sluices. It lies open on the de
 
     ![The sewer grate, The Lanes · 39, 53](../../assets/screens/old-city/logbook/getting-there-1.webp){ loading=lazy }
     ![The Old City Sewers](../../assets/screens/old-city/logbook/getting-there-2.webp){ loading=lazy }
-    ![Keeper's Logbook, The Old City Sewers · 42, 65](../../assets/screens/old-city/logbook/getting-there-3.webp){ loading=lazy }
+    ![From the stairs to the Keeper's Logbook, The Old City Sewers · 42, 65](../../assets/screens/old-city/logbook/getting-there-3.webp){ loading=lazy }
     ![The Keeper's Logbook](../../assets/screens/old-city/logbook/getting-there-4.webp){ loading=lazy }
 
     </div>

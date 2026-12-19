@@ -39,7 +39,7 @@ Provoke forces enemies to attack the Warrior, and Dancer's Bagatelle raises ever
 Sorcerer's Lament lowers the enemy's magic resistance, Wizard's Minuet raises every ally's spellpower, and Moonlight Rhapsody makes their spells cheaper. The Magician hits harder and gets more spells out of the same mana. A Priest's Holy Nova and Penance get the same boost.
 
 !!! tip "Bigger groups, bigger value"
-    Enemies scale with your party, so a group of 3 or 4 faces more monsters at once. Anything that hits the whole enemy side, like Blizzard or Explosive Shot, gets stronger as your group grows. The exception is a pure damage dealer with **Focus Target**, the Thief's level 8 trait, which any class can pick up through a Thief subclass. It locks onto one enemy at a time and thins out a crowd faster than spreading damage around.
+    Enemies scale with your party, so a group of 3 or 4 faces more monsters at once. Anything that hits the whole enemy side, like Blizzard or Explosive Shot, gets stronger as your group grows. The exception is a pure damage dealer with **Focus Target**, the Thief's level 8 trait, which any class can pick up through a Thief support class. It locks onto one enemy at a time and thins out a crowd faster than spreading damage around.
 
 Coordinated groups can also split up crafting professions and pass each other the materials they find, so everyone levels their specialty faster.
 

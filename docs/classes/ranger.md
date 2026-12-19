@@ -136,13 +136,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 In a party, the Ranger deals steady damage from the back line, where it's easier to keep your Focus. Your arrows can reach enemies the front line can't, finish off whoever's closest to dying, or freeze and put dangerous targets to sleep before they act. Pick the shots that cover what your party is missing. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
 **Thief** is the obvious choice, for **Focus Target**, which keeps every shot on one enemy until it drops, plus Dexterity. After that, **Magician** or **Bard** for the Mana Regen: **Manafont** turns your Intellect into Mana Regen, and **Harmony** turns your Performance into Mana Regen for the whole party. **Warrior** can be nice later on once you've stacked Evasion, since **Counter** gives you a free main-hand attack every time you dodge. If you're playing solo and skipping Thief, which would give you **Leech** for healing, **Blood Knight** is a strong pick too, since **Blood Tap** and **Thirst** keep you going without a healer.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Ranger unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Ranger unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Ranger unlocks by level 12"
     | Level | Name | Type | What it does |

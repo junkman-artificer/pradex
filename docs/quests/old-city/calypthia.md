@@ -47,7 +47,7 @@ Varro has been busy since you last spoke. He has a buyer for the relic and a shi
 Back in Relic's Rest, the light in the stone steadies as it settles into the hollow, and the candles around the chamber take flame. Calypthia didn't think you'd bring it back. The water is clearing already. She takes a small brass compass from a hollow in the wall: the founders of your city left it in her keeping when the stone was set here. It has never pointed north, and they said it shows a traveler a second road.
 
 !!! info "Support classes"
-    The **Selbinan Compass** unlocks your support class, a second class alongside your main one. Visit any inn to choose it. It works the same way subclasses always have; see [Subclasses](../../classes/index.md#subclasses).
+    The **Selbinan Compass** unlocks your support class, a second class alongside your main one. Visit any inn to choose it. See [Support classes](../../classes/index.md#subclasses) for how it works.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

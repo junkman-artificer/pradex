@@ -144,13 +144,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 In a party, the Thief's job is damage, plain and simple. Most Thieves fill every ability slot with their own damage and let **Focus Target** lock onto one enemy at a time, taking the biggest threats out of the fight fast. If your party ever needs a little control, **Marked for Death**, **Flash Bomb**, and **Kidney Punch** are there, but they're the exception rather than the rule. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
 **Warrior**, for **Counter**, the level 12 trait that gives you a free main-hand attack every time you dodge. Most Thieves go this route. **Blood Knight**, for **Blood Tap** and **Vampiric Aura**, which cover your healing so you can skip Leech. **Ranger** is worth a look too, for a bow build or for **Focus Fire**, their level 12 trait, which builds up to 30% more damage as long as you avoid getting hit.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Thief unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Thief unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Thief unlocks by level 12"
     | Level | Name | Type | What it does |

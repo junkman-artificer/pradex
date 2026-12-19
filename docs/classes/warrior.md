@@ -151,13 +151,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 Warriors anchor the front line. **Provoke** pulls enemies off your squishier allies, **Intimidating Shout** cuts the damage the whole enemy side deals, and **War Cry** boosts the weapon damage of everyone in the party. Ability slots are limited, so you'll usually bring one of these alongside your damage abilities, picked to cover what the rest of the party is missing. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
 **Blood Knight**, for **Blood Tap**, which is incredibly strong. If you run a two-hander, you also get free Cleave, and **Vampiric Aura** adds healing that doesn't take up an ability slot. **Thief**, for a more aggressive build: dual wielding brings extra affixes and more attacks, so Rage stacks up much faster.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Warrior unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Warrior unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Warrior unlocks by level 12"
     | Level | Name | Type | What it does |

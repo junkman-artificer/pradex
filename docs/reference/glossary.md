@@ -113,11 +113,11 @@ Socketed
 Spellbook
 :   An item that teaches your class a new ability, or a higher rank of one. See [Spellbooks](../spellbooks/index.md).
 
-Subclass
-:   A second class you can bring along once unlocked, capped at half your main class's level. See [Classes](../classes/index.md#subclasses).
-
 Suffix
 :   One of the two affix types. See [Stats](../gearing-up/stats.md).
+
+Support class
+:   A second class you can bring along once unlocked, capped at half your main class's level. Called a subclass before Season 10. See [Classes](../classes/index.md#subclasses).
 
 Trading Post
 :   Where players buy and sell with each other. Not available to Lone Wolves. See [Economy](../economy/index.md#trading-post).

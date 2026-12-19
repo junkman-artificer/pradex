@@ -122,13 +122,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 In a party, the Priest keeps everyone standing. **Holy Nova** and **Prayer of Healing** top up the whole group at once, and **Divine Shield** soaks hits before they land on your front line. **Cleanse** and **Purge** handle status effects on both sides: Cleanse strips a debuff off an ally, and Purge strips a dangerous buff off an enemy. **Mercy** adds Health Regen for everyone without taking up an ability slot, so even a damage-focused Priest makes the party sturdier. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
 **Magician** is the standout, for **Manafont**, which turns all that Intellect into extra Mana Regen so your heals keep flowing. Beyond that, almost every other class has a case, depending on what flavor of healer you want to be.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Priest unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Priest unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Priest unlocks by level 12"
     | Level | Name | Type | What it does |

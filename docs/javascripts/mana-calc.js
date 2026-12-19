@@ -195,7 +195,7 @@
     var you = el("fieldset", { class: "pdx-calc__box" }, [el("legend", { text: "You" })]);
     var row1 = el("div", { class: "pdx-calc__row" }, [
       select("Class", "mc-cls", CLASSES, "MAG"), select("Level", "mc-lvl", levels(25), "25"),
-      select("Subclass", "mc-sub", [["", "None"]].concat(CLASSES), ""), select("Subclass level", "mc-sublvl", levels(12), "12")
+      select("Support class", "mc-sub", [["", "None"]].concat(CLASSES), ""), select("Support class level", "mc-sublvl", levels(12), "12")
     ]);
     var abilityBox = el("div", { class: "pdx-calc__slots", id: "mc-abilities" });
     you.appendChild(row1);
@@ -205,7 +205,7 @@
     var stats = el("fieldset", { class: "pdx-calc__box" }, [el("legend", { text: "Your character screen" }),
       el("div", { class: "pdx-calc__row" }, [
         field("Max Mana", "mc-max", 200, "Your full mana pool"), field("Mana Regen", "mc-regen", 10, "Per 5 seconds"),
-        field("Arcane Spell Power", "mc-arcane", 0, "Every 4 cuts costs by 1"), field("Performance", "mc-perf", 0, "Bard main or subclass")
+        field("Arcane Spell Power", "mc-arcane", 0, "Every 4 cuts costs by 1"), field("Performance", "mc-perf", 0, "Bard main or support class")
       ]),
       el("div", { class: "pdx-calc__row" }, [
         field("Mana on Spell Cast", "mc-oncast", 0, "Per spell you cast"), field("Mana on Spell Hit", "mc-spellsteal", 0, "Per enemy a spell hits"),
@@ -244,7 +244,7 @@
     var mates = el("fieldset", { class: "pdx-calc__box pdx-calc__party" }, [el("legend", {}, [
       el("span", { text: "Your party" }), el("b", { id: "mc-pcount" })]), partyBody]);
     partyBody.appendChild(
-      el("p", { class: "pdx-calc__note", text: "Teammates' support is counted as if they cast it on cooldown. Add their subclass too, since a Bard or Priest subclass still brings Harmony or Prayer of Healing." }));
+      el("p", { class: "pdx-calc__note", text: "Teammates' support is counted as if they cast it on cooldown. Add their support class too, since a Bard or Priest support class still brings Harmony or Prayer of Healing." }));
     for (var i = 0; i < 3; i++) {
       partyBody.appendChild(el("div", { class: "pdx-calc__mate", "data-i": String(i), hidden: "hidden" }, [
         el("div", { class: "pdx-calc__matehead" }, [
@@ -254,9 +254,9 @@
         el("div", { class: "pdx-calc__row" }, [
           select("Class", "mc-m" + i, [["", "Pick a class"]].concat(CLASSES), ""),
           select("Level", "mc-ml" + i, levels(25), "25"),
-          select("Subclass", "mc-msb" + i, [["", "None"]].concat(CLASSES), ""),
-          select("Subclass level", "mc-msl" + i, levels(12), "12"),
-          field("Performance", "mc-mp" + i, 0, "Bard main or subclass"),
+          select("Support class", "mc-msb" + i, [["", "None"]].concat(CLASSES), ""),
+          select("Support class level", "mc-msl" + i, levels(12), "12"),
+          field("Performance", "mc-mp" + i, 0, "Bard main or support class"),
           field("Ability Haste %", "mc-mspd" + i, 0, "Ability plus All Haste from gear", { max: "200" })
         ]),
         el("div", { class: "pdx-calc__abilities", id: "mc-ma" + i })
@@ -378,7 +378,7 @@
         });
       });
       order.sort(function (x, y) { return fams[x].name.localeCompare(fams[y].name); });
-      if (!order.length && !box.dataset.harmony) { box.appendChild(el("p", { class: "pdx-calc__note", text: "No mana support from this class or subclass." })); return; }
+      if (!order.length && !box.dataset.harmony) { box.appendChild(el("p", { class: "pdx-calc__note", text: "No mana support from this class or support class." })); return; }
       box.appendChild(el("p", { class: "pdx-calc__note", text: (box.dataset.harmony ? "Harmony is always on. " : "") + "Pick the support spells they have slotted, at the rank they actually run. The same spell can fill more than one slot at different ranks. Leave a slot Empty if it holds something else." }));
       var slots = order.length ? (cls === "MAG" && lvl >= 16 ? 4 : 3) : 0;
       box._fams = fams;

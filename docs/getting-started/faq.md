@@ -17,7 +17,7 @@ Click a question to see the answer.
     <span class="pdx-status pdx-status--observed" title="Seen in play or testing. No official source.">Observed</span> Your inventory is probably full. Sell or stash something to make room, or have a party member with space start it instead. Waystone decks aren't affected. See [Inventory and Stash](core-concepts.md#inventory-and-stash).
 
 ??? question "What's the level cap?"
-    Currently **25** for your main class and **12** for your subclass. See [Subclass level](../classes/index.md#subclass-level) for how subclass levels work.
+    Currently **25** for your main class and **12** for your support class. See [Support class level](../classes/index.md#subclass-level) for how support class levels work.
 
 ??? question "What happens to my Seasonal character when the season ends?"
     It moves to the Legacy server, and your journey continues there. See [Seasonal or Legacy](../character-creation/index.md#seasonal-or-legacy).

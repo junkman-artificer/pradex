@@ -73,7 +73,7 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 ## Starter notes
 
 - **Grab Soldier's Fanfare at level 2.** It makes your party's weapons hit harder and faster while it plays.
-- **Run a bow and a quiver.** Instruments only come from lucky drops and can't be crafted, so leave them for the endgame. A quiver is one of the easier places to roll Mana Regen, and a bow's Dexterity balances out the Intellect from a Magician subclass, which most Bards take.
+- **Run a bow and a quiver.** Instruments only come from lucky drops and can't be crafted, so leave them for the endgame. A quiver is one of the easier places to roll Mana Regen, and a bow's Dexterity balances out the Intellect from a Magician support class, which most Bards take.
 - **Take Requiem of Suffering at level 4.** It damages every enemy and Slows them, which makes solo fights a lot easier.
 - **Start with a store bow, then get the Gloomwood Longbow.** The Ranger guild hall in Eastern Gate sells bows you can imbue to get started. Later, the Gloomwood Longbow from the treasure box at the end of Thornheart Chamber (Gloomhaven) can easily carry you to the endgame.
 - **Need a spellbook?** See [Bard Spellbooks](../spellbooks/bard.md) for where to buy or farm every one.
@@ -116,13 +116,13 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 
 A Bard is at their best in a party, since nearly everything they do is for someone else. Their songs can speed up the whole party's weapons or abilities, cut the damage your allies take, heal them over time, sharpen their Hit, Crit, and Evasion, or Slow and weaken the entire enemy side. **Harmony** adds Mana Regen for everyone on top of that. Every song is strong in the right party, so read through them and pick the ones that fit your group. See [Building a Team](../parties/building-a-team.md) for how classes cover each other, plus a few combos worth knowing.
 
-## Best subclasses
+## Best support classes
 
-**Magician** is the standout, for **Manafont**: More Mana Regen means more songs. Most Bards fill their ability slots with two or three songs, so any other subclass is mainly about stats and passives. **Priest** brings Intellect and free Health Regen from **Mercy**. **Thief** brings Dexterity and a little poison, plus Dual Wield, though that matters less once you're running an Instrument, since Instruments are the only gear with Performance outside a few endgame Uniques. **Ranger** brings Dexterity and **Focus Fire**, which may pair well with **Dancer's Bagatelle**'s Evasion.
+**Magician** is the standout, for **Manafont**: More Mana Regen means more songs. Most Bards fill their ability slots with two or three songs, so any other support class is mainly about stats and passives. **Priest** brings Intellect and free Health Regen from **Mercy**. **Thief** brings Dexterity and a little poison, plus Dual Wield, though that matters less once you're running an Instrument, since Instruments are the only gear with Performance outside a few endgame Uniques. **Ranger** brings Dexterity and **Focus Fire**, which may pair well with **Dancer's Bagatelle**'s Evasion.
 
-## As a subclass
+## As a support class
 
-A subclass can never go above level 12, so everything the Bard unlocks after that is out of reach. See [Subclasses](index.md#subclasses) for how subclass levels work.
+A support class can never go above level 12, so everything the Bard unlocks after that is out of reach. See [Support classes](index.md#subclasses) for how support class levels work.
 
 ??? abstract "What the Bard unlocks by level 12"
     | Level | Name | Type | What it does |
