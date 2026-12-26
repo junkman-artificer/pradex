@@ -10,7 +10,7 @@ Nib is a boy of about twelve who runs messages for the Crimson Hand. He turns up
     - **Total rewards:** 100 EXP
 
 !!! warning "No Nib?"
-    Tavian's quests don't need Under the South Wall, so it's easy to finish them and find nobody on the quay. Under the South Wall only appears after Brother Edmund's [Laid to Rest](edmund.md#laid-to-rest), so finish the Catacombs questline, take Sabine's quest to Tavian, and Nib will be waiting.
+    Tavian's quests don't need [Under the South Wall](sabine.md#under-the-south-wall), so it's easy to finish them and find nobody on the quay. Under the South Wall only appears after Brother Edmund's [Laid to Rest](edmund.md#laid-to-rest), so finish the Catacombs questline, take Sabine's quest to Tavian, and Nib will be waiting.
 
     This is a working theory for now. A player who didn't get Nib is running back through to check it, and this note will be updated once we know.
 
