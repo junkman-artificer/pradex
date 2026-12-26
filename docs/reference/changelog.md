@@ -4,7 +4,7 @@ A log of what's been added to the guide.
 
 ## December 26, 2026
 
-- **[Nib](../quests/old-city/nib.md)**: Nib only appears after both Tavian's Back to the Quay and Sabine's Under the South Wall, and Under the South Wall needs Brother Edmund's Catacombs questline first. Tavian's quests don't need Sabine's, so it's easy to miss.
+- **[Nib](../quests/old-city/nib.md)**: Nib only appears after both Tavian's Back to the Quay and Sabine's Under the South Wall, and Under the South Wall needs Brother Edmund's Catacombs questline first. Tavian's quests don't need Sabine's, so it's easy to miss. Confirmed by a player who ran back through.
 
 ## December 20, 2026
 
