@@ -14,8 +14,8 @@ Where to get every Priest spellbook, by the level you can learn it. For how drop
 | 5 | [Healing Word](https://www.pradotraveler.com/abilities/239){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Sanctum of the Sacred Light (The Old City) for 4 silver" } |
 | 6 | [Cleanse](https://www.pradotraveler.com/abilities/658){ target="_blank" } | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 4 silver |
 | 7 | [Holy Armor](https://www.pradotraveler.com/abilities/659){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
-| 8 | [Purge](https://www.pradotraveler.com/abilities/661){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | [Holy Nova](https://www.pradotraveler.com/abilities/662){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | [Purge](https://www.pradotraveler.com/abilities/661){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 9 | [Holy Nova](https://www.pradotraveler.com/abilities/662){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Penance II](https://www.pradotraveler.com/abilities/663){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Prayer of Healing](https://www.pradotraveler.com/abilities/252){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 12 | [Divine Shield II](https://www.pradotraveler.com/abilities/664){ target="_blank" } | Farm in The Buried Sea (The Old City) |

@@ -16,9 +16,9 @@ Where to get every Blood Knight spellbook, by the level you can learn it. For ho
 | 6 | [Heart Strike](https://www.pradotraveler.com/abilities/704){ target="_blank" } | Farm in The Old Mill (Westfield) |
 | 6 | [Drain Life](https://www.pradotraveler.com/abilities/703){ target="_blank" } | Buy at [Vesper Crypt](../shops/old-city.md#vesper-crypt) (The Old City), 4 silver |
 | 7 | [Blood Boil](https://www.pradotraveler.com/abilities/705){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
-| 8 | [Blood Bolt](https://www.pradotraveler.com/abilities/706){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 8 | [Bloodrage](https://www.pradotraveler.com/abilities/708){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | [Death Strike](https://www.pradotraveler.com/abilities/709){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | [Blood Bolt](https://www.pradotraveler.com/abilities/706){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 8 | [Bloodrage](https://www.pradotraveler.com/abilities/708){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 9 | [Death Strike](https://www.pradotraveler.com/abilities/709){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 11 | [Blood Strike II](https://www.pradotraveler.com/abilities/710){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 12 | [Blood Pact II](https://www.pradotraveler.com/abilities/711){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 13 | [Cruel Weapon II](https://www.pradotraveler.com/abilities/713){ target="_blank" } | Farm in The Buried Sea (The Old City) |

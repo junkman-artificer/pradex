@@ -14,8 +14,8 @@ Where to get every Monk spellbook, by the level you can learn it. For how drops 
 | 5 | Tiger Stance | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 4 silver |
 | 6 | Open Palm | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 4 silver |
 | 7 | Sweeping Kick | Buy at [Sanctum of the Sacred Light](../shops/old-city.md#sanctum-of-the-sacred-light) (The Old City), 4 silver |
-| 8 | Inner Fire | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | Crane Stance | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | Inner Fire | Farm in Old City Catacombs (The Old City) |
+| 9 | Crane Stance | Farm in Old City Catacombs (The Old City) |
 | 10 | Guarding Palm | Farm in The Buried Sea (The Old City) |
 | 11 | Closed Fist II | Farm in The Buried Sea (The Old City) |
 | 11 | Dragon Stance | Farm in The Buried Sea (The Old City) |

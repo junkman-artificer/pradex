@@ -14,7 +14,7 @@ Where to get every Magician spellbook, by the level you can learn it. For how dr
 | 6 | [Mage Armor](https://www.pradotraveler.com/abilities/248){ target="_blank" } | Buy at [Academy of the Golden Flame](../shops/old-city.md#academy-of-the-golden-flame) (The Old City), 4 silver |
 | 7 | [Icebrand Weapon](https://www.pradotraveler.com/abilities/242){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
 | 8 | [Arcane Missiles](https://www.pradotraveler.com/abilities/220){ target="_blank" } | Buy at [Academy of the Golden Flame](../shops/old-city.md#academy-of-the-golden-flame) (The Old City), 4 silver |
-| 9 | [Lightning Bolt](https://www.pradotraveler.com/abilities/245){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Lightning Bolt](https://www.pradotraveler.com/abilities/245){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Fireball II](https://www.pradotraveler.com/abilities/230){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Dragon's Breath](https://www.pradotraveler.com/abilities/226){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 12 | [Mage Armor II](https://www.pradotraveler.com/abilities/249){ target="_blank" } | Farm in The Buried Sea (The Old City) |

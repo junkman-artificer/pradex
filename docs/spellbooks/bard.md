@@ -13,9 +13,9 @@ Where to get every Bard spellbook, by the level you can learn it. For how drops 
 | 4 | [Requiem of Suffering](https://www.pradotraveler.com/abilities/621){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 50 copper :lucide-store:{ title="Also at The Crooked Fiddle (The Old City) for 1 silver" } |
 | 5 | [Ode to Glory](https://www.pradotraveler.com/abilities/622){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 4 silver |
 | 6 | [Rogue's Scherzo](https://www.pradotraveler.com/abilities/623){ target="_blank" } | Farm in The Old Mill (Westfield) |
-| 8 | [Dancer's Bagatelle](https://www.pradotraveler.com/abilities/624){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | [Dancer's Bagatelle](https://www.pradotraveler.com/abilities/624){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 9 | [Moonlight Rhapsody](https://www.pradotraveler.com/abilities/626){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 4 silver |
-| 9 | [Sorcerer's Lament](https://www.pradotraveler.com/abilities/627){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Sorcerer's Lament](https://www.pradotraveler.com/abilities/627){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Meadowland Pastoral](https://www.pradotraveler.com/abilities/628){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Requiem of Suffering II](https://www.pradotraveler.com/abilities/629){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 12 | [Ode to Glory II](https://www.pradotraveler.com/abilities/631){ target="_blank" } | Farm in The Buried Sea (The Old City) |

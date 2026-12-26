@@ -2,6 +2,15 @@
 
 A log of what's been added to the guide.
 
+## December 26, 2026
+
+- **[Nib](../quests/old-city/nib.md)**: Nib only appears after both Tavian's Back to the Quay and Sabine's Under the South Wall, and Under the South Wall needs Brother Edmund's Catacombs questline first. Tavian's quests don't need Sabine's, so it's easy to miss.
+
+## December 20, 2026
+
+- **Uniques**: The Skeleton's Chest and The Watchman are gone in Season 10, so they came off the class pages, [Where to Get Gear](../gearing-up/sources.md), and [Leveling Uniques](../gearing-up/uniques/leveling.md). The Ring of Despair is now +2 Mana Regen. Uniques past the Old City are marked legacy.
+- **Spellbooks**: Level 8 and 9 books now point to the Old City Catacombs.
+
 ## December 19, 2026
 
 - **[Shops](../shops/index.md)**: a new section listing every town's shops and everything they stock, with prices. It starts with [the Old City](../shops/old-city.md): skillbooks for every class from five guild halls, including the Blood Knight's Vesper Crypt, plus Odds & Ends, the Crooked Fiddle, and The Mooring.

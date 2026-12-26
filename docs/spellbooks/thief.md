@@ -15,9 +15,9 @@ Where to get every Thief spellbook, by the level you can learn it. For how drops
 | 6 | [Explosive Grenade](https://www.pradotraveler.com/abilities/322){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at The Crooked Fiddle (The Old City) for 4 silver" } |
 | 7 | [Twin Strike](https://www.pradotraveler.com/abilities/352){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
 | 8 | [Leech](https://www.pradotraveler.com/abilities/336){ target="_blank" } | Buy at [The Crooked Fiddle](../shops/old-city.md#the-crooked-fiddle) (The Old City), 4 silver |
-| 9 | [Extraction](https://www.pradotraveler.com/abilities/325){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | [Flash Bomb](https://www.pradotraveler.com/abilities/328){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | [Mutilate](https://www.pradotraveler.com/abilities/784){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Extraction](https://www.pradotraveler.com/abilities/325){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 9 | [Flash Bomb](https://www.pradotraveler.com/abilities/328){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 9 | [Mutilate](https://www.pradotraveler.com/abilities/784){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Marked for Death](https://www.pradotraveler.com/abilities/339){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 10 | [Strangling Gas](https://www.pradotraveler.com/abilities/346){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Evasion](https://www.pradotraveler.com/abilities/320){ target="_blank" } | Farm in The Buried Sea (The Old City) |

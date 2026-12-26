@@ -78,20 +78,12 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 
 - **Lean on damage until level 9.** Single-target heals don't go very far, even in a party, so early on **Penance** usually does more good. Healing really comes online with **Holy Nova** at 9 and **Prayer of Healing** at 11.
 - **Get the Silver Dagger in Westfield.** It comes from The Miller's Vault, and it's the first guaranteed piece of Mana Regen gear.
-- **Then aim for the Catacomb Staff.** It comes from the Skeleton's Chest at the end of Old City Catacombs :lucide-move-right: The Bone Gallery (Eastern Gate), and it has Intellect, Mana Regen, and Holy Spell Power all in one.
 - **Use a wand or staff for weapon damage.** Wands and staves deal magical damage, which scales with Intellect, while most other weapons scale with Strength.
 - **Need a spellbook?** See [Priest Spellbooks](../spellbooks/priest.md) for where to buy or farm every one.
 
 ## Uniques to watch for
 
 Uniques you can find while leveling that are worth keeping an eye out for.
-
-??? note "Skeleton's Chest: Staff"
-    **Found in:** The treasure box for finishing The Bone Gallery (Eastern Gate). Every item in it is level 9.
-
-    **Why:** Holy Spell Power, Intellect, and Mana Regen all in one early weapon.
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Catacomb Staff</span><span class="pdx-item__slot">Staff</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">10-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">2.76</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">3.8s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
 
 ??? note "Calypthia, the Guardian Nereid: Helmet, Chest, Necklace"
     **Found in:** Relic's Rest, at the end of the Sunken Crypts :lucide-move-right: The Drowned Tombs :lucide-move-right: Relic's Rest triple-decker (The Burrows). Level 11 gear.
@@ -107,7 +99,7 @@ Uniques you can find while leveling that are worth keeping an eye out for.
 ??? note "Goblin Treasure Box: Staff"
     **Found in:** The treasure box for finishing Thornheart Chamber (Gloomhaven). Every item in it is level 16.
 
-    **Why:** An upgrade over the Catacomb Staff, with Health and Mana on Spell Hit to keep the heals going.
+    **Why:** A big staff upgrade, with Health and Mana on Spell Hit to keep the heals going.
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Fungal Mystic&#x27;s Staff</span><span class="pdx-item__slot">Staff</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">20-24</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">5.95</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">3.7s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">2</b></span><span class="pdx-chip">Intellect <b class="c-int">4</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span><span class="pdx-chip">Health on Spell Hit <b class="c-hp">3</b></span><span class="pdx-chip">Mana on Spell Hit <b class="c-mana">3</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">27</b></span></div></div>
 

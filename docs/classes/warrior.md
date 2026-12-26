@@ -92,30 +92,12 @@ For specific gear, see [Gearing Up](../gearing-up/index.md).
 - **Grab Rage at level 2.** It's free damage on every swing and never costs mana, so it's worth equipping right away.
 - **Don't run every ability all the time.** Early on your mana can't keep up, so save your abilities for the fights that need them and let Rage do the work in between.
 - **Try a shield once you hit level 4.** Shield Bearer lets you trade some damage for a lot of survivability, which helps in longer decks before your gear catches up.
-- **Gear up in the Eastern Gate.** Two Unique Monsters have a chance to spawn in any Eastern Gate adventure deck except Old City Forum. **The Watchman** drops strong Strength and Health Regen gear with plenty of Armor. **The Masked Revenant** drops a ring with enough Mana Regen to keep **Hemorrhage** running almost on its own. The axe from The Bone Gallery's Skeleton's Chest is worth grabbing too: it has Strength and Health Regen, hits hard, and is one-handed, so you can keep your shield.
+- **Watch for the Ring of Despair.** It's still around in Season 10 with +2 Mana Regen, which helps keep **Hemorrhage** running.
 - **Need a spellbook?** See [Warrior Spellbooks](../spellbooks/warrior.md) for where to buy or farm every one.
 
 ## Uniques to watch for
 
 Uniques you can find while leveling that are worth keeping an eye out for.
-
-??? note "Skeleton's Chest: Axe"
-    **Found in:** The treasure box for finishing The Bone Gallery (Eastern Gate). Every item in it is level 9.
-
-    **Why:** Early Strength plus Health Regen, and it's one of the first Uniques most players can get.
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Crypt Raider&#x27;s Axe</span><span class="pdx-item__slot">Axe</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">11-14</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">3.13</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.0s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Health Regen <b class="c-hp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">10</b></span></div></div>
-
-??? note "The Watchman: Helmet, Boots, Ring"
-    **Found in:** Any adventure deck in Eastern Gate except Old City Forum. Level 11 gear.
-
-    **Why:** Strength and Health on the helm and boots with plenty of Armor, Health Regen on the boots and ring, and a bit of Mana Regen on the ring too.
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Helm of the Fallen Watchman</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">22</b></span><span class="pdx-chip">Health <b class="c-hp">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Boots of Relentless Pursuit</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">11</b></span><span class="pdx-chip">Health <b class="c-hp">18</b></span><span class="pdx-chip">Strength <b class="c-str">2</b></span><span class="pdx-chip">Health Regen <b class="c-hp">3</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Ring of the Broken Oath</span><span class="pdx-item__slot">Ring</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Health Regen <b class="c-hp">2</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip pdx-chip--none">None</span></div></div>
 
 ??? note "The Butcher of the Burrows: Great Sword, Chest"
     **Found in:** Most decks in The Burrows, plus Travel to the Burrows. Level 11 gear.

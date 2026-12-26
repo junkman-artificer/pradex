@@ -21,10 +21,10 @@ Monsters can drop almost anything: junk, gear, spellbooks, gems, and crafting ma
 
 Only certain monsters can drop a <span class="rarity rarity--unique">Unique</span> tied to them. When one can, it's usually listed in the **Loot** tab of that monster's information.
 
-!!! tip "The Masked Revenant and the Ring of Despair"
-    The **Masked Revenant** is an Uncommon monster in **Eastern Gate** who can show up in any adventure deck there except **Old City Forum**. He can drop the **Ring of Despair**, a Unique ring with an unbelievable **+4 Mana Regen**, and it isn't listed in his Loot tab.
+!!! tip "The Ring of Despair"
+    The **Ring of Despair** is still around in Season 10, now with **+2 Mana Regen** (it was +4 before). Before Season 10 it dropped from the **Masked Revenant**, and it isn't listed in his Loot tab. Where it drops now hasn't been confirmed yet.
 
-    If he drops it, it goes straight to one player instead of showing up in Party Loot to roll on. It's also Soulbound, so the only way to get one is to get lucky.
+    If it drops, it goes straight to one player instead of showing up in Party Loot to roll on. It's also Soulbound, so the only way to get one is to get lucky.
 
 Unique Monsters in waystones drop 1 to 3 pieces of gear, depending on [party size](../parties/party-size.md). Monster drops are also the only way to find an <span class="rarity rarity--epic">Epic</span>.
 
@@ -32,20 +32,12 @@ Unique Monsters in waystones drop 1 to 3 pieces of gear, depending on [party siz
 
 As you click through the cards in a deck, a wild card can sometimes turn up as a **treasure card**. That lets you claim a treasure box to open. See the [FAQ](../getting-started/faq.md) for a faster way to open them.
 
-Two decks also give a treasure box when you complete them. Each box holds one of three <span class="rarity rarity--unique">Unique</span> items, and you can trade or sell the box on the [Trading Post](../economy/index.md#trading-post) before opening it. Once opened, the item inside is Soulbound.
-
-### Skeleton's Chest
-
-From **The Bone Gallery** in [Eastern Gate](../waystones/regions/eastern-gate.md). All three items are level 9.
-
-??? note "Skeleton's Chest: Axe, Staff, Relic"
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Crypt Raider&#x27;s Axe</span><span class="pdx-item__slot">Axe</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">11-14</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">3.13</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.0s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Health Regen <b class="c-hp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">10</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Catacomb Staff</span><span class="pdx-item__slot">Staff</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">10-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">2.76</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">3.8s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Cryptkeeper&#x27;s Lantern</span><span class="pdx-item__slot">Relic</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">1</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">1</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
+Before Season 10, two decks gave a treasure box when you completed them, holding one of three <span class="rarity rarity--unique">Unique</span> items. The Skeleton's Chest from the Bone Gallery is gone in Season 10, and the Goblin Treasure Box is in Gloomhaven, which is still legacy. You can trade or sell a box on the [Trading Post](../economy/index.md#trading-post) before opening it. Once opened, the item inside is Soulbound.
 
 ### Goblin Treasure Box
+
+!!! warning "Still legacy"
+    Gloomhaven isn't in Season 10 yet. This is the box from before Season 10.
 
 From **Thornheart Chamber** in [Gloomhaven](../waystones/regions/gloomhaven.md). All three items are level 16.
 

@@ -2,12 +2,17 @@
 
 <p class="pdx-types"><span class="pdx-tag">West Quay</span><span class="pdx-tag">1 quest</span></p>
 
-Nib is a boy of about twelve who runs messages for the Crimson Hand. He turns up on the West Quay once you've finished Tavian's [Back to the Quay](tavian.md#back-to-the-quay).
+Nib is a boy of about twelve who runs messages for the Crimson Hand. He turns up on the West Quay once you've finished Tavian's [Back to the Quay](tavian.md#back-to-the-quay) and Sabine's [Under the South Wall](sabine.md#under-the-south-wall).
 
 !!! info "At a glance"
     - **Where:** By the yard on the West Quay, <span class="pdx-loc">The West Quay · 25, 51</span>, a few steps from Tavian's house
-    - **Quests:** 1, after you turn in Tavian's Back to the Quay. It's turned in to Varro, in his tower in the Burrows
+    - **Quests:** 1, after you turn in both Tavian's Back to the Quay and Sabine's Under the South Wall. It's turned in to Varro, in his tower in the Burrows
     - **Total rewards:** 100 EXP
+
+!!! warning "No Nib?"
+    Tavian's quests don't need Under the South Wall, so it's easy to finish them and find nobody on the quay. Under the South Wall only appears after Brother Edmund's [Laid to Rest](edmund.md#laid-to-rest), so finish the Catacombs questline, take Sabine's quest to Tavian, and Nib will be waiting.
+
+    This is a working theory for now. A player who didn't get Nib is running back through to check it, and this note will be updated once we know.
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>

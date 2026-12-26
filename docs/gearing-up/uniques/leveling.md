@@ -39,24 +39,6 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Shadowfang Dagger</span><span class="pdx-item__slot">Dagger</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">7-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">3.10</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">2.9s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">1</b></span><span class="pdx-chip">Poison Spell Power <b class="c-sp">1</b></span><span class="pdx-chip">Poison Duration <b class="c-oth">1</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Dexterity <b class="c-dex">8</b></span></div></div>
 
-??? note "The Watchman (Level 11): Helmet, Boots, Ring"
-    **Found in:** Thieves' Hideout, The Underbelly, Rust Quarter, Old City Catacombs, The Bone Gallery, and Return to Eastern Gate. Level 11 gear.
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Helm of the Fallen Watchman</span><span class="pdx-item__slot">Helmet</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">22</b></span><span class="pdx-chip">Health <b class="c-hp">20</b></span><span class="pdx-chip">Strength <b class="c-str">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Boots of Relentless Pursuit</span><span class="pdx-item__slot">Boots</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">11</b></span><span class="pdx-chip">Health <b class="c-hp">18</b></span><span class="pdx-chip">Strength <b class="c-str">2</b></span><span class="pdx-chip">Health Regen <b class="c-hp">3</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">14</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Ring of the Broken Oath</span><span class="pdx-item__slot">Ring</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Health Regen <b class="c-hp">2</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip pdx-chip--none">None</span></div></div>
-
-??? note "Skeleton's Chest: Axe, Staff, Relic"
-    **Found in:** The treasure box for finishing Old City Catacombs :lucide-move-right: The Bone Gallery. Level 9 gear.
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Crypt Raider&#x27;s Axe</span><span class="pdx-item__slot">Axe</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">11-14</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">3.13</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">4.0s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">3</b></span><span class="pdx-chip">Health Regen <b class="c-hp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Strength <b class="c-str">10</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Catacomb Staff</span><span class="pdx-item__slot">Staff</span></div><div class="pdx-tiles"><div class="pdx-tile"><b class="t-dmg">10-11</b><span>Damage</span></div><div class="pdx-tile"><b class="t-dps">2.76</b><span>DPS</span></div><div class="pdx-tile"><b class="t-spd">3.8s</b><span>Speed</span></div></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">3</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
-
-    <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Cryptkeeper&#x27;s Lantern</span><span class="pdx-item__slot">Relic</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">1</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">1</b></span><span class="pdx-chip">Holy Spell Power <b class="c-sp">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">10</b></span></div></div>
-
 ## The Burrows
 
 ??? note "The Butcher of the Burrows (Level 13): Chest, Cape, Great Sword"
@@ -76,6 +58,9 @@ Unique Monsters drop 1 to 3 pieces of gear, depending on [party size](../../part
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Cuirass of the Deep Warden</span><span class="pdx-item__slot">Chest</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Armor <b class="c-oth">35</b></span><span class="pdx-chip">Intellect <b class="c-int">3</b></span><span class="pdx-chip">Barrier <b class="c-bar">16</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">2</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">14</b></span></div></div>
 
     <div class="pdx-item"><div class="pdx-item__head"><span class="pdx-item__name">Seal of the Deep Warden</span><span class="pdx-item__slot">Necklace</span></div><div class="pdx-label">Stats</div><div class="pdx-chips"><span class="pdx-chip">Intellect <b class="c-int">5</b></span><span class="pdx-chip">Mana Regen <b class="c-mana">2</b></span><span class="pdx-chip">Barrier Regen <b class="c-bar">4</b></span></div><div class="pdx-label">Requirements</div><div class="pdx-chips"><span class="pdx-chip pdx-chip--none">None</span></div></div>
+
+!!! warning "Still legacy"
+    Everything from here down is in regions past the Old City, which aren't in Season 10 yet. These are the drops from before Season 10 and will be updated when the new content is released.
 
 ## Gloomhaven
 

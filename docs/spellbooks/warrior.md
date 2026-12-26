@@ -17,7 +17,7 @@ Where to get every Warrior spellbook, by the level you can learn it. For how dro
 | 7 | [Blademail](https://www.pradotraveler.com/abilities/358){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
 | 7 | [Pain Suppression](https://www.pradotraveler.com/abilities/379){ target="_blank" } | Farm in Thieves' Hideout, below the Old Copper Works (Rockrose Hills) |
 | 8 | [Provoke](https://www.pradotraveler.com/abilities/382){ target="_blank" } | Buy at [Brotherhood of Steel](../shops/old-city.md#brotherhood-of-steel) (The Old City), 4 silver |
-| 9 | [Mighty Strikes](https://www.pradotraveler.com/abilities/375){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 9 | [Mighty Strikes](https://www.pradotraveler.com/abilities/375){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Hemorrhage II](https://www.pradotraveler.com/abilities/369){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 10 | [Glancing Blows](https://www.pradotraveler.com/abilities/367){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 10 | [Whirlwind](https://www.pradotraveler.com/abilities/395){ target="_blank" } | Farm in The Buried Sea (The Old City) |

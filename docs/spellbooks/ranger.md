@@ -14,8 +14,8 @@ Where to get every Ranger spellbook, by the level you can learn it. For how drop
 | 5 | [Quick Shot](https://www.pradotraveler.com/abilities/744){ target="_blank" } | Farm in The Old Mill (Westfield) |
 | 6 | [Explosive Shot](https://www.pradotraveler.com/abilities/760){ target="_blank" } | Buy at [Westfield Supply Store](../shops/westfield.md#westfield-supply-store) (Westfield), 2 silver :lucide-store:{ title="Also at Brotherhood of Steel (The Old City) for 4 silver" } |
 | 7 | [Arcane Shot](https://www.pradotraveler.com/abilities/764){ target="_blank" } | Buy at [Brotherhood of Steel](../shops/old-city.md#brotherhood-of-steel) (The Old City), 4 silver |
-| 8 | [Piercing Shot](https://www.pradotraveler.com/abilities/771){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
-| 9 | [Split Shot](https://www.pradotraveler.com/abilities/775){ target="_blank" } | Farm in Old City Catacombs :lucide-move-right: The Bone Gallery (The Old City) |
+| 8 | [Piercing Shot](https://www.pradotraveler.com/abilities/771){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
+| 9 | [Split Shot](https://www.pradotraveler.com/abilities/775){ target="_blank" } | Farm in Old City Catacombs (The Old City) |
 | 10 | [Deadly Shot](https://www.pradotraveler.com/abilities/767){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Tranquilizing Shot](https://www.pradotraveler.com/abilities/777){ target="_blank" } | Farm in The Buried Sea (The Old City) |
 | 11 | [Quick Draw](https://www.pradotraveler.com/abilities/780){ target="_blank" } | Farm in The Buried Sea (The Old City) |

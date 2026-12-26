@@ -52,6 +52,9 @@ The tombs under the city are flooded? Sabine is sure that whatever is happening 
 - **Turn in to:** **Tavian**, the harbour master, at his house on the West Quay, <span class="pdx-loc">The West Quay · 26, 48</span>.
 - **Rewards:** 75 EXP.
 
+!!! warning "Needed for Nib"
+    Don't skip this one. Even if you've already finished Tavian's quests, [Nib](nib.md) won't appear on the West Quay until this is turned in.
+
 Tavian knows the way: a grate set in the cliff, a little above the Lanes. The harbour office kept the keys once, but the thieves' guilds have held that end of the Lanes for years, and they don't let anyone through. He can't get you past them as things stand, which leads into his own [Short on the Tally](tavian.md#short-on-the-tally).
 
 ??? example "Screenshots, Season 10"
