@@ -236,7 +236,7 @@
         el("small", { text: "From waystone modifiers. Set them to the harshest run you expect." })
       ]),
       el("div", { class: "pdx-calc__row" }, [
-        field("Enemies per fight", "mc-enemies", 3, "Average across the run")
+        field("Enemies per fight", "mc-enemies", 3, "Set by your party size")
       ])
     ]);
 
