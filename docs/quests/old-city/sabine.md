@@ -6,7 +6,7 @@ Sabine is a gifted young apothecary in the Old City, and a friend of Toby's. She
 
 !!! info "At a glance"
     - **Where:** Her market stall, <span class="pdx-loc">The Old City · 49, 36</span>
-    - **Quests:** 2. Sabine's Notes comes after Toby's [Water for Sabine](../sweetwater/toby.md#water-for-sabine), and Under the South Wall after Brother Edmund's [Laid to Rest](edmund.md#laid-to-rest). The second is turned in to Tavian, on the West Quay
+    - **Quests:** 2. ***Sabine's Notes*** comes after Toby's [***Water for Sabine***](../sweetwater/toby.md#water-for-sabine), and ***Under the South Wall*** after Brother Edmund's [***Laid to Rest***](edmund.md#laid-to-rest). The second is turned in to Tavian, on the West Quay
     - **Total rewards:** 200 EXP
 
 ??? example "Getting there, Season 10"
@@ -55,7 +55,7 @@ The tombs under the city are flooded? Sabine is sure that whatever is happening 
 !!! warning "Needed for Nib"
     Don't skip this one. Even if you've already finished Tavian's quests, [Nib](nib.md) won't appear on the West Quay until this is turned in.
 
-Tavian knows the way: a grate set in the cliff, a little above the Lanes. The harbour office kept the keys once, but the thieves' guilds have held that end of the Lanes for years, and they don't let anyone through. He can't get you past them as things stand, which leads into his own [Short on the Tally](tavian.md#short-on-the-tally).
+Tavian knows the way: a grate set in the cliff, a little above the Lanes. The harbour office kept the keys once, but the thieves' guilds have held that end of the Lanes for years, and they don't let anyone through. He can't get you past them as things stand, which leads into his own [***Short on the Tally***](tavian.md#short-on-the-tally).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

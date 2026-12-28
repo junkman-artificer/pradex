@@ -6,8 +6,8 @@ Garrick is the smith in Anvil Top, slow to praise good work and quick to spot ba
 
 !!! info "At a glance"
     - **Where:** His house by the forge, <span class="pdx-loc">Anvil Top · 40, 53</span>
-    - **Quests:** 5. Hands for the Redlode is turned in to Orrin, at the mine, and The Maker's Mark to Aldous, in the Old City
-    - **Total rewards:** 500 EXP and a Copper Pickaxe, plus 100 EXP for Aldous's Closed by Order, which comes back to Garrick
+    - **Quests:** 5. ***Hands for the Redlode*** is turned in to Orrin, at the mine, and ***The Maker's Mark*** to Aldous, in the Old City
+    - **Total rewards:** 500 EXP and a Copper Pickaxe, plus 100 EXP for Aldous's ***Closed by Order***, which comes back to Garrick
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>
@@ -25,7 +25,7 @@ If you want work, Garrick says, go up and see Orrin, the foreman, and tell him G
 - **Where:** Turn in to **Orrin**, at <span class="pdx-loc">Rockrose Hills · 30, 46</span>.
 - **Rewards:** 75 EXP and a **Copper Pickaxe**.
 
-Orrin is short handed and will take anyone who can swing a pick. Mind the pickaxe, though: too many have gone missing from the stores this year. Turning this in unlocks his [Digger's Wages](orrin.md#diggers-wages).
+Orrin is short handed and will take anyone who can swing a pick. Mind the pickaxe, though: too many have gone missing from the stores this year. Turning this in unlocks his [***Digger's Wages***](orrin.md#diggers-wages).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
@@ -113,7 +113,7 @@ To get there, follow the road out of Anvil Top past the Road Posts until it reac
 Aldous follows up with a quest of his own. Somebody has been down in those tombs, and they're in the Sanctum's keeping, so he sends you to ask a priest. Brother Edmund at the Sanctum of the Sacred Light won't hear of it: the tombs are sealed by order of the Sanctum, and he can't open the gates for anyone.
 
 - **Objective:** Ask the priest at the Sanctum about the tombs.
-- **Turn in to:** **Garrick**, back in Anvil Top. It shows up as "Closed by Order is ready, Speak with Garrick".
+- **Turn in to:** **Garrick**, back in Anvil Top. It shows up as "***Closed by Order*** is ready, Speak with Garrick".
 - **Rewards:** 100 EXP.
 
 Aldous figures the bronze got out somehow, and somebody carried it up into these hills and melted it down.
@@ -136,7 +136,7 @@ Garrick spoke with Orrin while you were gone. The only furnace outside town is d
 - **Turn in to:** **Orrin**, down in the Old Copper Works.
 - **Rewards:** 100 EXP.
 
-Orrin is glad you found your way down. The furnace is still warm, and there are more of those crude bars in the crates nearby. He has two more jobs for you: [Orrin's Picks](orrin.md#orrins-picks) and [Voices Below](orrin.md#voices-below).
+Orrin is glad you found your way down. The furnace is still warm, and there are more of those crude bars in the crates nearby. He has two more jobs for you: [***Orrin's Picks***](orrin.md#orrins-picks) and [***Voices Below***](orrin.md#voices-below).
 
 Inside, it's a long walk west from the Mine Entrance along the tunnel to Orrin, by the old furnace.
 

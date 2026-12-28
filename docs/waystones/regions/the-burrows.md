@@ -8,7 +8,7 @@
     - **Shares gear with:** Eastern Gate
 
 !!! tip "Support classes"
-    Before Season 10, beating the **Sunken Crypts**, **The Drowned Tombs**, and **Relic's Rest** triple-deck here unlocked subclasses. Now your [support class](../../classes/index.md#subclasses) comes from the Old City quest [Heart of the Spring](../../quests/old-city/calypthia.md#heart-of-the-spring).
+    Before Season 10, beating the **Sunken Crypts**, **The Drowned Tombs**, and **Relic's Rest** triple-deck here unlocked subclasses. Now your [support class](../../classes/index.md#subclasses) comes from the Old City quest [***Heart of the Spring***](../../quests/old-city/calypthia.md#heart-of-the-spring).
 
 ## Overview
 

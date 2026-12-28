@@ -26,8 +26,8 @@ The best clay comes out of the Redlode, from the red seams between the copper. P
 - **Where:** The **Redlode Mines**, entrance at <span class="pdx-loc">Rockrose Hills · 23, 42</span>. Tap a **Red Clay Seam** and press **Dig**.
 - **Rewards:** 125 EXP and 75 copper.
 
-!!! tip "Do it with Digger's Wages"
-    Orrin's [Digger's Wages](orrin.md#diggers-wages) is in the same mine, so pick up both before you go down.
+!!! tip "Do it with ***Digger's Wages***"
+    Orrin's [***Digger's Wages***](orrin.md#diggers-wages) is in the same mine, so pick up both before you go down.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

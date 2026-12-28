@@ -6,7 +6,7 @@ Hilda keeps the Riverbend Tavern. She pours a generous cup, but suffers no fools
 
 !!! info "At a glance"
     - **Where:** The Riverbend Tavern, <span class="pdx-loc">Meadowshire · 46, 44</span>
-    - **Quests:** 3, plus turning in Marvin's [The Road West](marvin.md#the-road-west) and Pell's [Earthcaps in the Dark](pell.md#earthcaps-in-the-dark)
+    - **Quests:** 3, plus turning in Marvin's [***The Road West***](marvin.md#the-road-west) and Pell's [***Earthcaps in the Dark***](pell.md#earthcaps-in-the-dark)
     - **Total rewards:** 200 EXP, 2 Wild Berries, and a Copper Sickle
     - **Leads to:** [Pell](pell.md), and Edith across the river
 
@@ -81,7 +81,7 @@ Hilda sends a pot of soup to Edith whenever she makes a batch. Edith lives acros
 - **Turn in to:** [Edith](edith.md), not Hilda.
 - **Rewards:** 75 EXP.
 
-Hilda adds that Edith is past eighty, and could probably use a hand with something while you're there. She does, in [Tending the Graves](edith.md#tending-the-graves).
+Hilda adds that Edith is past eighty, and could probably use a hand with something while you're there. She does, in [***Tending the Graves***](edith.md#tending-the-graves).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

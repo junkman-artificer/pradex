@@ -2,11 +2,11 @@
 
 <p class="pdx-types"><span class="pdx-tag">Relic's Rest</span><span class="pdx-tag">1 quest</span></p>
 
-A nereid bound to the chamber of Relic's Rest, where she was set to guard the sacred relic of the spring. You meet her at the end of the Keeper's Logbook's [Beneath the Waters](logbook.md#beneath-the-waters).
+A nereid bound to the chamber of Relic's Rest, where she was set to guard the sacred relic of the spring. You meet her at the end of the Keeper's Logbook's [***Beneath the Waters***](logbook.md#beneath-the-waters).
 
 !!! info "At a glance"
     - **Where:** <span class="pdx-loc">Relic's Rest · 50, 46</span>, through the cavern at <span class="pdx-loc">The Buried Sea · 48, 34</span>
-    - **Quests:** 1, after you turn in Beneath the Waters
+    - **Quests:** 1, after you turn in ***Beneath the Waters***
     - **Total rewards:** 500 EXP, your pick of three pieces of gear, and the **Selbinan Compass**, which unlocks your [support class](../../classes/index.md#subclasses). Plus 100 EXP from beating Boor the Butcher
 
 ??? example "Getting there, Season 10"
@@ -90,4 +90,4 @@ Back in Relic's Rest, the light in the stone steadies as it settles into the hol
 
     </div>
 
-[:lucide-arrow-right: Next: Shops](../../shops/index.md)
+[:lucide-arrow-right: Next: Gloomwood Forest](../gloomwood-forest/index.md)

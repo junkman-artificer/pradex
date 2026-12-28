@@ -6,7 +6,7 @@ Edith is the oldest person in Sweetwater. She looks after the old graveyard, and
 
 !!! info "At a glance"
     - **Where:** Her house across the river, by the old graveyard, <span class="pdx-loc">Meadowshire · 35, 31</span>
-    - **Quests:** 1, plus turning in Hilda's [Soup for Edith](hilda.md#soup-for-edith) and Jem's [The Miller's Vault](../westfield/jem.md#the-millers-vault)
+    - **Quests:** 1, plus turning in Hilda's [***Soup for Edith***](hilda.md#soup-for-edith) and Jem's [***The Miller's Vault***](../westfield/jem.md#the-millers-vault)
     - **Total rewards:** 75 EXP and 3 Boiled Eggs
 
 ??? example "Getting there, Season 10"
@@ -36,7 +36,7 @@ This one is Hilda's quest, but you finish it here. Edith is touched, since she d
 Edith puts fresh flowers on the graves every week, and it's always meadowbloom. It grows in the meadows on the far side of the village, though, and that's a long walk for her these days.
 
 - **Objective:** Pick meadowbloom outside Sweetwater. **0 / 3**
-- **Where:** The same wildflower meadows Toby sends you to for [A Balm for the Road](toby.md#a-balm-for-the-road). You'll need a sickle: Hilda gives you one in [Pell's Errand](hilda.md#pells-errand), or Toby sells one for 90 copper.
+- **Where:** The same wildflower meadows Toby sends you to for [***A Balm for the Road***](toby.md#a-balm-for-the-road). You'll need a sickle: Hilda gives you one in [***Pell's Errand***](hilda.md#pells-errand), or Toby sells one for 90 copper.
 - **Rewards:** 75 EXP and **3 Boiled Eggs**.
 
 There's enough for every grave, with one left over for the miller's stone. Nobody's buried under that one. He went missing a long time ago, but Edith doesn't think it's right to leave it bare.

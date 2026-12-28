@@ -44,6 +44,78 @@ window.PDX_LOCSHOTS = {
 "assets/screens/rockrose-hills/dougal/stand-and-deliver-4.webp",
 "Stolen Goods, Crude Hideout · 54, 46"
 ],
+"gloomwood den · 56, 33": [
+"assets/screens/gloomwood-forest/yarrow/the-missing-scout-2.webp",
+"The Large Cocoon, Gloomwood Den · 56, 33"
+],
+"gloomwood den · 57, 33": [
+"assets/screens/gloomwood-forest/sorrel/getting-there-1.webp",
+"Sorrel, Gloomwood Den · 57, 33"
+],
+"gloomwood den · 67, 23": [
+"assets/screens/gloomwood-forest/quill/before-they-hatch-3.webp",
+"Spider Egg Sac, Gloomwood Den · 67, 23"
+],
+"gloomwood den · 67, 36": [
+"assets/screens/gloomwood-forest/quill/before-they-hatch-5.webp",
+"Spider Egg Sac, Gloomwood Den · 67, 36"
+],
+"gloomwood den · 72, 37": [
+"assets/screens/gloomwood-forest/sorrel/past-the-fog-2.webp",
+"Forest Cache, Gloomwood Den · 72, 37"
+],
+"gloomwood den · 73, 38": [
+"assets/screens/gloomwood-forest/quill/before-they-hatch-6.webp",
+"Spider Egg Sac, Gloomwood Den · 73, 38"
+],
+"gloomwood den · 73, 9": [
+"assets/screens/gloomwood-forest/haldreth/burning-the-nest-9.webp",
+"The Bloated Broodmother, Gloomwood Den · 73, 9"
+],
+"gloomwood den · 74, 18": [
+"assets/screens/gloomwood-forest/haldreth/burning-the-nest-5.webp",
+"The Web Wall, Gloomwood Den · 74, 18"
+],
+"gloomwood den · 82, 25": [
+"assets/screens/gloomwood-forest/quill/before-they-hatch-8.webp",
+"Spider Egg Sac, Gloomwood Den · 82, 25"
+],
+"gloomwood den · 83, 43": [
+"assets/screens/gloomwood-forest/quill/before-they-hatch-7.webp",
+"Spider Egg Sac, Gloomwood Den · 83, 43"
+],
+"gloomwood den · 84, 45": [
+"assets/screens/gloomwood-forest/sorrel/past-the-fog-3.webp",
+"Sorrel's Pack, Gloomwood Den · 84, 45"
+],
+"gloomwood forest · 123, 107": [
+"assets/screens/gloomwood-forest/quill/getting-there-1.webp",
+"The Darkwood Apothecary, Gloomwood Forest · 123, 107"
+],
+"gloomwood forest · 123, 115": [
+"assets/screens/gloomwood-forest/index/fallow-1.webp",
+"Fallow's tent, Gloomwood Forest · 123, 115"
+],
+"gloomwood forest · 125, 105": [
+"assets/screens/gloomwood-forest/wenna/watchfire-inn.webp",
+"The Watchfire Inn, Gloomwood Forest · 125, 105"
+],
+"gloomwood forest · 128, 98": [
+"assets/screens/gloomwood-forest/yarrow/route-to-gloomhaven-4.webp",
+"Through town to the Wardens' Lodge, Gloomwood Forest · 128, 98"
+],
+"gloomwood forest · 144, 123": [
+"assets/screens/gloomwood-forest/yarrow/route-to-gloomhaven-2.webp",
+"Past the Abandoned Cart, Gloomwood Forest · 144, 123"
+],
+"gloomwood forest · 155, 111": [
+"assets/screens/gloomwood-forest/yarrow/spiders-on-the-road-3.webp",
+"The way into the Den, Gloomwood Forest · 155, 111"
+],
+"gloomwood forest · 156, 124": [
+"assets/screens/gloomwood-forest/yarrow/getting-there-1.webp",
+"Yarrow's camp, Gloomwood Forest · 156, 124"
+],
 "meadowshire · 35, 31": [
 "assets/screens/sweetwater/edith/getting-there-2.webp",
 "Edith's house, Meadowshire · 35, 31"
@@ -264,9 +336,17 @@ window.PDX_LOCSHOTS = {
 "assets/screens/old-city/logbook/beneath-the-waters-6.webp",
 "Sluice Lever Handle, The Old City Sewers · 63, 54"
 ],
+"the old city · 24, 16": [
+"assets/screens/gloomwood-forest/linden/into-the-gloomwood-3.webp",
+"The western gate, The Old City · 24, 16"
+],
 "the old city · 30, 34": [
 "assets/screens/shops/old-city/crooked-fiddle.webp",
 "The Crooked Fiddle, The Old City · 30, 34"
+],
+"the old city · 32, 19": [
+"assets/screens/gloomwood-forest/linden/getting-there-2.webp",
+"Linden, The Old City · 32, 19"
 ],
 "the old city · 36, 20": [
 "assets/screens/shops/old-city/vesper-crypt.webp",

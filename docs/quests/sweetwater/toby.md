@@ -57,7 +57,7 @@ Toby teaches Meadowshire Balm to every adventurer who comes through. It's simple
 - **Rewards:** 75 EXP.
 
 !!! tip "Bring a sickle"
-    You need a sickle to pick meadowbloom. Hilda gives you a Copper Sickle in [Pell's Errand](hilda.md#pells-errand), or Toby sells one for 90 copper. He also keeps a few Earth Crystals for sale.
+    You need a sickle to pick meadowbloom. Hilda gives you a Copper Sickle in [***Pell's Errand***](hilda.md#pells-errand), or Toby sells one for 90 copper. He also keeps a few Earth Crystals for sale.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

@@ -80,7 +80,7 @@ Once you unlock it, you can bring a second class along for the ride as a **suppo
 
 ### Unlocking your support class { #unlocking-subclasses }
 
-Finish Calypthia's [Heart of the Spring](../quests/old-city/calypthia.md#heart-of-the-spring), the last quest in the Old City. It rewards the **Selbinan Compass**, which unlocks your support class. Then visit any inn to choose one.
+Finish Calypthia's [***Heart of the Spring***](../quests/old-city/calypthia.md#heart-of-the-spring), the last quest in the Old City. It rewards the **Selbinan Compass**, which unlocks your support class. Then visit any inn to choose one.
 
 ### Support class level { #subclass-level }
 

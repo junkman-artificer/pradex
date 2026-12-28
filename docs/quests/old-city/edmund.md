@@ -2,11 +2,11 @@
 
 <p class="pdx-types"><span class="pdx-tag">Old City</span><span class="pdx-tag">3 quests</span></p>
 
-Brother Edmund is a priest who serves at the Sanctum of the Sacred Light, a quiet, modest man who tends to whoever comes to its doors. He's also where Orrin's [Voices Below](../rockrose-hills/orrin.md#voices-below) ends, once you've come up out of the tombs.
+Brother Edmund is a priest who serves at the Sanctum of the Sacred Light, a quiet, modest man who tends to whoever comes to its doors. He's also where Orrin's [***Voices Below***](../rockrose-hills/orrin.md#voices-below) ends, once you've come up out of the tombs.
 
 !!! info "At a glance"
     - **Where:** The Sanctum of the Sacred Light, <span class="pdx-loc">The Old City · 37, 31</span>
-    - **Quests:** 3, one after another, after you turn in Orrin's Voices Below. The last one is given by the Stone Pedestal in the Bone Gallery and turned in to him
+    - **Quests:** 3, one after another, after you turn in Orrin's ***Voices Below***. The last one is given by the Stone Pedestal in the Bone Gallery and turned in to him
     - **Total rewards:** 450 EXP, plus 100 EXP from beating the Masked Revenant
     - **Also here:** Buy, Sell, and Use Loom. The Sanctum sells Priest and Monk skillbooks
 
@@ -68,13 +68,13 @@ The smoke doesn't rise. It spreads along the floor and between the bones in the 
 
 The incense is still burning, and the dead in the gallery have stopped where they stand. One of them hasn't. It wears a burial mask, and it's walking toward the pedestal.
 
-- **Given by:** The Stone Pedestal, right after Incense for the Dead.
+- **Given by:** The Stone Pedestal, right after ***Incense for the Dead***.
 - **Objective:** Defeat the Masked Revenant.
 - **Where:** The **Masked Revenant**, Level 11, right by the pedestal at <span class="pdx-loc">Old City Catacombs · 50, 49</span>.
 - **Turn in to:** **Brother Edmund**, back at the Sanctum.
 - **Rewards:** 250 EXP. Beating the Masked Revenant also gives 100 EXP.
 
-The tombs are quiet, but Brother Edmund doesn't think the thieves were the only cause. Something else has been waking the dead, and he believes it's lower down. The stair below the gallery is flooded, so he can't tell you more than that. Sabine picks it up from there with [Under the South Wall](sabine.md#under-the-south-wall).
+The tombs are quiet, but Brother Edmund doesn't think the thieves were the only cause. Something else has been waking the dead, and he believes it's lower down. The stair below the gallery is flooded, so he can't tell you more than that. Sabine picks it up from there with [***Under the South Wall***](sabine.md#under-the-south-wall).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

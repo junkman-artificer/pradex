@@ -2,6 +2,11 @@
 
 A log of what's been added to the guide.
 
+## December 28, 2026
+
+- **[Gloomwood Forest](../quests/gloomwood-forest/index.md)**: A new quest region west of the Old City, with Linden, Yarrow, Sorrel, Haldreth, Wenna, and Quill, and 12 quests through the Gloomwood Den and the wardens' town of Gloomhaven. The south watch and the shops will follow.
+- **Quest names**: Quest names now stand out in bold italic everywhere they're mentioned.
+
 ## December 26, 2026
 
 - **[Nib](../quests/old-city/nib.md)**: Nib only appears after both Tavian's Back to the Quay and Sabine's Under the South Wall, and Under the South Wall needs Brother Edmund's Catacombs questline first. Tavian's quests don't need Sabine's, so it's easy to miss. Confirmed by a player who ran back through.

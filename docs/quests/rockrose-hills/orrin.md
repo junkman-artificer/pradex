@@ -5,8 +5,8 @@
 Orrin is the foreman of the Redlode Mines, the first one down in the morning and the last one up at night. He's short handed this year.
 
 !!! info "At a glance"
-    - **Where:** At the top of the mine road, <span class="pdx-loc">Rockrose Hills · 30, 46</span>. After Garrick's The Old Furnace, he moves down into the Old Copper Works, <span class="pdx-loc">The Old Copper Works · 61, 60</span>
-    - **Quests:** 3. Digger's Wages comes after Garrick's [Hands for the Redlode](garrick.md#hands-for-the-redlode), and the other two after Garrick's [The Old Furnace](garrick.md#the-old-furnace). Voices Below is turned in to Brother Edmund, in the Old City
+    - **Where:** At the top of the mine road, <span class="pdx-loc">Rockrose Hills · 30, 46</span>. After Garrick's ***The Old Furnace***, he moves down into the Old Copper Works, <span class="pdx-loc">The Old Copper Works · 61, 60</span>
+    - **Quests:** 3. ***Digger's Wages*** comes after Garrick's [***Hands for the Redlode***](garrick.md#hands-for-the-redlode), and the other two after Garrick's [***The Old Furnace***](garrick.md#the-old-furnace). ***Voices Below*** is turned in to Brother Edmund, in the Old City
     - **Total rewards:** 500 EXP and 4 silver
 
 ??? example "Getting there, Season 10"
@@ -26,7 +26,7 @@ The copper shows as streaks in the rock, and they shine in the lamplight. Orrin 
 - **Rewards:** 125 EXP and **4 silver**.
 
 !!! tip "Good pay"
-    4 silver is 400 copper, a lot of money this early. Petra's [Red Clay](petra.md#red-clay) is in the same mine, so do both in one trip. Keep the ore, because Garrick's [The First Pour](garrick.md#the-first-pour) needs it.
+    4 silver is 400 copper, a lot of money this early. Petra's [***Red Clay***](petra.md#red-clay) is in the same mine, so do both in one trip. Keep the ore, because Garrick's [***The First Pour***](garrick.md#the-first-pour) needs it.
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>
@@ -48,7 +48,7 @@ Orrin has been losing picks from the stores all year, and now he knows where the
 - **Rewards:** 125 EXP.
 
 !!! warning "Partying? Stay in step"
-    Before you head into the Thieves' Hideout together, make sure everyone has turned in Garrick's [More Where That Came From](garrick.md#more-where-that-came-from). See the warning there.
+    Before you head into the Thieves' Hideout together, make sure everyone has turned in Garrick's [***More Where That Came From***](garrick.md#more-where-that-came-from). See the warning there.
 
 Orrin knows them at once: those are the mine's, every one of them. He'll take them back up to the stores, and his men will be glad to have them.
 

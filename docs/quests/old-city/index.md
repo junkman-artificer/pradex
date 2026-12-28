@@ -2,7 +2,7 @@
 
 <p class="pdx-types"><span class="pdx-tag">7 townsfolk</span><span class="pdx-tag">12 quests</span></p>
 
-The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Light up the hill, the West Quay down by the water, and the Burrows, the lower city, along the foot of the wall south of the quay. Below it all lie the **Old City Catacombs**, the city's old tombs. Three quests from earlier regions end here: Toby's [Water for Sabine](../sweetwater/toby.md#water-for-sabine), Garrick's [The Maker's Mark](../rockrose-hills/garrick.md#the-makers-mark), and Orrin's [Voices Below](../rockrose-hills/orrin.md#voices-below), which brings you up out of the tombs to Brother Edmund.
+The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Light up the hill, the West Quay down by the water, and the Burrows, the lower city, along the foot of the wall south of the quay. Below it all lie the **Old City Catacombs**, the city's old tombs. Three quests from earlier regions end here: Toby's [***Water for Sabine***](../sweetwater/toby.md#water-for-sabine), Garrick's [***The Maker's Mark***](../rockrose-hills/garrick.md#the-makers-mark), and Orrin's [***Voices Below***](../rockrose-hills/orrin.md#voices-below), which brings you up out of the tombs to Brother Edmund.
 
 ## Who's who
 
@@ -80,18 +80,18 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 
 | Given by | Quest | Turn in to |
 |---|---|---|
-| Sabine | [Sabine's Notes](sabine.md#sabines-notes) | Sabine |
-| Aldous | [Closed by Order](aldous.md#closed-by-order) | **Garrick**, in Rockrose Hills |
-| Brother Edmund | [Grave Goods](edmund.md#grave-goods) | Brother Edmund |
-| Brother Edmund | [Incense for the Dead](edmund.md#incense-for-the-dead) | The Stone Pedestal |
-| Stone Pedestal | [Laid to Rest](edmund.md#laid-to-rest) | Brother Edmund |
-| Sabine | [Under the South Wall](sabine.md#under-the-south-wall) | **Tavian**, on the West Quay |
-| Tavian | [Short on the Tally](tavian.md#short-on-the-tally) | Tavian |
-| Tavian | [Back to the Quay](tavian.md#back-to-the-quay) | Tavian |
-| Nib | [Sent For](nib.md#sent-for) | **Varro**, in his tower |
-| Varro | [Bad for Business](varro.md#bad-for-business) | Varro |
-| Keeper's Logbook | [Beneath the Waters](logbook.md#beneath-the-waters) | **Calypthia**, in Relic's Rest |
-| Calypthia | [Heart of the Spring](calypthia.md#heart-of-the-spring) | Calypthia |
+| Sabine | [***Sabine's Notes***](sabine.md#sabines-notes) | Sabine |
+| Aldous | [***Closed by Order***](aldous.md#closed-by-order) | **Garrick**, in Rockrose Hills |
+| Brother Edmund | [***Grave Goods***](edmund.md#grave-goods) | Brother Edmund |
+| Brother Edmund | [***Incense for the Dead***](edmund.md#incense-for-the-dead) | The Stone Pedestal |
+| Stone Pedestal | [***Laid to Rest***](edmund.md#laid-to-rest) | Brother Edmund |
+| Sabine | [***Under the South Wall***](sabine.md#under-the-south-wall) | **Tavian**, on the West Quay |
+| Tavian | [***Short on the Tally***](tavian.md#short-on-the-tally) | Tavian |
+| Tavian | [***Back to the Quay***](tavian.md#back-to-the-quay) | Tavian |
+| Nib | [***Sent For***](nib.md#sent-for) | **Varro**, in his tower |
+| Varro | [***Bad for Business***](varro.md#bad-for-business) | Varro |
+| Keeper's Logbook | [***Beneath the Waters***](logbook.md#beneath-the-waters) | **Calypthia**, in Relic's Rest |
+| Calypthia | [***Heart of the Spring***](calypthia.md#heart-of-the-spring) | Calypthia |
 
 </div>
 
@@ -114,11 +114,11 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
 | Old City Catacombs | The old tombs under the city. The **Bone Gallery**, the oldest and lowest part, has a **Stone Pedestal** at <span class="pdx-loc">Old City Catacombs · 50, 51</span> |
 | Tavian's house<br><span class="pdx-loc">The West Quay · 26, 48</span> | The harbour master, with the yard crates and the harbour office nearby |
 | Quay Well<br><span class="pdx-loc">The West Quay · 21, 46</span> | The well on the West Quay, a short walk up from the piers |
-| The Lanes | The streets of the Burrows, south of the quay. Stolen cargo ends up here, including the Harbour Crates for [Back to the Quay](tavian.md#back-to-the-quay) |
+| The Lanes | The streets of the Burrows, south of the quay. Stolen cargo ends up here, including the Harbour Crates for [***Back to the Quay***](tavian.md#back-to-the-quay) |
 | Varro's Tower<br><span class="pdx-loc">The Lanes · 37, 64</span> | The Crimson Hand's tower in the middle of the Burrows. The stairs up are at <span class="pdx-loc">Varro's Tower · 51, 46</span>, and Varro is on Level 2 at <span class="pdx-loc">Varro's Tower Level 2 · 51, 47</span> |
 | The Rust Quarter | East of Varro's Tower across the canal. Malco's breakaway crew, with Rust Quarter Thugs at Level 9 and Malco at <span class="pdx-loc">The Rust Quarter · 51, 61</span> |
 | South Gate Lever<br><span class="pdx-loc">The Old City · 52, 58</span> | Opens the south gate in the city wall, near the Rust Quarter |
-| The sewer grate<br><span class="pdx-loc">The Lanes · 39, 53</span> | The way down into the Old City Sewers. Varro's men let you through once you've finished [Bad for Business](varro.md#bad-for-business) |
+| The sewer grate<br><span class="pdx-loc">The Lanes · 39, 53</span> | The way down into the Old City Sewers. Varro's men let you through once you've finished [***Bad for Business***](varro.md#bad-for-business) |
 | The Old City Sewers | The sluice works under the city. The keeper's office, with the [Keeper's Logbook](logbook.md), is at <span class="pdx-loc">The Old City Sewers · 42, 65</span>, and the stairs down to the Buried Sea are at <span class="pdx-loc">The Old City Sewers · 50, 50</span> |
 | The Buried Sea | A flooded cavern below the sewers, with an Unlit Campfire on the shore for Rest and Cook. The cavern to Relic's Rest is at <span class="pdx-loc">The Buried Sea · 48, 34</span>, and a rowboat at <span class="pdx-loc">The Buried Sea · 51, 44</span> crosses to Smuggler's Cove |
 | Relic's Rest | Calypthia's chamber, with the Empty Pedestal at <span class="pdx-loc">Relic's Rest · 50, 48</span> |
@@ -130,6 +130,6 @@ The Old City sits on a hill behind its walls, with the Sanctum of the Sacred Lig
     The Sanctum, the Academy, the Brotherhood of Steel, the Crooked Fiddle, and the Vesper Crypt each sell skillbooks for their classes, at 1 or 4 silver each. Each book is stocked one at a time, so it can show as sold out after someone buys it. Every shop's full stock and prices are on [Old City Shops](../../shops/old-city.md).
 
 !!! info "What's next"
-    Calypthia's **Heart of the Spring** ends with the **Selbinan Compass**, which unlocks your [support class](../../classes/index.md#subclasses). Visit any inn to choose one. That's every Old City quest found so far.
+    Calypthia's ***Heart of the Spring*** ends with the **Selbinan Compass**, which unlocks your [support class](../../classes/index.md#subclasses). Visit any inn to choose one. That's every Old City quest found so far. After that, [Linden](../gloomwood-forest/linden.md) is waiting by the western gate at <span class="pdx-loc">The Old City · 32, 19</span>, with the road on into [Gloomwood Forest](../gloomwood-forest/index.md).
 
 [:lucide-arrow-right: Next: Sabine](sabine.md)

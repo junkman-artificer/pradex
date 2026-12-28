@@ -66,24 +66,24 @@ Each person's quests are listed in the order they unlock. Watch the **Turn in to
 
 | Given by | Quest | Turn in to |
 |---|---|---|
-| Marvin | [A New Friend](marvin.md#a-new-friend) | Marvin |
-| Marvin | [Wood for the Kettle](marvin.md#wood-for-the-kettle) | Marvin |
-| Marvin | [Teach a Friend to Fish](marvin.md#teach-a-friend-to-fish) | Marvin |
-| Marvin | [Supper on the Shore](marvin.md#supper-on-the-shore) | Marvin |
-| Marvin | [The Road West](marvin.md#the-road-west) | **Hilda** |
-| Bram | [Below the Watchtower](bram.md#below-the-watchtower) | Bram |
-| Bram | [A View from the Top](bram.md#a-view-from-the-top) | Bram |
-| Hilda | [Casks at the Landing](hilda.md#casks-at-the-landing) | Hilda |
-| Hilda | [Pell's Errand](hilda.md#pells-errand) | **Pell** |
-| Hilda | [Soup for Edith](hilda.md#soup-for-edith) | **Edith** |
-| Pell | [Earthcaps in the Dark](pell.md#earthcaps-in-the-dark) | **Hilda** |
-| Pell | [Pell's Pouch](pell.md#pells-pouch) | Pell |
-| Pell | [A Letter Home](pell.md#a-letter-home) | **[Bess](../westfield/bess.md)**, in Westfield |
-| Toby | [Frogs in the Pond](toby.md#frogs-in-the-pond) | Toby |
-| Toby | [A Balm for the Road](toby.md#a-balm-for-the-road) | Toby |
-| Toby | [Water from a Living Spring](toby.md#water-from-a-living-spring) | Toby |
-| Toby | [Water for Sabine](toby.md#water-for-sabine) | **[Sabine](../old-city/sabine.md)**, in the Old City |
-| Edith | [Tending the Graves](edith.md#tending-the-graves) | Edith |
+| Marvin | [***A New Friend***](marvin.md#a-new-friend) | Marvin |
+| Marvin | [***Wood for the Kettle***](marvin.md#wood-for-the-kettle) | Marvin |
+| Marvin | [***Teach a Friend to Fish***](marvin.md#teach-a-friend-to-fish) | Marvin |
+| Marvin | [***Supper on the Shore***](marvin.md#supper-on-the-shore) | Marvin |
+| Marvin | [***The Road West***](marvin.md#the-road-west) | **Hilda** |
+| Bram | [***Below the Watchtower***](bram.md#below-the-watchtower) | Bram |
+| Bram | [***A View from the Top***](bram.md#a-view-from-the-top) | Bram |
+| Hilda | [***Casks at the Landing***](hilda.md#casks-at-the-landing) | Hilda |
+| Hilda | [***Pell's Errand***](hilda.md#pells-errand) | **Pell** |
+| Hilda | [***Soup for Edith***](hilda.md#soup-for-edith) | **Edith** |
+| Pell | [***Earthcaps in the Dark***](pell.md#earthcaps-in-the-dark) | **Hilda** |
+| Pell | [***Pell's Pouch***](pell.md#pells-pouch) | Pell |
+| Pell | [***A Letter Home***](pell.md#a-letter-home) | **[Bess](../westfield/bess.md)**, in Westfield |
+| Toby | [***Frogs in the Pond***](toby.md#frogs-in-the-pond) | Toby |
+| Toby | [***A Balm for the Road***](toby.md#a-balm-for-the-road) | Toby |
+| Toby | [***Water from a Living Spring***](toby.md#water-from-a-living-spring) | Toby |
+| Toby | [***Water for Sabine***](toby.md#water-for-sabine) | **[Sabine](../old-city/sabine.md)**, in the Old City |
+| Edith | [***Tending the Graves***](edith.md#tending-the-graves) | Edith |
 
 </div>
 

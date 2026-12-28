@@ -7,7 +7,7 @@ Both of Rockrose Hills' shops are in **Anvil Top**, the mining town in the middl
 !!! info "At a glance"
     - **General goods:** Anvil Top Tools & Tack, and The Copper Kettle
     - **Repairs:** Anvil Top Tools & Tack
-    - **Crafting:** Garrick's forge at <span class="pdx-loc">Anvil Top · 41, 53</span>, once you finish [The First Pour](../quests/rockrose-hills/garrick.md#the-first-pour)
+    - **Crafting:** Garrick's forge at <span class="pdx-loc">Anvil Top · 41, 53</span>, once you finish [***The First Pour***](../quests/rockrose-hills/garrick.md#the-first-pour)
 
 ## The Copper Kettle
 

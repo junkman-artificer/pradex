@@ -50,7 +50,7 @@ At the bottom of one of his crates, Dougal finds something that isn't his. It's 
 - **Where:** Turn in to **Garrick**, at <span class="pdx-loc">Anvil Top · 40, 53</span>.
 - **Rewards:** 75 EXP.
 
-Garrick says it's very old bronze, older than anything made around here, melted down from an antique and poured badly. He wants to know where you found it, which starts his [More Where That Came From](garrick.md#more-where-that-came-from).
+Garrick says it's very old bronze, older than anything made around here, melted down from an antique and poured badly. He wants to know where you found it, which starts his [***More Where That Came From***](garrick.md#more-where-that-came-from).
 
 ??? example "Screenshots, Season 10"
     <div class="pdx-gallery" markdown>

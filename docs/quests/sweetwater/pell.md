@@ -5,8 +5,8 @@
 Pell washes the cups, sweeps the floor, and runs Hilda's errands at the Riverbend Tavern. He's cheerful, but frightened of nearly everything that skitters, which is why you'll find him sitting outside the cave instead of in it.
 
 !!! info "At a glance"
-    - **Where:** The mouth of the Whispering Caves, <span class="pdx-loc">Meadowshire · 62, 41</span>, east of the tavern up the crooked creek. You'll find him through Hilda's [Pell's Errand](hilda.md#pells-errand).
-    - **Quests:** 3. The first two are offered at once, and A Letter Home unlocks once you turn in [Soup for Edith](hilda.md#soup-for-edith).
+    - **Where:** The mouth of the Whispering Caves, <span class="pdx-loc">Meadowshire · 62, 41</span>, east of the tavern up the crooked creek. You'll find him through Hilda's [***Pell's Errand***](hilda.md#pells-errand).
+    - **Quests:** 3. The first two are offered at once, and ***A Letter Home*** unlocks once you turn in [***Soup for Edith***](hilda.md#soup-for-edith).
     - **Total rewards:** 250 EXP, a Mushroom Soup, and a Smooth Pebble
 
 ??? example "Getting there, Season 10"
@@ -62,7 +62,7 @@ River sprites made off with Pell's pouch of stones while he set it down on the b
 
 Pell has never been away from home this long. He's written his mum a letter, mostly about the cave, the sprites, and the crabs down at the landing, but the carter doesn't go out to his family's farm, and Hilda needs him at the tavern.
 
-- **Unlocks:** After you turn in Hilda's [Soup for Edith](hilda.md#soup-for-edith) to Edith.
+- **Unlocks:** After you turn in Hilda's [***Soup for Edith***](hilda.md#soup-for-edith) to Edith.
 - **You'll receive:** **Pell's Letter** to deliver.
 - **Where:** His family's farm in Westfield. Cross the river, then follow the stream from the bridge by the hamlet back to where it starts. The farm is right near there.
 - **Turn in to:** [Bess](../westfield/bess.md), Pell's mother, at <span class="pdx-loc">Westfield · 17, 42</span>. Her page shows the route there in pictures.

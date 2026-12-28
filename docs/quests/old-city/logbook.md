@@ -6,7 +6,7 @@ The logbook of the last keeper of the Old City's sluices. It lies open on the de
 
 !!! info "At a glance"
     - **Where:** The keeper's office, <span class="pdx-loc">The Old City Sewers · 42, 65</span>
-    - **Getting in:** Varro's men let you down through the sewer grate at <span class="pdx-loc">The Lanes · 39, 53</span> once you've finished his [Bad for Business](varro.md#bad-for-business)
+    - **Getting in:** Varro's men let you down through the sewer grate at <span class="pdx-loc">The Lanes · 39, 53</span> once you've finished his [***Bad for Business***](varro.md#bad-for-business)
     - **Quests:** 1
     - **Total rewards:** 300 EXP, plus 100 EXP from the fight at the end
 
@@ -43,7 +43,7 @@ Most of the logbook is a manual for the works of the sewers: the gates, the tank
 - **Turn in to:** **Calypthia**, once she's beaten.
 - **Rewards:** 300 EXP. Beating Calypthia also gives 100 EXP.
 
-She doesn't die. She ends up on her knees in the shallows, telling you to finish it, since there's nothing left down here to carry off. The last ones who came said nothing at all: they took what she was set to keep and left her the empty stone. Tell her you're not one of them, and she'll hear you out. She won't thank you for sparing her, though. If you're not a thief, prove it. That's her [Heart of the Spring](calypthia.md#heart-of-the-spring).
+She doesn't die. She ends up on her knees in the shallows, telling you to finish it, since there's nothing left down here to carry off. The last ones who came said nothing at all: they took what she was set to keep and left her the empty stone. Tell her you're not one of them, and she'll hear you out. She won't thank you for sparing her, though. If you're not a thief, prove it. That's her [***Heart of the Spring***](calypthia.md#heart-of-the-spring).
 
 !!! tip "Rest in the Buried Sea"
     There's an **Unlit Campfire** on the shore of the Buried Sea. Light it with 1 Firewood to Rest or Cook before you head into Relic's Rest.

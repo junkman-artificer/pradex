@@ -38,6 +38,14 @@ Quests are grouped by region, and then by the person who gives them, so you can 
 
     [:lucide-arrow-right: Old City quests](old-city/index.md)
 
+-   :lucide-trees:{ .lg .middle } __Gloomwood Forest__
+
+    ---
+
+    New with the latest update. West of the Old City, the wardens' forest: a spider-filled Den on the road, and the walled town of Gloomhaven.
+
+    [:lucide-arrow-right: Gloomwood Forest quests](gloomwood-forest/index.md)
+
 </div>
 
 ## How quests work

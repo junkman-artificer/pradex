@@ -55,6 +55,15 @@ nav = [
       { "Keeper's Logbook" = "quests/old-city/logbook.md" },
       { "Calypthia" = "quests/old-city/calypthia.md" },
     ] },
+    { "Gloomwood Forest" = [
+      "quests/gloomwood-forest/index.md",
+      { "Linden" = "quests/gloomwood-forest/linden.md" },
+      { "Yarrow" = "quests/gloomwood-forest/yarrow.md" },
+      { "Sorrel" = "quests/gloomwood-forest/sorrel.md" },
+      { "Haldreth" = "quests/gloomwood-forest/haldreth.md" },
+      { "Wenna" = "quests/gloomwood-forest/wenna.md" },
+      { "Quill" = "quests/gloomwood-forest/quill.md" },
+    ] },
   ] },
   { "Shops" = [
     "shops/index.md",

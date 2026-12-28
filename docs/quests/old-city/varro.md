@@ -6,10 +6,10 @@ Varro runs business for the Crimson Hand in the Old City from a tower in the mid
 
 !!! info "At a glance"
     - **Where:** Upstairs in his tower, <span class="pdx-loc">Varro's Tower Level 2 · 51, 47</span>. The door is in the Lanes, at <span class="pdx-loc">The Lanes · 37, 64</span>
-    - **Quests:** 1, after you turn in Nib's [Sent For](nib.md#sent-for). Finishing it gets you through the sewer grate
+    - **Quests:** 1, after you turn in Nib's [***Sent For***](nib.md#sent-for). Finishing it gets you through the sewer grate
     - **Total rewards:** 150 EXP, plus 100 EXP from beating Malco
     - **Also here:** **Boor**, Varro's muscle. He was a butcher in the Burrows before Varro found other work for him, and he still carries the cleaver. He has nothing to discuss in the tower
-    - **Later:** Varro turns up again in Calypthia's [Heart of the Spring](calypthia.md#heart-of-the-spring), on a dock in Rockrose Hills. Boor is a fight there, as **Boor the Butcher**, Level 13
+    - **Later:** Varro turns up again in Calypthia's [***Heart of the Spring***](calypthia.md#heart-of-the-spring), on a dock in Rockrose Hills. Boor is a fight there, as **Boor the Butcher**, Level 13
 
 ??? example "Getting there, Season 10"
     <div class="pdx-gallery" markdown>

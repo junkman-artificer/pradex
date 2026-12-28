@@ -6,7 +6,7 @@ Tavian is the harbour master of the West Quay. Every crate that crosses the pier
 
 !!! info "At a glance"
     - **Where:** His house by the piers, <span class="pdx-loc">The West Quay · 26, 48</span>
-    - **Quests:** 2, one after another. You can do them before Sabine's [Under the South Wall](sabine.md#under-the-south-wall), but [Nib](nib.md) won't turn up until you've finished both
+    - **Quests:** 2, one after another. You can do them before Sabine's [***Under the South Wall***](sabine.md#under-the-south-wall), but [Nib](nib.md) won't turn up until you've finished both
     - **Total rewards:** 250 EXP and 5 silver
     - **Nearest inn:** The Mooring, next door at <span class="pdx-loc" data-shot="../../../assets/screens/shops/old-city/the-mooring.webp" data-shot-caption="The Mooring, The West Quay · 25, 45">The West Quay · 25, 45</span>. Setting your Hearth there saves the walk back down from the upper city
 
@@ -49,7 +49,7 @@ Tavian has three things to talk about. They're talks only, with no quest attache
 
 - **Ask about the West Quay:** Everything the city buys from over the water lands on these piers, and he writes each crate into the ledger before it goes up the hill.
 - **Ask about the Burrows:** The lower city, south of the quay along the foot of the wall. The rents are cheap, and a good many of his dockhands live there. The streets near the quay are safe enough by day, but further in it belongs to the thieves, and the watch doesn't go there.
-- **Ask about the Crimson Hand:** One of the thieves' guilds in the Burrows. Their captain here is a man named Varro, who keeps the tower in the middle of the quarter. The harbour lets them take a little, and in return the ships and the dockhands are left alone. It has worked because Varro kept to it too, and Tavian doesn't know why he has stopped. This one opens up after Short on the Tally.
+- **Ask about the Crimson Hand:** One of the thieves' guilds in the Burrows. Their captain here is a man named Varro, who keeps the tower in the middle of the quarter. The harbour lets them take a little, and in return the ships and the dockhands are left alone. It has worked because Varro kept to it too, and Tavian doesn't know why he has stopped. This one opens up after ***Short on the Tally***.
 
 ## Back to the Quay
 

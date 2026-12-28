@@ -4527,5 +4527,833 @@
         "r": 55
       }
     ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.34 AM.jpeg",
+    "out": "gloomwood-forest/linden/getting-there-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.34 AM (1).jpeg",
+    "out": "gloomwood-forest/linden/getting-there-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          616,
+          379
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.34 AM (2).jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.34 AM (3).jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM.jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          232,
+          655
+        ],
+        "r": 60,
+        "label": "Western gate",
+        "offset": [
+          170,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (1).jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM.jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          513,
+          579
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (2).jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (3).jpeg",
+    "out": "gloomwood-forest/linden/into-the-gloomwood-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (2).jpeg",
+    "out": "gloomwood-forest/yarrow/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          181,
+          811
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (3).jpeg",
+    "out": "gloomwood-forest/yarrow/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (4).jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (7).jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (8).jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          554,
+          689
+        ],
+        "r": 60,
+        "label": "Gloomwood Den",
+        "offset": [
+          0,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (6).jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.35 AM (10).jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM.jpeg",
+    "out": "gloomwood-forest/yarrow/spiders-on-the-road-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (3).jpeg",
+    "out": "gloomwood-forest/yarrow/the-missing-scout-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (5).jpeg",
+    "out": "gloomwood-forest/yarrow/the-missing-scout-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          601,
+          1031
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (6).jpeg",
+    "out": "gloomwood-forest/yarrow/the-missing-scout-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (7).jpeg",
+    "out": "gloomwood-forest/yarrow/the-missing-scout-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (11).jpeg",
+    "out": "gloomwood-forest/yarrow/the-missing-scout-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.41 AM (12).jpeg",
+    "out": "gloomwood-forest/yarrow/what-sorrel-saw-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.42 AM.jpeg",
+    "out": "gloomwood-forest/yarrow/what-sorrel-saw-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (4).jpeg",
+    "out": "gloomwood-forest/yarrow/what-sorrel-saw-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (9).jpeg",
+    "out": "gloomwood-forest/sorrel/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          635,
+          826
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.36 AM (10).jpeg",
+    "out": "gloomwood-forest/sorrel/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.37 AM (1).jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.38 AM.jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-2.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          454,
+          635
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.38 AM (1).jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          769,
+          1001
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.41 AM (2).jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.41 AM (3).jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.41 AM.jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.41 AM (9).jpeg",
+    "out": "gloomwood-forest/sorrel/past-the-fog-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM.jpeg",
+    "out": "gloomwood-forest/haldreth/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          513,
+          579
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (6).jpeg",
+    "out": "gloomwood-forest/haldreth/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (7).jpeg",
+    "out": "gloomwood-forest/haldreth/too-close-to-town-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.13 AM.jpeg",
+    "out": "gloomwood-forest/haldreth/too-close-to-town-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.13 AM (1).jpeg",
+    "out": "gloomwood-forest/haldreth/too-close-to-town-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (8).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.43 AM (10).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.44 AM.jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.44 AM (1).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (10).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          513,
+          645
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (11).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (12).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (13).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-8.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (14).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-9.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          618,
+          630
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.49 AM (2).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-10.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.49 AM (3).jpeg",
+    "out": "gloomwood-forest/haldreth/burning-the-nest-11.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.13 AM (3).jpeg",
+    "out": "gloomwood-forest/haldreth/word-for-the-south-watch-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.13 AM (4).jpeg",
+    "out": "gloomwood-forest/haldreth/word-for-the-south-watch-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.44 AM (2).jpeg",
+    "out": "gloomwood-forest/wenna/getting-there-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (1).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (2).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM.jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          188,
+          874
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM (1).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM (2).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.49 AM (6).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-6.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.49 AM (7).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-7.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.04 AM (1).jpeg",
+    "out": "gloomwood-forest/wenna/the-carters-load-8.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.04 AM (2).jpeg",
+    "out": "gloomwood-forest/wenna/the-woodpile-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.05 AM.jpeg",
+    "out": "gloomwood-forest/wenna/the-woodpile-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM (1).jpeg",
+    "out": "gloomwood-forest/wenna/the-woodpile-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM (8).jpeg",
+    "out": "gloomwood-forest/wenna/the-woodpile-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM (9).jpeg",
+    "out": "gloomwood-forest/wenna/the-woodpile-5.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (3).jpeg",
+    "out": "gloomwood-forest/quill/getting-there-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          640,
+          843
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (4).jpeg",
+    "out": "gloomwood-forest/quill/getting-there-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (5).jpeg",
+    "out": "gloomwood-forest/quill/getting-there-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (6).jpeg",
+    "out": "gloomwood-forest/quill/what-the-bite-does-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.45 AM (9).jpeg",
+    "out": "gloomwood-forest/quill/what-the-bite-does-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM (5).jpeg",
+    "out": "gloomwood-forest/quill/what-the-bite-does-3.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM (6).jpeg",
+    "out": "gloomwood-forest/quill/what-the-bite-does-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.48 AM (7).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-1.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.18.49 AM.jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-2.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.05 AM (2).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-3.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          887,
+          677
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.05 AM (3).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-4.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.08 AM.jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-5.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          452,
+          1111
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.08 AM (4).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-6.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          528,
+          738
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.08 AM (5).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-7.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          923,
+          1141
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.08 AM (6).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-8.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          850,
+          147
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM.jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-9.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM (4).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-10.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.09 AM (5).jpeg",
+    "out": "gloomwood-forest/quill/before-they-hatch-11.webp",
+    "marks": []
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 7.19.13 AM (5).jpeg",
+    "out": "gloomwood-forest/index/fallow-1.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          274,
+          1033
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 8.54.26 AM.jpeg",
+    "out": "gloomwood-forest/wenna/watchfire-inn.webp",
+    "marks": [
+      {
+        "shape": "ring",
+        "at": [
+          311,
+          797
+        ],
+        "r": 60
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 8.59.55 AM.jpeg",
+    "out": "gloomwood-forest/yarrow/route-to-gloomhaven-1.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            880,
+            800
+          ],
+          [
+            700,
+            920
+          ],
+          [
+            500,
+            960
+          ],
+          [
+            340,
+            900
+          ],
+          [
+            220,
+            810
+          ],
+          [
+            0,
+            804
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          760,
+          780
+        ],
+        "r": 70,
+        "label": "Yarrow's camp",
+        "offset": [
+          0,
+          -120
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 8.59.56 AM.jpeg",
+    "out": "gloomwood-forest/yarrow/route-to-gloomhaven-2.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1146,
+            880
+          ],
+          [
+            1022,
+            800
+          ],
+          [
+            672,
+            794
+          ],
+          [
+            572,
+            850
+          ],
+          [
+            252,
+            914
+          ],
+          [
+            172,
+            900
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          872,
+          730
+        ],
+        "r": 55,
+        "label": "Abandoned Cart",
+        "offset": [
+          0,
+          -100
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 8.59.56 AM (1).jpeg",
+    "out": "gloomwood-forest/yarrow/route-to-gloomhaven-3.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            1144,
+            900
+          ],
+          [
+            904,
+            930
+          ],
+          [
+            704,
+            940
+          ],
+          [
+            604,
+            840
+          ],
+          [
+            504,
+            760
+          ],
+          [
+            424,
+            640
+          ],
+          [
+            424,
+            480
+          ],
+          [
+            304,
+            320
+          ],
+          [
+            244,
+            180
+          ],
+          [
+            204,
+            80
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "src": "Upload 14/WhatsApp Image 2026-12-28 at 8.59.56 AM (2).jpeg",
+    "out": "gloomwood-forest/yarrow/route-to-gloomhaven-4.webp",
+    "marks": [
+      {
+        "shape": "path",
+        "points": [
+          [
+            636,
+            1300
+          ],
+          [
+            636,
+            1040
+          ],
+          [
+            616,
+            940
+          ],
+          [
+            576,
+            800
+          ],
+          [
+            536,
+            660
+          ],
+          [
+            526,
+            500
+          ],
+          [
+            536,
+            300
+          ]
+        ]
+      },
+      {
+        "shape": "ring",
+        "at": [
+          536,
+          230
+        ],
+        "r": 70,
+        "label": "Wardens' Lodge",
+        "offset": [
+          180,
+          0
+        ]
+      }
+    ]
   }
 ]
